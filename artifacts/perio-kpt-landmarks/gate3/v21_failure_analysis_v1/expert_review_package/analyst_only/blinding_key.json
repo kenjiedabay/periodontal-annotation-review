@@ -1,0 +1,30 @@
+[
+  {
+    "case_id": "DISTAL-001",
+    "record_id": "Image177:object-2",
+    "class_id": 2,
+    "selection_reason": "distal_error_or_remaining_collapse",
+    "image_sha256": "66049d2a384e1ebbe14a9947734e65be2230a43272ab3e49a9d68d83a5b0b702"
+  },
+  {
+    "case_id": "DISTAL-002",
+    "record_id": "Image93:object-1",
+    "class_id": 2,
+    "selection_reason": "distal_error_or_remaining_collapse",
+    "image_sha256": "630a544fa39c8cdb998d887d5cc0e7cd581dd259903fe0e9aef5e6fb36d01d20"
+  },
+  {
+    "case_id": "DISTAL-003",
+    "record_id": "Image141:object-3",
+    "class_id": 0,
+    "selection_reason": "distal_error_or_remaining_collapse",
+    "image_sha256": "272a6c62daba890eb2a4daf1afb0de13ec8016db1f0bea7ec69866bf52c703de"
+  },
+  {
+    "case_id": "DISTAL-004",
+    "record_id": "Image148:object-4",
+    "class_id": 1,
+    "selection_reason": "distal_error_or_remaining_collapse",
+    "image_sha256": "97e5f3a57631942aa6385d15131cc024e8ed6493ed013b5cfa977c4f5545bbd0"
+  }
+]

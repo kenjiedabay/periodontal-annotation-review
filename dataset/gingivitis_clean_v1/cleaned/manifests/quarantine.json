@@ -1,0 +1,1293 @@
+[
+  {
+    "record_id": "Training:00060",
+    "split": "Training",
+    "image_id": "00060",
+    "image_relative_path": "Training/Images/00060.jpg",
+    "label_relative_path": "Training/Labels/00060.txt",
+    "caption_count": 3,
+    "image": {
+      "valid": true,
+      "width": 7286,
+      "height": 4863,
+      "file_sha256": "01699ef110c4ae93e11292889366581c7183c8b364562b74b579bbe2c22a19b7",
+      "pixel_sha256": "1b3b31350c193d8ef912b313351199f8f648d7811855095fb0fe22f8a3314f77",
+      "dhash64": "8c8c3e1e0e0e861c"
+    },
+    "label": {
+      "row_count": 15,
+      "valid_row_count": 15,
+      "class_counts": {
+        "0": 1,
+        "1": 1,
+        "2": 5,
+        "3": 4,
+        "4": 4
+      },
+      "tooth_box_count": 13,
+      "duplicate_rows": {
+        "3 0.281454 0.722720 0.092255 0.152687": [
+          7,
+          8
+        ]
+      },
+      "errors": [],
+      "structural_reasons": [
+        "tooth_box_count=13",
+        "exact_duplicate_annotation_row"
+      ]
+    },
+    "quarantine_reasons": [
+      "exact_duplicate_annotation_row",
+      "tooth_box_count=13"
+    ],
+    "status": "quarantined"
+  },
+  {
+    "record_id": "Training:00085",
+    "split": "Training",
+    "image_id": "00085",
+    "image_relative_path": "Training/Images/00085.jpg",
+    "label_relative_path": "Training/Labels/00085.txt",
+    "caption_count": 3,
+    "image": {
+      "valid": true,
+      "width": 7286,
+      "height": 4863,
+      "file_sha256": "b26647766741b0a92c9a1b86a8e9ebe0483a9074339f5bcc65f7622c8bfd6b13",
+      "pixel_sha256": "021c2db9429974bf8f046117d0c4f394e5c29acec7e1336b5772965ac9151c05",
+      "dhash64": "69c48e8e0b0f86cc"
+    },
+    "label": {
+      "row_count": 15,
+      "valid_row_count": 15,
+      "class_counts": {
+        "0": 1,
+        "1": 1,
+        "2": 2,
+        "3": 9,
+        "4": 2
+      },
+      "tooth_box_count": 13,
+      "duplicate_rows": {
+        "3 0.638859 0.452463 0.112500 0.150448": [
+          5,
+          6
+        ]
+      },
+      "errors": [],
+      "structural_reasons": [
+        "tooth_box_count=13",
+        "exact_duplicate_annotation_row"
+      ]
+    },
+    "quarantine_reasons": [
+      "exact_duplicate_annotation_row",
+      "tooth_box_count=13"
+    ],
+    "status": "quarantined"
+  },
+  {
+    "record_id": "Training:00271",
+    "split": "Training",
+    "image_id": "00271",
+    "image_relative_path": "Training/Images/00271.jpg",
+    "label_relative_path": "Training/Labels/00271.txt",
+    "caption_count": 3,
+    "image": {
+      "valid": true,
+      "width": 7286,
+      "height": 4863,
+      "file_sha256": "8768bf6823d8d95f1682483619100e33fe4adedac5e007ff78eaeeaf68a4a7f1",
+      "pixel_sha256": "ba6f81099aac34f52099b0906daf8fdbad94329f43ef2afd0ccfd5986faed3f7",
+      "dhash64": "231c3e1e1c1c342d"
+    },
+    "label": {
+      "row_count": 14,
+      "valid_row_count": 14,
+      "class_counts": {
+        "0": 1,
+        "1": 1,
+        "2": 2,
+        "3": 1,
+        "4": 3,
+        "5": 4,
+        "6": 2
+      },
+      "tooth_box_count": 12,
+      "duplicate_rows": {},
+      "errors": [],
+      "structural_reasons": []
+    },
+    "quarantine_reasons": [
+      "cross_split_exact_image_duplicate"
+    ],
+    "status": "quarantined"
+  },
+  {
+    "record_id": "Training:00273",
+    "split": "Training",
+    "image_id": "00273",
+    "image_relative_path": "Training/Images/00273.jpg",
+    "label_relative_path": "Training/Labels/00273.txt",
+    "caption_count": 3,
+    "image": {
+      "valid": true,
+      "width": 7286,
+      "height": 4863,
+      "file_sha256": "9025d3a5154c8b117bfc47819967c5287abf2d3219e822cc2e38bc2865c9cf4f",
+      "pixel_sha256": "41b12e34816645b9416d2112970f9ebf2db7a1122de93b1882e11a52b5ef1b5b",
+      "dhash64": "1fc7868f07878f8f"
+    },
+    "label": {
+      "row_count": 14,
+      "valid_row_count": 14,
+      "class_counts": {
+        "0": 1,
+        "1": 1,
+        "3": 1,
+        "4": 3,
+        "5": 4,
+        "6": 4
+      },
+      "tooth_box_count": 12,
+      "duplicate_rows": {},
+      "errors": [],
+      "structural_reasons": []
+    },
+    "quarantine_reasons": [
+      "cross_split_exact_image_duplicate"
+    ],
+    "status": "quarantined"
+  },
+  {
+    "record_id": "Training:00275",
+    "split": "Training",
+    "image_id": "00275",
+    "image_relative_path": "Training/Images/00275.jpg",
+    "label_relative_path": "Training/Labels/00275.txt",
+    "caption_count": 3,
+    "image": {
+      "valid": true,
+      "width": 7286,
+      "height": 4863,
+      "file_sha256": "dedbc86f0bf87905773562b1d3bb1e18669b1c301558aa144b0035e6a02c5554",
+      "pixel_sha256": "36491b4323815a7d4999662d4203a0fb7352a5b837d188ef8e01aca0b0dbca27",
+      "dhash64": "8ec38e8f0f87868e"
+    },
+    "label": {
+      "row_count": 14,
+      "valid_row_count": 14,
+      "class_counts": {
+        "0": 1,
+        "1": 1,
+        "2": 3,
+        "3": 2,
+        "4": 4,
+        "5": 3
+      },
+      "tooth_box_count": 12,
+      "duplicate_rows": {},
+      "errors": [],
+      "structural_reasons": []
+    },
+    "quarantine_reasons": [
+      "cross_split_exact_image_duplicate"
+    ],
+    "status": "quarantined"
+  },
+  {
+    "record_id": "Training:00484",
+    "split": "Training",
+    "image_id": "00484",
+    "image_relative_path": "Training/Images/00484.jpg",
+    "label_relative_path": "Training/Labels/00484.txt",
+    "caption_count": 3,
+    "image": {
+      "valid": true,
+      "width": 7286,
+      "height": 4863,
+      "file_sha256": "2e227fc3e4e8a8e02b6adac81d0310b7b34373575061c06bbbbe34f5e5991314",
+      "pixel_sha256": "dbc72113e34829277089c7465690608ebdf1512272c86a67652055238bdbe0de",
+      "dhash64": "360d551c1c2d0d99"
+    },
+    "label": {
+      "row_count": 15,
+      "valid_row_count": 15,
+      "class_counts": {
+        "0": 1,
+        "1": 1,
+        "5": 2,
+        "6": 11
+      },
+      "tooth_box_count": 13,
+      "duplicate_rows": {
+        "5 0.190557 0.787256 0.121332 0.142508": [
+          7,
+          9
+        ]
+      },
+      "errors": [],
+      "structural_reasons": [
+        "tooth_box_count=13",
+        "exact_duplicate_annotation_row"
+      ]
+    },
+    "quarantine_reasons": [
+      "exact_duplicate_annotation_row",
+      "tooth_box_count=13"
+    ],
+    "status": "quarantined"
+  },
+  {
+    "record_id": "Training:00537",
+    "split": "Training",
+    "image_id": "00537",
+    "image_relative_path": "Training/Images/00537.jpg",
+    "label_relative_path": "Training/Labels/00537.txt",
+    "caption_count": 3,
+    "image": {
+      "valid": true,
+      "width": 7286,
+      "height": 4863,
+      "file_sha256": "ec6c33f1b7aeca93b4a79d1c32191dc6df74ba013ebd5e995d494ff3714b01f5",
+      "pixel_sha256": "9e98ba1bf4b9a850fbf55b31706828d8f1cdd11e356e5df1e7c40cfc3c7b5de5",
+      "dhash64": "d984a60787838e4c"
+    },
+    "label": {
+      "row_count": 15,
+      "valid_row_count": 15,
+      "class_counts": {
+        "0": 1,
+        "1": 1,
+        "4": 4,
+        "5": 6,
+        "6": 3
+      },
+      "tooth_box_count": 13,
+      "duplicate_rows": {},
+      "errors": [],
+      "structural_reasons": [
+        "tooth_box_count=13"
+      ]
+    },
+    "quarantine_reasons": [
+      "tooth_box_count=13"
+    ],
+    "status": "quarantined"
+  },
+  {
+    "record_id": "Training:00557",
+    "split": "Training",
+    "image_id": "00557",
+    "image_relative_path": "Training/Images/00557.jpg",
+    "label_relative_path": "Training/Labels/00557.txt",
+    "caption_count": 3,
+    "image": {
+      "valid": true,
+      "width": 7286,
+      "height": 4863,
+      "file_sha256": "f8bec32b98cc63e96ac8e96d22541bb1f50f42da3d5a550768de6f309040fe63",
+      "pixel_sha256": "32ba154489ef3d95ce4263a0f7acfa29ed27510efedf62ddec00dbd43862b0a1",
+      "dhash64": "5886a7878f838e4c"
+    },
+    "label": {
+      "row_count": 13,
+      "valid_row_count": 13,
+      "class_counts": {
+        "0": 1,
+        "1": 1,
+        "5": 9,
+        "6": 2
+      },
+      "tooth_box_count": 11,
+      "duplicate_rows": {},
+      "errors": [],
+      "structural_reasons": [
+        "tooth_box_count=11"
+      ]
+    },
+    "quarantine_reasons": [
+      "tooth_box_count=11"
+    ],
+    "status": "quarantined"
+  },
+  {
+    "record_id": "Training:00566",
+    "split": "Training",
+    "image_id": "00566",
+    "image_relative_path": "Training/Images/00566.jpg",
+    "label_relative_path": "Training/Labels/00566.txt",
+    "caption_count": 3,
+    "image": {
+      "valid": true,
+      "width": 7286,
+      "height": 4863,
+      "file_sha256": "aa0f67f2777a6423a901ac0ed2303fce309f091dd3447da60ea2916a4d3e6ecc",
+      "pixel_sha256": "296f99cb32444f411747162c1ecb8ddc62eebef848479474a3a7d2fca9cb2185",
+      "dhash64": "4ff9842e0f0f0f03"
+    },
+    "label": {
+      "row_count": 14,
+      "valid_row_count": 14,
+      "class_counts": {
+        "0": 1,
+        "1": 1,
+        "4": 1,
+        "5": 6,
+        "6": 5
+      },
+      "tooth_box_count": 12,
+      "duplicate_rows": {},
+      "errors": [],
+      "structural_reasons": []
+    },
+    "quarantine_reasons": [
+      "cross_split_exact_image_duplicate"
+    ],
+    "status": "quarantined"
+  },
+  {
+    "record_id": "Training:00568",
+    "split": "Training",
+    "image_id": "00568",
+    "image_relative_path": "Training/Images/00568.jpg",
+    "label_relative_path": "Training/Labels/00568.txt",
+    "caption_count": 3,
+    "image": {
+      "valid": true,
+      "width": 7286,
+      "height": 4863,
+      "file_sha256": "802a3ec9fb32c98915a5ebe2af29d854e8202ee1a3a1f1bdc508f7d138740b8e",
+      "pixel_sha256": "c5e3a75aaac53f4a02645c719bc51c3588f7d30d63c6f6ce61c2ffb53535f33f",
+      "dhash64": "e5de848e8f838382"
+    },
+    "label": {
+      "row_count": 15,
+      "valid_row_count": 15,
+      "class_counts": {
+        "0": 1,
+        "1": 1,
+        "4": 2,
+        "5": 6,
+        "6": 5
+      },
+      "tooth_box_count": 13,
+      "duplicate_rows": {},
+      "errors": [],
+      "structural_reasons": [
+        "tooth_box_count=13"
+      ]
+    },
+    "quarantine_reasons": [
+      "cross_split_exact_image_duplicate",
+      "tooth_box_count=13"
+    ],
+    "status": "quarantined"
+  },
+  {
+    "record_id": "Training:00570",
+    "split": "Training",
+    "image_id": "00570",
+    "image_relative_path": "Training/Images/00570.jpg",
+    "label_relative_path": "Training/Labels/00570.txt",
+    "caption_count": 3,
+    "image": {
+      "valid": true,
+      "width": 7286,
+      "height": 4863,
+      "file_sha256": "345c6806343c00fb1f4c29e863054c4e383c849ec5355b88b7e914648a3f6bd4",
+      "pixel_sha256": "4c8fe9cf15206ae72d26c02b539199db5b038568f8d365c7c63a101d7e192f94",
+      "dhash64": "c6b6c49787879793"
+    },
+    "label": {
+      "row_count": 14,
+      "valid_row_count": 14,
+      "class_counts": {
+        "0": 1,
+        "1": 1,
+        "4": 2,
+        "5": 10
+      },
+      "tooth_box_count": 12,
+      "duplicate_rows": {},
+      "errors": [],
+      "structural_reasons": []
+    },
+    "quarantine_reasons": [
+      "cross_split_exact_image_duplicate"
+    ],
+    "status": "quarantined"
+  },
+  {
+    "record_id": "Training:00572",
+    "split": "Training",
+    "image_id": "00572",
+    "image_relative_path": "Training/Images/00572.jpg",
+    "label_relative_path": "Training/Labels/00572.txt",
+    "caption_count": 3,
+    "image": {
+      "valid": true,
+      "width": 7286,
+      "height": 4863,
+      "file_sha256": "4813ce8eb144eab6636b39812a798e44583448b5f91be174084e8d1329fcf868",
+      "pixel_sha256": "8d76606cdac96841f1acc882b27bc5b0d229e8d427074e5c801f8ee9c48daf38",
+      "dhash64": "c637c68e8f8f8f8e"
+    },
+    "label": {
+      "row_count": 14,
+      "valid_row_count": 14,
+      "class_counts": {
+        "0": 1,
+        "1": 1,
+        "4": 4,
+        "5": 6,
+        "6": 2
+      },
+      "tooth_box_count": 12,
+      "duplicate_rows": {},
+      "errors": [],
+      "structural_reasons": []
+    },
+    "quarantine_reasons": [
+      "cross_split_exact_image_duplicate"
+    ],
+    "status": "quarantined"
+  },
+  {
+    "record_id": "Training:00590",
+    "split": "Training",
+    "image_id": "00590",
+    "image_relative_path": "Training/Images/00590.jpg",
+    "label_relative_path": "Training/Labels/00590.txt",
+    "caption_count": 3,
+    "image": {
+      "valid": true,
+      "width": 7286,
+      "height": 4863,
+      "file_sha256": "17164825c7989f496b23704da9e2d92562458363da8ea03dd9ca7cbf7089b069",
+      "pixel_sha256": "9e55e2d64200e1992f2fa6229c442288d7f76663771a35a3a34119465b2c3429",
+      "dhash64": "77ca868f8f8f8bd9"
+    },
+    "label": {
+      "row_count": 14,
+      "valid_row_count": 14,
+      "class_counts": {
+        "0": 1,
+        "1": 1,
+        "5": 11,
+        "6": 1
+      },
+      "tooth_box_count": 12,
+      "duplicate_rows": {},
+      "errors": [],
+      "structural_reasons": []
+    },
+    "quarantine_reasons": [
+      "cross_split_exact_image_duplicate"
+    ],
+    "status": "quarantined"
+  },
+  {
+    "record_id": "Training:00602",
+    "split": "Training",
+    "image_id": "00602",
+    "image_relative_path": "Training/Images/00602.jpg",
+    "label_relative_path": "Training/Labels/00602.txt",
+    "caption_count": 3,
+    "image": {
+      "valid": true,
+      "width": 7286,
+      "height": 4863,
+      "file_sha256": "23b93cfad23ee3aa125fca2b03c80025dfc91a5417deb6d45529b36629004305",
+      "pixel_sha256": "3c2135eae5d40f5d52c5314d6ad685cc3c5ded4022c2f4f40402dc71bd320887",
+      "dhash64": "ce5ec68e8f8fa782"
+    },
+    "label": {
+      "row_count": 15,
+      "valid_row_count": 15,
+      "class_counts": {
+        "0": 1,
+        "1": 1,
+        "5": 7,
+        "6": 6
+      },
+      "tooth_box_count": 13,
+      "duplicate_rows": {},
+      "errors": [],
+      "structural_reasons": [
+        "tooth_box_count=13"
+      ]
+    },
+    "quarantine_reasons": [
+      "tooth_box_count=13"
+    ],
+    "status": "quarantined"
+  },
+  {
+    "record_id": "Training:00657",
+    "split": "Training",
+    "image_id": "00657",
+    "image_relative_path": "Training/Images/00657.jpg",
+    "label_relative_path": "Training/Labels/00657.txt",
+    "caption_count": 3,
+    "image": {
+      "valid": true,
+      "width": 7286,
+      "height": 4863,
+      "file_sha256": "320933a8f7dbcddf278e5ac04039d873eb535738b2b4466177b680c50092069f",
+      "pixel_sha256": "9f61613aafb64d22485641678789965e0bb75ebb12d65d42b11f35f6967cda87",
+      "dhash64": "db87bf8f8f8fc664"
+    },
+    "label": {
+      "row_count": 15,
+      "valid_row_count": 15,
+      "class_counts": {
+        "0": 1,
+        "1": 1,
+        "4": 1,
+        "5": 8,
+        "6": 4
+      },
+      "tooth_box_count": 13,
+      "duplicate_rows": {},
+      "errors": [],
+      "structural_reasons": [
+        "tooth_box_count=13"
+      ]
+    },
+    "quarantine_reasons": [
+      "tooth_box_count=13"
+    ],
+    "status": "quarantined"
+  },
+  {
+    "record_id": "Training:00667",
+    "split": "Training",
+    "image_id": "00667",
+    "image_relative_path": "Training/Images/00667.jpg",
+    "label_relative_path": "Training/Labels/00667.txt",
+    "caption_count": 3,
+    "image": {
+      "valid": true,
+      "width": 7286,
+      "height": 4863,
+      "file_sha256": "968e4ea95a5b1162b0a8042aabe74c805871f29b12d4565c8676284761bfe623",
+      "pixel_sha256": "542bc55ca1c66b37b984ec6a76136b337f4721b27244cb2ca6c265b14fb9d6bb",
+      "dhash64": "8ece969f8f9383ce"
+    },
+    "label": {
+      "row_count": 15,
+      "valid_row_count": 15,
+      "class_counts": {
+        "0": 1,
+        "1": 1,
+        "4": 2,
+        "5": 11
+      },
+      "tooth_box_count": 13,
+      "duplicate_rows": {},
+      "errors": [],
+      "structural_reasons": [
+        "tooth_box_count=13"
+      ]
+    },
+    "quarantine_reasons": [
+      "tooth_box_count=13"
+    ],
+    "status": "quarantined"
+  },
+  {
+    "record_id": "Training:00673",
+    "split": "Training",
+    "image_id": "00673",
+    "image_relative_path": "Training/Images/00673.jpg",
+    "label_relative_path": "Training/Labels/00673.txt",
+    "caption_count": 3,
+    "image": {
+      "valid": true,
+      "width": 7286,
+      "height": 4863,
+      "file_sha256": "992726d3617d921bc131fce478cd1358f009effd400102630674b7e841413417",
+      "pixel_sha256": "768376143d809a3247bf2e40c07953b5f1b9953b5cd50783e0139b87fc48ac7f",
+      "dhash64": "cccece978f9792ce"
+    },
+    "label": {
+      "row_count": 13,
+      "valid_row_count": 13,
+      "class_counts": {
+        "0": 1,
+        "1": 1,
+        "4": 6,
+        "5": 2,
+        "6": 3
+      },
+      "tooth_box_count": 11,
+      "duplicate_rows": {},
+      "errors": [],
+      "structural_reasons": [
+        "tooth_box_count=11"
+      ]
+    },
+    "quarantine_reasons": [
+      "tooth_box_count=11"
+    ],
+    "status": "quarantined"
+  },
+  {
+    "record_id": "Training:00676",
+    "split": "Training",
+    "image_id": "00676",
+    "image_relative_path": "Training/Images/00676.jpg",
+    "label_relative_path": "Training/Labels/00676.txt",
+    "caption_count": 3,
+    "image": {
+      "valid": true,
+      "width": 7286,
+      "height": 4863,
+      "file_sha256": "01e379bdeb0b6cb9b1ffc6abf157ab9586c5c7b3ea0aa350e5fa78d096fbfe09",
+      "pixel_sha256": "1f6faa06d1001607e9c099a0a54ff4035cd5a6204e85db930240de2fc167c1fc",
+      "dhash64": "028e8f0f078f8ec6"
+    },
+    "label": {
+      "row_count": 13,
+      "valid_row_count": 13,
+      "class_counts": {
+        "0": 1,
+        "1": 1,
+        "5": 7,
+        "6": 4
+      },
+      "tooth_box_count": 11,
+      "duplicate_rows": {},
+      "errors": [],
+      "structural_reasons": [
+        "tooth_box_count=11"
+      ]
+    },
+    "quarantine_reasons": [
+      "tooth_box_count=11"
+    ],
+    "status": "quarantined"
+  },
+  {
+    "record_id": "Training:00702",
+    "split": "Training",
+    "image_id": "00702",
+    "image_relative_path": "Training/Images/00702.jpg",
+    "label_relative_path": "Training/Labels/00702.txt",
+    "caption_count": 3,
+    "image": {
+      "valid": true,
+      "width": 7286,
+      "height": 4863,
+      "file_sha256": "7a09aa65918597503b12f3ef6df7711b38d8cf439f4fc1b53604f03e6a19b7e3",
+      "pixel_sha256": "90a2029e0b51b2e6386c859184a09b6c066846fcc7408c24fd1fa21d0cf5c1aa",
+      "dhash64": "8c8e96878f86c61c"
+    },
+    "label": {
+      "row_count": 15,
+      "valid_row_count": 15,
+      "class_counts": {
+        "0": 1,
+        "1": 1,
+        "4": 8,
+        "5": 5
+      },
+      "tooth_box_count": 13,
+      "duplicate_rows": {},
+      "errors": [],
+      "structural_reasons": [
+        "tooth_box_count=13"
+      ]
+    },
+    "quarantine_reasons": [
+      "tooth_box_count=13"
+    ],
+    "status": "quarantined"
+  },
+  {
+    "record_id": "Training:00719",
+    "split": "Training",
+    "image_id": "00719",
+    "image_relative_path": "Training/Images/00719.jpg",
+    "label_relative_path": "Training/Labels/00719.txt",
+    "caption_count": 3,
+    "image": {
+      "valid": true,
+      "width": 7286,
+      "height": 4863,
+      "file_sha256": "813cb74381ef451a1a1fec64f06198bc41075b1e95d5553b285b066ddc6b2890",
+      "pixel_sha256": "09abd18043f09508b021d545b8e1a993b02ea91b22e5b136689e9d0f3edc846d",
+      "dhash64": "c8c39f8f8f97c3c6"
+    },
+    "label": {
+      "row_count": 14,
+      "valid_row_count": 14,
+      "class_counts": {
+        "0": 1,
+        "1": 1,
+        "4": 4,
+        "5": 2,
+        "6": 6
+      },
+      "tooth_box_count": 12,
+      "duplicate_rows": {},
+      "errors": [],
+      "structural_reasons": []
+    },
+    "quarantine_reasons": [
+      "within_split_exact_image_duplicate_noncanonical"
+    ],
+    "status": "quarantined"
+  },
+  {
+    "record_id": "Training:00720",
+    "split": "Training",
+    "image_id": "00720",
+    "image_relative_path": "Training/Images/00720.jpg",
+    "label_relative_path": "Training/Labels/00720.txt",
+    "caption_count": 3,
+    "image": {
+      "valid": true,
+      "width": 7286,
+      "height": 4863,
+      "file_sha256": "7c44087dc910a6ae5804b009c88b38c1869d3194274ca2f3c544ef904c96a830",
+      "pixel_sha256": "ecc7a2b8bc5c949179ce2c3b1d47f079c8cff83824f1e6d4bfbf3b371738fa0e",
+      "dhash64": "39c187af878783ce"
+    },
+    "label": {
+      "row_count": 14,
+      "valid_row_count": 14,
+      "class_counts": {
+        "0": 1,
+        "1": 1,
+        "4": 4,
+        "5": 7,
+        "6": 1
+      },
+      "tooth_box_count": 12,
+      "duplicate_rows": {},
+      "errors": [],
+      "structural_reasons": []
+    },
+    "quarantine_reasons": [
+      "within_split_exact_image_duplicate_noncanonical"
+    ],
+    "status": "quarantined"
+  },
+  {
+    "record_id": "Training:00721",
+    "split": "Training",
+    "image_id": "00721",
+    "image_relative_path": "Training/Images/00721.jpg",
+    "label_relative_path": "Training/Labels/00721.txt",
+    "caption_count": 3,
+    "image": {
+      "valid": true,
+      "width": 7286,
+      "height": 4863,
+      "file_sha256": "ac359fa53ff79abc89d5ef554a35d35099b7d340774a55499fc053966e5b1eee",
+      "pixel_sha256": "f3af5bf02dded91a043c31ae03681026f1eec10f6852752a64eb9fc773a031ba",
+      "dhash64": "c507c68e8f87878e"
+    },
+    "label": {
+      "row_count": 14,
+      "valid_row_count": 14,
+      "class_counts": {
+        "0": 1,
+        "1": 1,
+        "4": 4,
+        "5": 6,
+        "6": 2
+      },
+      "tooth_box_count": 12,
+      "duplicate_rows": {},
+      "errors": [],
+      "structural_reasons": []
+    },
+    "quarantine_reasons": [
+      "within_split_exact_image_duplicate_noncanonical"
+    ],
+    "status": "quarantined"
+  },
+  {
+    "record_id": "Training:00722",
+    "split": "Training",
+    "image_id": "00722",
+    "image_relative_path": "Training/Images/00722.jpg",
+    "label_relative_path": "Training/Labels/00722.txt",
+    "caption_count": 3,
+    "image": {
+      "valid": true,
+      "width": 7286,
+      "height": 4863,
+      "file_sha256": "c77d99fd74114a9ec615862e6f010035d5a1f764814f59c109726b8e2dfaeac9",
+      "pixel_sha256": "dd140caf9e8a90ca36e76fe73dfad4de82f5a5170dd41cb0e043da66bd9d53ad",
+      "dhash64": "ccb6843e1e0e0ebc"
+    },
+    "label": {
+      "row_count": 14,
+      "valid_row_count": 14,
+      "class_counts": {
+        "0": 1,
+        "1": 1,
+        "4": 2,
+        "5": 9,
+        "6": 1
+      },
+      "tooth_box_count": 12,
+      "duplicate_rows": {},
+      "errors": [],
+      "structural_reasons": []
+    },
+    "quarantine_reasons": [
+      "within_split_exact_image_duplicate_noncanonical"
+    ],
+    "status": "quarantined"
+  },
+  {
+    "record_id": "Training:00723",
+    "split": "Training",
+    "image_id": "00723",
+    "image_relative_path": "Training/Images/00723.jpg",
+    "label_relative_path": "Training/Labels/00723.txt",
+    "caption_count": 3,
+    "image": {
+      "valid": true,
+      "width": 7286,
+      "height": 4863,
+      "file_sha256": "cd56a851d38a0873183d51afd24ad47e40d4b8f4b5e7815e1f2c4363da51d8ed",
+      "pixel_sha256": "f003490a922229af76aceee20ea407e74d6fa924e19399a995c12f0dab94b288",
+      "dhash64": "e47bca8e8f87878e"
+    },
+    "label": {
+      "row_count": 14,
+      "valid_row_count": 14,
+      "class_counts": {
+        "0": 1,
+        "1": 1,
+        "4": 3,
+        "5": 8,
+        "6": 1
+      },
+      "tooth_box_count": 12,
+      "duplicate_rows": {},
+      "errors": [],
+      "structural_reasons": []
+    },
+    "quarantine_reasons": [
+      "within_split_exact_image_duplicate_noncanonical"
+    ],
+    "status": "quarantined"
+  },
+  {
+    "record_id": "Training:00724",
+    "split": "Training",
+    "image_id": "00724",
+    "image_relative_path": "Training/Images/00724.jpg",
+    "label_relative_path": "Training/Labels/00724.txt",
+    "caption_count": 3,
+    "image": {
+      "valid": true,
+      "width": 7286,
+      "height": 4863,
+      "file_sha256": "436109032e71fcac33c0f01e8ea2f84db850cf63e70686463e4c089613eb3c17",
+      "pixel_sha256": "53e5332f71d68514b82588a75aaa6db9fa09e84e677172a41a229f5445c4aa26",
+      "dhash64": "8e7f8d1e0e0e261e"
+    },
+    "label": {
+      "row_count": 14,
+      "valid_row_count": 14,
+      "class_counts": {
+        "0": 1,
+        "1": 1,
+        "4": 3,
+        "5": 6,
+        "6": 3
+      },
+      "tooth_box_count": 12,
+      "duplicate_rows": {},
+      "errors": [],
+      "structural_reasons": []
+    },
+    "quarantine_reasons": [
+      "within_split_exact_image_duplicate_noncanonical"
+    ],
+    "status": "quarantined"
+  },
+  {
+    "record_id": "Validation:00735",
+    "split": "Validation",
+    "image_id": "00735",
+    "image_relative_path": "Validation/Images/00735.jpg",
+    "label_relative_path": "Validation/Labels/00735.txt",
+    "caption_count": 3,
+    "image": {
+      "valid": true,
+      "width": 7286,
+      "height": 4863,
+      "file_sha256": "17164825c7989f496b23704da9e2d92562458363da8ea03dd9ca7cbf7089b069",
+      "pixel_sha256": "9e55e2d64200e1992f2fa6229c442288d7f76663771a35a3a34119465b2c3429",
+      "dhash64": "77ca868f8f8f8bd9"
+    },
+    "label": {
+      "row_count": 14,
+      "valid_row_count": 14,
+      "class_counts": {
+        "0": 1,
+        "1": 1,
+        "4": 1,
+        "5": 3,
+        "6": 8
+      },
+      "tooth_box_count": 12,
+      "duplicate_rows": {},
+      "errors": [],
+      "structural_reasons": []
+    },
+    "quarantine_reasons": [
+      "cross_split_exact_image_duplicate"
+    ],
+    "status": "quarantined"
+  },
+  {
+    "record_id": "Validation:00811",
+    "split": "Validation",
+    "image_id": "00811",
+    "image_relative_path": "Validation/Images/00811.jpg",
+    "label_relative_path": "Validation/Labels/00811.txt",
+    "caption_count": 3,
+    "image": {
+      "valid": true,
+      "width": 7286,
+      "height": 4863,
+      "file_sha256": "fc3459fa35ebdc5de1794b29bfc667aa5df468549952ac2d674816e3d9e76a66",
+      "pixel_sha256": "240f77be0ffa2b25cf3daa5a952682c8965d1e9c2b739ef7804b496c2316a5cd",
+      "dhash64": "6e848e0f0f0f8e8c"
+    },
+    "label": {
+      "row_count": 15,
+      "valid_row_count": 15,
+      "class_counts": {
+        "0": 1,
+        "1": 1,
+        "2": 1,
+        "3": 2,
+        "4": 3,
+        "5": 5,
+        "6": 2
+      },
+      "tooth_box_count": 13,
+      "duplicate_rows": {
+        "5 0.362568 0.748168 0.072147 0.112785": [
+          8,
+          9
+        ]
+      },
+      "errors": [],
+      "structural_reasons": [
+        "tooth_box_count=13",
+        "exact_duplicate_annotation_row"
+      ]
+    },
+    "quarantine_reasons": [
+      "exact_duplicate_annotation_row",
+      "tooth_box_count=13"
+    ],
+    "status": "quarantined"
+  },
+  {
+    "record_id": "Test:00943",
+    "split": "Test",
+    "image_id": "00943",
+    "image_relative_path": "Test/Images/00943.jpg",
+    "label_relative_path": "Test/Labels/00943.txt",
+    "caption_count": 3,
+    "image": {
+      "valid": true,
+      "width": 7286,
+      "height": 4863,
+      "file_sha256": "8768bf6823d8d95f1682483619100e33fe4adedac5e007ff78eaeeaf68a4a7f1",
+      "pixel_sha256": "ba6f81099aac34f52099b0906daf8fdbad94329f43ef2afd0ccfd5986faed3f7",
+      "dhash64": "231c3e1e1c1c342d"
+    },
+    "label": {
+      "row_count": 7,
+      "valid_row_count": 7,
+      "class_counts": {
+        "0": 1,
+        "1": 1,
+        "2": 1,
+        "3": 1,
+        "4": 1,
+        "5": 1,
+        "6": 1
+      },
+      "tooth_box_count": 5,
+      "duplicate_rows": {},
+      "errors": [],
+      "structural_reasons": [
+        "tooth_box_count=5"
+      ]
+    },
+    "quarantine_reasons": [
+      "cross_split_exact_image_duplicate",
+      "tooth_box_count=5"
+    ],
+    "status": "quarantined"
+  },
+  {
+    "record_id": "Test:00944",
+    "split": "Test",
+    "image_id": "00944",
+    "image_relative_path": "Test/Images/00944.jpg",
+    "label_relative_path": "Test/Labels/00944.txt",
+    "caption_count": 3,
+    "image": {
+      "valid": true,
+      "width": 7286,
+      "height": 4863,
+      "file_sha256": "aa0f67f2777a6423a901ac0ed2303fce309f091dd3447da60ea2916a4d3e6ecc",
+      "pixel_sha256": "296f99cb32444f411747162c1ecb8ddc62eebef848479474a3a7d2fca9cb2185",
+      "dhash64": "4ff9842e0f0f0f03"
+    },
+    "label": {
+      "row_count": 14,
+      "valid_row_count": 14,
+      "class_counts": {
+        "0": 1,
+        "1": 1,
+        "3": 6,
+        "4": 1,
+        "5": 5
+      },
+      "tooth_box_count": 12,
+      "duplicate_rows": {},
+      "errors": [],
+      "structural_reasons": []
+    },
+    "quarantine_reasons": [
+      "cross_split_exact_image_duplicate"
+    ],
+    "status": "quarantined"
+  },
+  {
+    "record_id": "Test:00945",
+    "split": "Test",
+    "image_id": "00945",
+    "image_relative_path": "Test/Images/00945.jpg",
+    "label_relative_path": "Test/Labels/00945.txt",
+    "caption_count": 3,
+    "image": {
+      "valid": true,
+      "width": 7286,
+      "height": 4863,
+      "file_sha256": "9025d3a5154c8b117bfc47819967c5287abf2d3219e822cc2e38bc2865c9cf4f",
+      "pixel_sha256": "41b12e34816645b9416d2112970f9ebf2db7a1122de93b1882e11a52b5ef1b5b",
+      "dhash64": "1fc7868f07878f8f"
+    },
+    "label": {
+      "row_count": 14,
+      "valid_row_count": 14,
+      "class_counts": {
+        "0": 1,
+        "1": 1,
+        "3": 1,
+        "4": 7,
+        "5": 1,
+        "6": 3
+      },
+      "tooth_box_count": 12,
+      "duplicate_rows": {},
+      "errors": [],
+      "structural_reasons": []
+    },
+    "quarantine_reasons": [
+      "cross_split_exact_image_duplicate"
+    ],
+    "status": "quarantined"
+  },
+  {
+    "record_id": "Test:00946",
+    "split": "Test",
+    "image_id": "00946",
+    "image_relative_path": "Test/Images/00946.jpg",
+    "label_relative_path": "Test/Labels/00946.txt",
+    "caption_count": 3,
+    "image": {
+      "valid": true,
+      "width": 7286,
+      "height": 4863,
+      "file_sha256": "802a3ec9fb32c98915a5ebe2af29d854e8202ee1a3a1f1bdc508f7d138740b8e",
+      "pixel_sha256": "c5e3a75aaac53f4a02645c719bc51c3588f7d30d63c6f6ce61c2ffb53535f33f",
+      "dhash64": "e5de848e8f838382"
+    },
+    "label": {
+      "row_count": 14,
+      "valid_row_count": 14,
+      "class_counts": {
+        "0": 1,
+        "1": 1,
+        "3": 1,
+        "4": 5,
+        "5": 3,
+        "6": 3
+      },
+      "tooth_box_count": 12,
+      "duplicate_rows": {},
+      "errors": [],
+      "structural_reasons": []
+    },
+    "quarantine_reasons": [
+      "cross_split_exact_image_duplicate"
+    ],
+    "status": "quarantined"
+  },
+  {
+    "record_id": "Test:00947",
+    "split": "Test",
+    "image_id": "00947",
+    "image_relative_path": "Test/Images/00947.jpg",
+    "label_relative_path": "Test/Labels/00947.txt",
+    "caption_count": 3,
+    "image": {
+      "valid": true,
+      "width": 7286,
+      "height": 4863,
+      "file_sha256": "dedbc86f0bf87905773562b1d3bb1e18669b1c301558aa144b0035e6a02c5554",
+      "pixel_sha256": "36491b4323815a7d4999662d4203a0fb7352a5b837d188ef8e01aca0b0dbca27",
+      "dhash64": "8ec38e8f0f87868e"
+    },
+    "label": {
+      "row_count": 14,
+      "valid_row_count": 14,
+      "class_counts": {
+        "0": 1,
+        "1": 1,
+        "2": 1,
+        "3": 3,
+        "4": 4,
+        "5": 4
+      },
+      "tooth_box_count": 12,
+      "duplicate_rows": {},
+      "errors": [],
+      "structural_reasons": []
+    },
+    "quarantine_reasons": [
+      "cross_split_exact_image_duplicate"
+    ],
+    "status": "quarantined"
+  },
+  {
+    "record_id": "Test:00948",
+    "split": "Test",
+    "image_id": "00948",
+    "image_relative_path": "Test/Images/00948.jpg",
+    "label_relative_path": "Test/Labels/00948.txt",
+    "caption_count": 3,
+    "image": {
+      "valid": true,
+      "width": 7286,
+      "height": 4863,
+      "file_sha256": "345c6806343c00fb1f4c29e863054c4e383c849ec5355b88b7e914648a3f6bd4",
+      "pixel_sha256": "4c8fe9cf15206ae72d26c02b539199db5b038568f8d365c7c63a101d7e192f94",
+      "dhash64": "c6b6c49787879793"
+    },
+    "label": {
+      "row_count": 13,
+      "valid_row_count": 13,
+      "class_counts": {
+        "0": 1,
+        "1": 1,
+        "3": 1,
+        "4": 4,
+        "5": 3,
+        "6": 3
+      },
+      "tooth_box_count": 11,
+      "duplicate_rows": {},
+      "errors": [],
+      "structural_reasons": [
+        "tooth_box_count=11"
+      ]
+    },
+    "quarantine_reasons": [
+      "cross_split_exact_image_duplicate",
+      "tooth_box_count=11"
+    ],
+    "status": "quarantined"
+  },
+  {
+    "record_id": "Test:00949",
+    "split": "Test",
+    "image_id": "00949",
+    "image_relative_path": "Test/Images/00949.jpg",
+    "label_relative_path": "Test/Labels/00949.txt",
+    "caption_count": 3,
+    "image": {
+      "valid": true,
+      "width": 7286,
+      "height": 4863,
+      "file_sha256": "4813ce8eb144eab6636b39812a798e44583448b5f91be174084e8d1329fcf868",
+      "pixel_sha256": "8d76606cdac96841f1acc882b27bc5b0d229e8d427074e5c801f8ee9c48daf38",
+      "dhash64": "c637c68e8f8f8f8e"
+    },
+    "label": {
+      "row_count": 14,
+      "valid_row_count": 14,
+      "class_counts": {
+        "0": 1,
+        "1": 1,
+        "3": 4,
+        "4": 2,
+        "5": 6
+      },
+      "tooth_box_count": 12,
+      "duplicate_rows": {},
+      "errors": [],
+      "structural_reasons": []
+    },
+    "quarantine_reasons": [
+      "cross_split_exact_image_duplicate"
+    ],
+    "status": "quarantined"
+  },
+  {
+    "record_id": "Test:01247",
+    "split": "Test",
+    "image_id": "01247",
+    "image_relative_path": "Test/Images/01247.jpg",
+    "label_relative_path": "Test/Labels/01247.txt",
+    "caption_count": 3,
+    "image": {
+      "valid": true,
+      "width": 7286,
+      "height": 4863,
+      "file_sha256": "794bd25c7cc5e492a8cb453dbc9622698fa61bdfd91ad0380dcdcab6a21a0e83",
+      "pixel_sha256": "967d1c1a7931c11b71d290ef8346aceb8c74ed76027c4fd6f789910fc8247708",
+      "dhash64": "ece4decece4d3b3b"
+    },
+    "label": {
+      "row_count": 13,
+      "valid_row_count": 13,
+      "class_counts": {
+        "0": 1,
+        "1": 1,
+        "5": 1,
+        "6": 10
+      },
+      "tooth_box_count": 11,
+      "duplicate_rows": {},
+      "errors": [],
+      "structural_reasons": [
+        "tooth_box_count=11"
+      ]
+    },
+    "quarantine_reasons": [
+      "tooth_box_count=11"
+    ],
+    "status": "quarantined"
+  }
+]

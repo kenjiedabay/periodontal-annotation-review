@@ -1,0 +1,41 @@
+{
+  "Training": {
+    "radiographs": 650,
+    "teeth": 2883,
+    "excluded:fewer_than_2_cej": 1471,
+    "sites_measured": 2041,
+    "stage_III": 416,
+    "excluded:more_than_2_cej_ambiguous": 126,
+    "stage_I": 1144,
+    "stage_II": 481,
+    "excluded:implausible_gt_max_ratio": 7,
+    "excluded:no_apex": 244,
+    "excluded:no_bone_line_near_tooth": 18
+  },
+  "Validation": {
+    "radiographs": 150,
+    "teeth": 655,
+    "sites_measured": 466,
+    "stage_II": 117,
+    "stage_I": 262,
+    "excluded:fewer_than_2_cej": 338,
+    "excluded:no_apex": 46,
+    "stage_III": 87,
+    "excluded:more_than_2_cej_ambiguous": 36,
+    "excluded:implausible_gt_max_ratio": 2,
+    "excluded:no_bone_line_near_tooth": 1
+  },
+  "Testing": {
+    "radiographs": 200,
+    "teeth": 864,
+    "excluded:fewer_than_2_cej": 438,
+    "sites_measured": 619,
+    "stage_II": 144,
+    "stage_I": 350,
+    "excluded:no_apex": 63,
+    "stage_III": 125,
+    "excluded:more_than_2_cej_ambiguous": 46,
+    "excluded:implausible_gt_max_ratio": 3,
+    "excluded:no_bone_line_near_tooth": 6
+  }
+}

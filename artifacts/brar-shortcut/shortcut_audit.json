@@ -1,0 +1,61 @@
+{
+  "n_images": 988,
+  "missing_files": [],
+  "majority_class_accuracy": 0.5668016194331984,
+  "per_level_means": {
+    "1": {
+      "width": 2810.85,
+      "height": 1348.0,
+      "file_kb": 497.12,
+      "mean": 124.03,
+      "std": 59.61,
+      "border_mean": 137.36,
+      "jpeg_q_mean": 9.3,
+      "age": 29.22
+    },
+    "2": {
+      "width": 2822.59,
+      "height": 1361.33,
+      "file_kb": 492.69,
+      "mean": 126.78,
+      "std": 60.85,
+      "border_mean": 143.93,
+      "jpeg_q_mean": 9.3,
+      "age": 43.35
+    },
+    "3": {
+      "width": 2809.4,
+      "height": 1351.52,
+      "file_kb": 493.04,
+      "mean": 124.94,
+      "std": 60.72,
+      "border_mean": 141.4,
+      "jpeg_q_mean": 9.3,
+      "age": 42.04
+    }
+  },
+  "image_stats_only_logreg": {
+    "acc_mean": 0.3846023688663282,
+    "acc_sd": 0.035909242013749884,
+    "macro_f1_mean": 0.37413486783687855,
+    "macro_f1_sd": 0.032407404339136914
+  },
+  "image_stats_only_rf": {
+    "acc_mean": 0.4453673793775317,
+    "acc_sd": 0.019688771165418326,
+    "macro_f1_mean": 0.3660087978416474,
+    "macro_f1_sd": 0.031976126169363905
+  },
+  "age_only_logreg": {
+    "acc_mean": 0.44940778341793575,
+    "acc_sd": 0.0374482055745248,
+    "macro_f1_mean": 0.41767263512674474,
+    "macro_f1_sd": 0.02877066364562735
+  },
+  "age_plus_image_stats_rf": {
+    "acc_mean": 0.5050351228016202,
+    "acc_sd": 0.03207429679387562,
+    "macro_f1_mean": 0.4487115734376445,
+    "macro_f1_sd": 0.02888731153612752
+  }
+}

@@ -1,0 +1,1376 @@
+{
+  "scope": "no training; eight fixed v2.1 tiny-set crops",
+  "checkpoint": "C:\\Users\\ADMIN\\Downloads\\periodontal-annotation-review\\artifacts\\perio-kpt-landmarks\\gate3\\v21_tiny_overfit_fold0\\best.pt",
+  "cases": [
+    {
+      "record_id": "Image177:object-2",
+      "class_id": 2,
+      "predicted_class_id": 2,
+      "image_quality_proxy": {
+        "contrast_std": 38.20892781106449,
+        "laplacian_variance": 1207.059674986007
+      },
+      "crop_context": {
+        "valid_content_box": [
+          51,
+          0,
+          203,
+          255
+        ],
+        "minimum_distal_target_to_content_edge_pixels": 38.430419921875,
+        "context_flag": false
+      },
+      "channels": {
+        "BL-m": {
+          "target": [
+            82.51847839355469,
+            154.61151123046875
+          ],
+          "prediction": [
+            83.0,
+            155.0
+          ],
+          "error_pixels": 0.618697464466095,
+          "confidence": 0.8779149055480957,
+          "top_peaks": [
+            {
+              "x": 83.0,
+              "y": 155.0,
+              "confidence": 0.8779149055480957
+            },
+            {
+              "x": 165.0,
+              "y": 137.0,
+              "confidence": 0.8507736921310425
+            },
+            {
+              "x": 119.0,
+              "y": 132.0,
+              "confidence": 0.6506302356719971
+            },
+            {
+              "x": 172.0,
+              "y": 151.0,
+              "confidence": 0.10238508880138397
+            },
+            {
+              "x": 80.0,
+              "y": 177.0,
+              "confidence": 0.0949799045920372
+            }
+          ],
+          "correct_peak_rank": 1,
+          "foreground_loss": 0.0004982971004210413,
+          "background_loss": 0.0016956625040620565,
+          "coordinate_l1_normalized": 0.0016992390155792236,
+          "distance_to_counterpart_target": 83.55367279052734,
+          "closer_to_counterpart_than_own": false
+        },
+        "BL-d": {
+          "target": [
+            164.569580078125,
+            136.89971923828125
+          ],
+          "prediction": [
+            164.0,
+            137.0
+          ],
+          "error_pixels": 0.578340470790863,
+          "confidence": 0.8799152970314026,
+          "top_peaks": [
+            {
+              "x": 164.0,
+              "y": 137.0,
+              "confidence": 0.8799152970314026
+            },
+            {
+              "x": 82.0,
+              "y": 155.0,
+              "confidence": 0.8563745021820068
+            },
+            {
+              "x": 122.0,
+              "y": 13.0,
+              "confidence": 0.18540112674236298
+            },
+            {
+              "x": 100.0,
+              "y": 47.0,
+              "confidence": 0.17093442380428314
+            },
+            {
+              "x": 133.0,
+              "y": 45.0,
+              "confidence": 0.13941477239131927
+            }
+          ],
+          "correct_peak_rank": 1,
+          "foreground_loss": 0.0006347051821649075,
+          "background_loss": 0.0013492935104295611,
+          "coordinate_l1_normalized": 0.0013083219528198242,
+          "distance_to_counterpart_target": 83.36308288574219,
+          "closer_to_counterpart_than_own": false
+        },
+        "RL-m": {
+          "target": [
+            99.7959213256836,
+            47.546531677246094
+          ],
+          "prediction": [
+            100.0,
+            47.0
+          ],
+          "error_pixels": 0.5833908915519714,
+          "confidence": 0.8769715428352356,
+          "top_peaks": [
+            {
+              "x": 100.0,
+              "y": 47.0,
+              "confidence": 0.8769715428352356
+            },
+            {
+              "x": 122.0,
+              "y": 13.0,
+              "confidence": 0.8650192618370056
+            },
+            {
+              "x": 132.0,
+              "y": 45.0,
+              "confidence": 0.8428947329521179
+            },
+            {
+              "x": 165.0,
+              "y": 152.0,
+              "confidence": 0.1707291305065155
+            },
+            {
+              "x": 81.0,
+              "y": 174.0,
+              "confidence": 0.14387163519859314
+            }
+          ],
+          "correct_peak_rank": 1,
+          "foreground_loss": 0.0007715208339504898,
+          "background_loss": 0.0018891134532168508,
+          "coordinate_l1_normalized": 0.0014660358428955078,
+          "distance_to_counterpart_target": 32.823482513427734,
+          "closer_to_counterpart_than_own": false
+        },
+        "RL-d": {
+          "target": [
+            132.73828125,
+            44.63650894165039
+          ],
+          "prediction": [
+            122.0,
+            13.0
+          ],
+          "error_pixels": 33.409271240234375,
+          "confidence": 0.8795738816261292,
+          "top_peaks": [
+            {
+              "x": 122.0,
+              "y": 13.0,
+              "confidence": 0.8795738816261292
+            },
+            {
+              "x": 133.0,
+              "y": 45.0,
+              "confidence": 0.8661531805992126
+            },
+            {
+              "x": 100.0,
+              "y": 47.0,
+              "confidence": 0.6597163677215576
+            },
+            {
+              "x": 81.0,
+              "y": 174.0,
+              "confidence": 0.12159125506877899
+            },
+            {
+              "x": 163.0,
+              "y": 150.0,
+              "confidence": 0.09041472524404526
+            }
+          ],
+          "correct_peak_rank": 2,
+          "foreground_loss": 0.0009062594035640359,
+          "background_loss": 0.0020533748902380466,
+          "coordinate_l1_normalized": 0.08276326209306717,
+          "distance_to_counterpart_target": 41.06682205200195,
+          "closer_to_counterpart_than_own": false
+        }
+      },
+      "collapses": []
+    },
+    {
+      "record_id": "Image209:object-2",
+      "class_id": 0,
+      "predicted_class_id": 0,
+      "image_quality_proxy": {
+        "contrast_std": 29.805524021669843,
+        "laplacian_variance": 229.45300518094612
+      },
+      "crop_context": {
+        "valid_content_box": [
+          47,
+          0,
+          208,
+          255
+        ],
+        "minimum_distal_target_to_content_edge_pixels": 43.41046905517578,
+        "context_flag": false
+      },
+      "channels": {
+        "BL-m": {
+          "target": [
+            181.42835998535156,
+            90.96597290039062
+          ],
+          "prediction": [
+            182.0,
+            91.0
+          ],
+          "error_pixels": 0.5726518630981445,
+          "confidence": 0.8771992325782776,
+          "top_peaks": [
+            {
+              "x": 182.0,
+              "y": 91.0,
+              "confidence": 0.8771992325782776
+            },
+            {
+              "x": 91.0,
+              "y": 85.0,
+              "confidence": 0.8354039788246155
+            },
+            {
+              "x": 140.0,
+              "y": 121.0,
+              "confidence": 0.10953622311353683
+            },
+            {
+              "x": 186.0,
+              "y": 149.0,
+              "confidence": 0.10335781425237656
+            },
+            {
+              "x": 47.0,
+              "y": 254.0,
+              "confidence": 0.10058818757534027
+            }
+          ],
+          "correct_peak_rank": 1,
+          "foreground_loss": 0.0006821250426582992,
+          "background_loss": 0.0014725379878655076,
+          "coordinate_l1_normalized": 0.00118294358253479,
+          "distance_to_counterpart_target": 91.77852630615234,
+          "closer_to_counterpart_than_own": false
+        },
+        "BL-d": {
+          "target": [
+            90.41046905517578,
+            85.11314392089844
+          ],
+          "prediction": [
+            91.0,
+            85.0
+          ],
+          "error_pixels": 0.6002901792526245,
+          "confidence": 0.9010791182518005,
+          "top_peaks": [
+            {
+              "x": 91.0,
+              "y": 85.0,
+              "confidence": 0.9010791182518005
+            },
+            {
+              "x": 182.0,
+              "y": 92.0,
+              "confidence": 0.8676002025604248
+            },
+            {
+              "x": 114.0,
+              "y": 203.0,
+              "confidence": 0.1873539686203003
+            },
+            {
+              "x": 68.0,
+              "y": 80.0,
+              "confidence": 0.09386929124593735
+            },
+            {
+              "x": 85.0,
+              "y": 34.0,
+              "confidence": 0.08047686517238617
+            }
+          ],
+          "correct_peak_rank": 1,
+          "foreground_loss": 0.0005243881605565548,
+          "background_loss": 0.0013596031349152327,
+          "coordinate_l1_normalized": 0.001372411847114563,
+          "distance_to_counterpart_target": 90.62494659423828,
+          "closer_to_counterpart_than_own": false
+        }
+      },
+      "collapses": []
+    },
+    {
+      "record_id": "Image128:object-2",
+      "class_id": 1,
+      "predicted_class_id": 1,
+      "image_quality_proxy": {
+        "contrast_std": 47.93868670804788,
+        "laplacian_variance": 2220.634285574468
+      },
+      "crop_context": {
+        "valid_content_box": [
+          63,
+          0,
+          192,
+          255
+        ],
+        "minimum_distal_target_to_content_edge_pixels": 17.631607055664062,
+        "context_flag": false
+      },
+      "channels": {
+        "BL-m": {
+          "target": [
+            84.51226806640625,
+            120.53315734863281
+          ],
+          "prediction": [
+            84.0,
+            120.0
+          ],
+          "error_pixels": 0.7393749356269836,
+          "confidence": 0.8709779381752014,
+          "top_peaks": [
+            {
+              "x": 84.0,
+              "y": 120.0,
+              "confidence": 0.8709779381752014
+            },
+            {
+              "x": 163.0,
+              "y": 108.0,
+              "confidence": 0.8255094885826111
+            },
+            {
+              "x": 124.0,
+              "y": 128.0,
+              "confidence": 0.6652226448059082
+            },
+            {
+              "x": 162.0,
+              "y": 89.0,
+              "confidence": 0.09760034829378128
+            },
+            {
+              "x": 79.0,
+              "y": 144.0,
+              "confidence": 0.08778897672891617
+            }
+          ],
+          "correct_peak_rank": 1,
+          "foreground_loss": 0.0017718933522701263,
+          "background_loss": 0.0017001634696498513,
+          "coordinate_l1_normalized": 0.002041846513748169,
+          "distance_to_counterpart_target": 78.88578033447266,
+          "closer_to_counterpart_than_own": false
+        },
+        "BL-d": {
+          "target": [
+            161.99951171875,
+            108.2083740234375
+          ],
+          "prediction": [
+            162.0,
+            108.0
+          ],
+          "error_pixels": 0.20837458968162537,
+          "confidence": 0.8671948313713074,
+          "top_peaks": [
+            {
+              "x": 162.0,
+              "y": 108.0,
+              "confidence": 0.8671948313713074
+            },
+            {
+              "x": 84.0,
+              "y": 121.0,
+              "confidence": 0.8542344570159912
+            },
+            {
+              "x": 158.0,
+              "y": 224.0,
+              "confidence": 0.22822247445583344
+            },
+            {
+              "x": 118.0,
+              "y": 127.0,
+              "confidence": 0.15565213561058044
+            },
+            {
+              "x": 174.0,
+              "y": 213.0,
+              "confidence": 0.11229404807090759
+            }
+          ],
+          "correct_peak_rank": 1,
+          "foreground_loss": 0.0007725224131718278,
+          "background_loss": 0.0013452069833874702,
+          "coordinate_l1_normalized": 0.00040793418884277344,
+          "distance_to_counterpart_target": 78.49476623535156,
+          "closer_to_counterpart_than_own": false
+        },
+        "RL-m": {
+          "target": [
+            157.71661376953125,
+            224.27340698242188
+          ],
+          "prediction": [
+            158.0,
+            224.0
+          ],
+          "error_pixels": 0.39377549290657043,
+          "confidence": 0.8742310404777527,
+          "top_peaks": [
+            {
+              "x": 158.0,
+              "y": 224.0,
+              "confidence": 0.8742310404777527
+            },
+            {
+              "x": 174.0,
+              "y": 214.0,
+              "confidence": 0.7847747802734375
+            },
+            {
+              "x": 155.0,
+              "y": 87.0,
+              "confidence": 0.1857256144285202
+            },
+            {
+              "x": 76.0,
+              "y": 97.0,
+              "confidence": 0.12526044249534607
+            },
+            {
+              "x": 119.0,
+              "y": 126.0,
+              "confidence": 0.103819839656353
+            }
+          ],
+          "correct_peak_rank": 1,
+          "foreground_loss": 0.0013090756256133318,
+          "background_loss": 0.0013007235247641802,
+          "coordinate_l1_normalized": 0.001087486743927002,
+          "distance_to_counterpart_target": 19.71136474609375,
+          "closer_to_counterpart_than_own": false
+        },
+        "RL-d": {
+          "target": [
+            174.36839294433594,
+            213.017578125
+          ],
+          "prediction": [
+            174.0,
+            213.0
+          ],
+          "error_pixels": 0.36881208419799805,
+          "confidence": 0.8386538028717041,
+          "top_peaks": [
+            {
+              "x": 174.0,
+              "y": 213.0,
+              "confidence": 0.8386538028717041
+            },
+            {
+              "x": 157.0,
+              "y": 223.0,
+              "confidence": 0.7152945399284363
+            },
+            {
+              "x": 154.0,
+              "y": 86.0,
+              "confidence": 0.11097487062215805
+            },
+            {
+              "x": 145.0,
+              "y": 210.0,
+              "confidence": 0.10185064375400543
+            },
+            {
+              "x": 76.0,
+              "y": 97.0,
+              "confidence": 0.09779570251703262
+            }
+          ],
+          "correct_peak_rank": 1,
+          "foreground_loss": 0.002618996426463127,
+          "background_loss": 0.0014882287941873074,
+          "coordinate_l1_normalized": 0.0007538497447967529,
+          "distance_to_counterpart_target": 19.805009841918945,
+          "closer_to_counterpart_than_own": false
+        }
+      },
+      "collapses": []
+    },
+    {
+      "record_id": "Image93:object-1",
+      "class_id": 2,
+      "predicted_class_id": 2,
+      "image_quality_proxy": {
+        "contrast_std": 46.96412631032717,
+        "laplacian_variance": 1022.1660547883454
+      },
+      "crop_context": {
+        "valid_content_box": [
+          43,
+          0,
+          212,
+          255
+        ],
+        "minimum_distal_target_to_content_edge_pixels": 35.36228942871094,
+        "context_flag": false
+      },
+      "channels": {
+        "BL-m": {
+          "target": [
+            82.9129638671875,
+            142.889404296875
+          ],
+          "prediction": [
+            83.0,
+            143.0
+          ],
+          "error_pixels": 0.14073626697063446,
+          "confidence": 0.8693989515304565,
+          "top_peaks": [
+            {
+              "x": 83.0,
+              "y": 143.0,
+              "confidence": 0.8693989515304565
+            },
+            {
+              "x": 177.0,
+              "y": 140.0,
+              "confidence": 0.8358739018440247
+            },
+            {
+              "x": 122.0,
+              "y": 120.0,
+              "confidence": 0.6671819090843201
+            },
+            {
+              "x": 181.0,
+              "y": 159.0,
+              "confidence": 0.1148744449019432
+            },
+            {
+              "x": 179.0,
+              "y": 105.0,
+              "confidence": 0.10800104588270187
+            }
+          ],
+          "correct_peak_rank": 1,
+          "foreground_loss": 0.0008669278468005359,
+          "background_loss": 0.0015934216789901257,
+          "coordinate_l1_normalized": 0.0003859996795654297,
+          "distance_to_counterpart_target": 93.703369140625,
+          "closer_to_counterpart_than_own": false
+        },
+        "BL-d": {
+          "target": [
+            176.63771057128906,
+            139.49281311035156
+          ],
+          "prediction": [
+            177.0,
+            139.0
+          ],
+          "error_pixels": 0.6116521954536438,
+          "confidence": 0.8936085104942322,
+          "top_peaks": [
+            {
+              "x": 177.0,
+              "y": 139.0,
+              "confidence": 0.8936085104942322
+            },
+            {
+              "x": 83.0,
+              "y": 143.0,
+              "confidence": 0.8477810621261597
+            },
+            {
+              "x": 91.0,
+              "y": 40.0,
+              "confidence": 0.15800796449184418
+            },
+            {
+              "x": 153.0,
+              "y": 27.0,
+              "confidence": 0.14136646687984467
+            },
+            {
+              "x": 121.0,
+              "y": 115.0,
+              "confidence": 0.13241338729858398
+            }
+          ],
+          "correct_peak_rank": 1,
+          "foreground_loss": 0.0008848541183397174,
+          "background_loss": 0.0012402944266796112,
+          "coordinate_l1_normalized": 0.0016701221466064453,
+          "distance_to_counterpart_target": 94.16739654541016,
+          "closer_to_counterpart_than_own": false
+        },
+        "RL-m": {
+          "target": [
+            90.6438217163086,
+            39.317935943603516
+          ],
+          "prediction": [
+            90.0,
+            40.0
+          ],
+          "error_pixels": 0.9379327297210693,
+          "confidence": 0.8810855746269226,
+          "top_peaks": [
+            {
+              "x": 90.0,
+              "y": 40.0,
+              "confidence": 0.8810855746269226
+            },
+            {
+              "x": 153.0,
+              "y": 27.0,
+              "confidence": 0.8359148502349854
+            },
+            {
+              "x": 167.0,
+              "y": 48.0,
+              "confidence": 0.7858349084854126
+            },
+            {
+              "x": 174.0,
+              "y": 161.0,
+              "confidence": 0.19668202102184296
+            },
+            {
+              "x": 75.0,
+              "y": 18.0,
+              "confidence": 0.1322767287492752
+            }
+          ],
+          "correct_peak_rank": 1,
+          "foreground_loss": 0.002041364787146449,
+          "background_loss": 0.001672297716140747,
+          "coordinate_l1_normalized": 0.0025896206498146057,
+          "distance_to_counterpart_target": 77.38212585449219,
+          "closer_to_counterpart_than_own": false
+        },
+        "RL-d": {
+          "target": [
+            167.03892517089844,
+            47.27994918823242
+          ],
+          "prediction": [
+            153.0,
+            27.0
+          ],
+          "error_pixels": 24.665111541748047,
+          "confidence": 0.8846610188484192,
+          "top_peaks": [
+            {
+              "x": 153.0,
+              "y": 27.0,
+              "confidence": 0.8846610188484192
+            },
+            {
+              "x": 167.0,
+              "y": 47.0,
+              "confidence": 0.8617246150970459
+            },
+            {
+              "x": 91.0,
+              "y": 39.0,
+              "confidence": 0.8333976864814758
+            },
+            {
+              "x": 75.0,
+              "y": 17.0,
+              "confidence": 0.11583568155765533
+            },
+            {
+              "x": 173.0,
+              "y": 160.0,
+              "confidence": 0.11520828306674957
+            }
+          ],
+          "correct_peak_rank": 2,
+          "foreground_loss": 0.0018093386897817254,
+          "background_loss": 0.0021973245311528444,
+          "coordinate_l1_normalized": 0.06702905148267746,
+          "distance_to_counterpart_target": 63.561187744140625,
+          "closer_to_counterpart_than_own": false
+        }
+      },
+      "collapses": []
+    },
+    {
+      "record_id": "Image141:object-3",
+      "class_id": 0,
+      "predicted_class_id": 0,
+      "image_quality_proxy": {
+        "contrast_std": 42.50374581802335,
+        "laplacian_variance": 1657.5652585959433
+      },
+      "crop_context": {
+        "valid_content_box": [
+          88,
+          0,
+          167,
+          255
+        ],
+        "minimum_distal_target_to_content_edge_pixels": 12.952125549316406,
+        "context_flag": false
+      },
+      "channels": {
+        "BL-m": {
+          "target": [
+            149.98873901367188,
+            148.1695098876953
+          ],
+          "prediction": [
+            101.0,
+            151.0
+          ],
+          "error_pixels": 49.07044219970703,
+          "confidence": 0.8922730684280396,
+          "top_peaks": [
+            {
+              "x": 101.0,
+              "y": 151.0,
+              "confidence": 0.8922730684280396
+            },
+            {
+              "x": 150.0,
+              "y": 148.0,
+              "confidence": 0.851967453956604
+            },
+            {
+              "x": 88.0,
+              "y": 231.0,
+              "confidence": 0.21300172805786133
+            },
+            {
+              "x": 88.0,
+              "y": 209.0,
+              "confidence": 0.15578049421310425
+            },
+            {
+              "x": 88.0,
+              "y": 239.0,
+              "confidence": 0.1436464637517929
+            }
+          ],
+          "correct_peak_rank": 2,
+          "foreground_loss": 0.0005958133260719478,
+          "background_loss": 0.0020548091270029545,
+          "coordinate_l1_normalized": 0.10120943188667297,
+          "distance_to_counterpart_target": 0.8101620674133301,
+          "closer_to_counterpart_than_own": true
+        },
+        "BL-d": {
+          "target": [
+            100.9521255493164,
+            150.19125366210938
+          ],
+          "prediction": [
+            150.0,
+            148.0
+          ],
+          "error_pixels": 49.096797943115234,
+          "confidence": 0.914923906326294,
+          "top_peaks": [
+            {
+              "x": 150.0,
+              "y": 148.0,
+              "confidence": 0.914923906326294
+            },
+            {
+              "x": 101.0,
+              "y": 151.0,
+              "confidence": 0.8830697536468506
+            },
+            {
+              "x": 88.0,
+              "y": 231.0,
+              "confidence": 0.1800282597541809
+            },
+            {
+              "x": 117.0,
+              "y": 28.0,
+              "confidence": 0.16373920440673828
+            },
+            {
+              "x": 88.0,
+              "y": 209.0,
+              "confidence": 0.1175234317779541
+            }
+          ],
+          "correct_peak_rank": 2,
+          "foreground_loss": 0.0017834329046308994,
+          "background_loss": 0.002114127855747938,
+          "coordinate_l1_normalized": 0.10007642209529877,
+          "distance_to_counterpart_target": 0.16988351941108704,
+          "closer_to_counterpart_than_own": true
+        }
+      },
+      "collapses": []
+    },
+    {
+      "record_id": "Image159:object-2",
+      "class_id": 1,
+      "predicted_class_id": 1,
+      "image_quality_proxy": {
+        "contrast_std": 33.53277064282966,
+        "laplacian_variance": 703.8778801414131
+      },
+      "crop_context": {
+        "valid_content_box": [
+          45,
+          0,
+          209,
+          255
+        ],
+        "minimum_distal_target_to_content_edge_pixels": 4.623382568359375,
+        "context_flag": true
+      },
+      "channels": {
+        "BL-m": {
+          "target": [
+            68.14429473876953,
+            90.32256317138672
+          ],
+          "prediction": [
+            68.0,
+            90.0
+          ],
+          "error_pixels": 0.3533666431903839,
+          "confidence": 0.8617454171180725,
+          "top_peaks": [
+            {
+              "x": 68.0,
+              "y": 90.0,
+              "confidence": 0.8617454171180725
+            },
+            {
+              "x": 162.0,
+              "y": 55.0,
+              "confidence": 0.8044329881668091
+            },
+            {
+              "x": 119.0,
+              "y": 101.0,
+              "confidence": 0.6473337411880493
+            },
+            {
+              "x": 100.0,
+              "y": 87.0,
+              "confidence": 0.0992652103304863
+            },
+            {
+              "x": 180.0,
+              "y": 99.0,
+              "confidence": 0.09122966974973679
+            }
+          ],
+          "correct_peak_rank": 1,
+          "foreground_loss": 0.0007918908377178013,
+          "background_loss": 0.001466796500608325,
+          "coordinate_l1_normalized": 0.0009118318557739258,
+          "distance_to_counterpart_target": 100.0611572265625,
+          "closer_to_counterpart_than_own": false
+        },
+        "BL-d": {
+          "target": [
+            161.82057189941406,
+            55.21586990356445
+          ],
+          "prediction": [
+            162.0,
+            55.0
+          ],
+          "error_pixels": 0.2807031571865082,
+          "confidence": 0.8923029899597168,
+          "top_peaks": [
+            {
+              "x": 162.0,
+              "y": 55.0,
+              "confidence": 0.8923029899597168
+            },
+            {
+              "x": 68.0,
+              "y": 91.0,
+              "confidence": 0.8642638325691223
+            },
+            {
+              "x": 129.0,
+              "y": 211.0,
+              "confidence": 0.2256934642791748
+            },
+            {
+              "x": 205.0,
+              "y": 184.0,
+              "confidence": 0.14336471259593964
+            },
+            {
+              "x": 114.0,
+              "y": 98.0,
+              "confidence": 0.12692959606647491
+            }
+          ],
+          "correct_peak_rank": 1,
+          "foreground_loss": 0.003322566393762827,
+          "background_loss": 0.0012856211978942156,
+          "coordinate_l1_normalized": 0.0007720664143562317,
+          "distance_to_counterpart_target": 100.28248596191406,
+          "closer_to_counterpart_than_own": false
+        },
+        "RL-m": {
+          "target": [
+            128.78501892089844,
+            211.27586364746094
+          ],
+          "prediction": [
+            129.0,
+            211.0
+          ],
+          "error_pixels": 0.34973934292793274,
+          "confidence": 0.8979310989379883,
+          "top_peaks": [
+            {
+              "x": 129.0,
+              "y": 211.0,
+              "confidence": 0.8979310989379883
+            },
+            {
+              "x": 205.0,
+              "y": 184.0,
+              "confidence": 0.8320282697677612
+            },
+            {
+              "x": 160.0,
+              "y": 62.0,
+              "confidence": 0.16916418075561523
+            },
+            {
+              "x": 121.0,
+              "y": 99.0,
+              "confidence": 0.11220435798168182
+            },
+            {
+              "x": 64.0,
+              "y": 76.0,
+              "confidence": 0.10860763490200043
+            }
+          ],
+          "correct_peak_rank": 1,
+          "foreground_loss": 0.00034670528839342296,
+          "background_loss": 0.001278307638131082,
+          "coordinate_l1_normalized": 0.0009586811065673828,
+          "distance_to_counterpart_target": 80.06871032714844,
+          "closer_to_counterpart_than_own": false
+        },
+        "RL-d": {
+          "target": [
+            204.37661743164062,
+            183.99325561523438
+          ],
+          "prediction": [
+            204.0,
+            184.0
+          ],
+          "error_pixels": 0.37667784094810486,
+          "confidence": 0.8748536109924316,
+          "top_peaks": [
+            {
+              "x": 204.0,
+              "y": 184.0,
+              "confidence": 0.8748536109924316
+            },
+            {
+              "x": 128.0,
+              "y": 211.0,
+              "confidence": 0.7486720085144043
+            },
+            {
+              "x": 209.0,
+              "y": 78.0,
+              "confidence": 0.09308968484401703
+            },
+            {
+              "x": 158.0,
+              "y": 66.0,
+              "confidence": 0.08805300295352936
+            },
+            {
+              "x": 123.0,
+              "y": 96.0,
+              "confidence": 0.08404728770256042
+            }
+          ],
+          "correct_peak_rank": 1,
+          "foreground_loss": 0.0008435096824541688,
+          "background_loss": 0.0014749657129868865,
+          "coordinate_l1_normalized": 0.000748753547668457,
+          "distance_to_counterpart_target": 80.0079116821289,
+          "closer_to_counterpart_than_own": false
+        }
+      },
+      "collapses": []
+    },
+    {
+      "record_id": "Image148:object-4",
+      "class_id": 1,
+      "predicted_class_id": 1,
+      "image_quality_proxy": {
+        "contrast_std": 40.404968691487404,
+        "laplacian_variance": 621.8878121159423
+      },
+      "crop_context": {
+        "valid_content_box": [
+          57,
+          0,
+          198,
+          255
+        ],
+        "minimum_distal_target_to_content_edge_pixels": 14.1387939453125,
+        "context_flag": false
+      },
+      "channels": {
+        "BL-m": {
+          "target": [
+            170.644775390625,
+            122.41796875
+          ],
+          "prediction": [
+            171.0,
+            122.0
+          ],
+          "error_pixels": 0.5485274791717529,
+          "confidence": 0.861015260219574,
+          "top_peaks": [
+            {
+              "x": 171.0,
+              "y": 122.0,
+              "confidence": 0.861015260219574
+            },
+            {
+              "x": 86.0,
+              "y": 138.0,
+              "confidence": 0.8496549129486084
+            },
+            {
+              "x": 128.0,
+              "y": 144.0,
+              "confidence": 0.6455892324447632
+            },
+            {
+              "x": 168.0,
+              "y": 141.0,
+              "confidence": 0.08589120954275131
+            },
+            {
+              "x": 89.0,
+              "y": 114.0,
+              "confidence": 0.0797518938779831
+            }
+          ],
+          "correct_peak_rank": 1,
+          "foreground_loss": 0.0007455832092091441,
+          "background_loss": 0.0017134813824668527,
+          "coordinate_l1_normalized": 0.0015101432800292969,
+          "distance_to_counterpart_target": 86.22550964355469,
+          "closer_to_counterpart_than_own": false
+        },
+        "BL-d": {
+          "target": [
+            86.24765014648438,
+            137.8706512451172
+          ],
+          "prediction": [
+            170.0,
+            122.0
+          ],
+          "error_pixels": 85.24279022216797,
+          "confidence": 0.9149470925331116,
+          "top_peaks": [
+            {
+              "x": 170.0,
+              "y": 122.0,
+              "confidence": 0.9149470925331116
+            },
+            {
+              "x": 86.0,
+              "y": 138.0,
+              "confidence": 0.8622521758079529
+            },
+            {
+              "x": 124.0,
+              "y": 235.0,
+              "confidence": 0.1804768443107605
+            },
+            {
+              "x": 123.0,
+              "y": 146.0,
+              "confidence": 0.13718318939208984
+            },
+            {
+              "x": 88.0,
+              "y": 242.0,
+              "confidence": 0.12520024180412292
+            }
+          ],
+          "correct_peak_rank": 2,
+          "foreground_loss": 0.0008078289683908224,
+          "background_loss": 0.001462984480895102,
+          "coordinate_l1_normalized": 0.1945761740207672,
+          "distance_to_counterpart_target": 0.7683964967727661,
+          "closer_to_counterpart_than_own": true
+        },
+        "RL-m": {
+          "target": [
+            125.09525299072266,
+            234.87457275390625
+          ],
+          "prediction": [
+            125.0,
+            235.0
+          ],
+          "error_pixels": 0.15749643743038177,
+          "confidence": 0.8725860714912415,
+          "top_peaks": [
+            {
+              "x": 125.0,
+              "y": 235.0,
+              "confidence": 0.8725860714912415
+            },
+            {
+              "x": 88.0,
+              "y": 242.0,
+              "confidence": 0.8278866410255432
+            },
+            {
+              "x": 81.0,
+              "y": 113.0,
+              "confidence": 0.16127432882785797
+            },
+            {
+              "x": 168.0,
+              "y": 104.0,
+              "confidence": 0.11377229541540146
+            },
+            {
+              "x": 130.0,
+              "y": 144.0,
+              "confidence": 0.10373537242412567
+            }
+          ],
+          "correct_peak_rank": 1,
+          "foreground_loss": 0.0019181073876097798,
+          "background_loss": 0.0012847648467868567,
+          "coordinate_l1_normalized": 0.00043101608753204346,
+          "distance_to_counterpart_target": 37.58378982543945,
+          "closer_to_counterpart_than_own": false
+        },
+        "RL-d": {
+          "target": [
+            87.87605285644531,
+            240.8612060546875
+          ],
+          "prediction": [
+            88.0,
+            241.0
+          ],
+          "error_pixels": 0.1860823929309845,
+          "confidence": 0.8724339604377747,
+          "top_peaks": [
+            {
+              "x": 88.0,
+              "y": 241.0,
+              "confidence": 0.8724339604377747
+            },
+            {
+              "x": 124.0,
+              "y": 234.0,
+              "confidence": 0.7972393035888672
+            },
+            {
+              "x": 81.0,
+              "y": 112.0,
+              "confidence": 0.10213444381952286
+            },
+            {
+              "x": 168.0,
+              "y": 104.0,
+              "confidence": 0.08742519468069077
+            },
+            {
+              "x": 194.0,
+              "y": 234.0,
+              "confidence": 0.08191132545471191
+            }
+          ],
+          "correct_peak_rank": 1,
+          "foreground_loss": 0.0020565965678542852,
+          "background_loss": 0.0016058965120464563,
+          "coordinate_l1_normalized": 0.0005131661891937256,
+          "distance_to_counterpart_target": 37.59758758544922,
+          "closer_to_counterpart_than_own": false
+        }
+      },
+      "collapses": [
+        {
+          "pair": [
+            "BL-m",
+            "BL-d"
+          ],
+          "distance_pixels": 1.0
+        }
+      ]
+    },
+    {
+      "record_id": "Image103:object-1",
+      "class_id": 0,
+      "predicted_class_id": 0,
+      "image_quality_proxy": {
+        "contrast_std": 37.400537069305564,
+        "laplacian_variance": 1373.0397371957322
+      },
+      "crop_context": {
+        "valid_content_box": [
+          100,
+          0,
+          154,
+          255
+        ],
+        "minimum_distal_target_to_content_edge_pixels": 9.273513793945312,
+        "context_flag": false
+      },
+      "channels": {
+        "BL-m": {
+          "target": [
+            135.58499145507812,
+            102.60423278808594
+          ],
+          "prediction": [
+            136.0,
+            103.0
+          ],
+          "error_pixels": 0.5734664797782898,
+          "confidence": 0.8623465299606323,
+          "top_peaks": [
+            {
+              "x": 136.0,
+              "y": 103.0,
+              "confidence": 0.8623465299606323
+            },
+            {
+              "x": 109.0,
+              "y": 108.0,
+              "confidence": 0.8208584785461426
+            },
+            {
+              "x": 100.0,
+              "y": 251.0,
+              "confidence": 0.37551942467689514
+            },
+            {
+              "x": 110.0,
+              "y": 129.0,
+              "confidence": 0.07999081909656525
+            },
+            {
+              "x": 130.0,
+              "y": 87.0,
+              "confidence": 0.07897404581308365
+            }
+          ],
+          "correct_peak_rank": 1,
+          "foreground_loss": 0.0014674708945676684,
+          "background_loss": 0.002056933008134365,
+          "coordinate_l1_normalized": 0.0015835464000701904,
+          "distance_to_counterpart_target": 27.23271942138672,
+          "closer_to_counterpart_than_own": false
+        },
+        "BL-d": {
+          "target": [
+            109.27351379394531,
+            108.22647094726562
+          ],
+          "prediction": [
+            109.0,
+            108.0
+          ],
+          "error_pixels": 0.3551040589809418,
+          "confidence": 0.8744182586669922,
+          "top_peaks": [
+            {
+              "x": 109.0,
+              "y": 108.0,
+              "confidence": 0.8744182586669922
+            },
+            {
+              "x": 136.0,
+              "y": 103.0,
+              "confidence": 0.8464632034301758
+            },
+            {
+              "x": 100.0,
+              "y": 251.0,
+              "confidence": 0.2532710134983063
+            },
+            {
+              "x": 135.0,
+              "y": 207.0,
+              "confidence": 0.1557319164276123
+            },
+            {
+              "x": 130.0,
+              "y": 87.0,
+              "confidence": 0.08821363002061844
+            }
+          ],
+          "correct_peak_rank": 1,
+          "foreground_loss": 0.001032701344229281,
+          "background_loss": 0.0021345335990190506,
+          "coordinate_l1_normalized": 0.0009765326976776123,
+          "distance_to_counterpart_target": 27.127037048339844,
+          "closer_to_counterpart_than_own": false
+        }
+      },
+      "collapses": []
+    }
+  ],
+  "remaining_collapses": [
+    {
+      "record_id": "Image148:object-4",
+      "pair": [
+        "BL-m",
+        "BL-d"
+      ],
+      "distance_pixels": 1.0
+    }
+  ],
+  "affected_review_cases": 4,
+  "reviewer_bundle": "C:\\Users\\ADMIN\\Downloads\\periodontal-annotation-review\\artifacts\\perio-kpt-landmarks\\gate3\\v21_failure_analysis_v1\\expert_review_package\\reviewer_bundle",
+  "interpretation": {
+    "label_ambiguity": "requires blinded dental-expert review; not inferred from model error alone",
+    "source_labels_modified": false
+  }
+}

@@ -58,3 +58,9 @@ A later pilot will use one fold only. Full five-fold training will require separ
 ## Intended inference wording
 
 The connected research output will use a temporary detected-tooth index, mesial and distal RBL when assessable, the highest estimated surface, and acceptable/uncertain landmark confidence. Patient-facing wording is limited to "bone loss may be present" and "clinical periodontal examination required." No FDI number is assigned without a validated numbering model.
+
+## Connected-inference coordinate withholding rationale
+
+The connected preview does not emit a CEJ/bone coordinate pair unless at least one root-landmark hypothesis has sufficient confidence and the resulting CEJ-to-bone geometry is valid along the CEJ-to-root axis. This is a deliberate conservative dependency: anatomical ordering cannot be checked without a trustworthy root axis. Therefore, low root confidence can suppress CEJ and bone coordinates even when their own heatmap maxima exceed their channel thresholds.
+
+This rule lowers displayed landmark and surface coverage by design. It must be reported as `surface_pair_incomplete`, not as evidence that the CEJ or bone channel itself was below threshold and not as `invalid_geometry` unless a confident root hypothesis actually produces invalid geometry. Root-specific and auxiliary coordinates remain withheld while root class/applicability is unknown. Any future policy that displays CEJ/bone points without root-axis validation is a new inference policy and requires a versioned Validation-only comparison; it must not be introduced as a presentation-only change.

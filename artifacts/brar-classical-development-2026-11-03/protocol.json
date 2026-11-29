@@ -1,0 +1,18 @@
+{
+  "status": "development_comparison",
+  "methods": [
+    "rbf_svm",
+    "xgboost"
+  ],
+  "feature_extractor": "frozen ImageNet ResNet-18, 512-dimensional global-average-pooled embedding",
+  "image_processing": "grayscale repeated to 3 channels; resize 384x768; ImageNet normalization",
+  "folds": 5,
+  "fold_seed": 42,
+  "test_evaluated": false,
+  "development_count": 839,
+  "excluded_test_count": 149,
+  "patient_independence": "UNVERIFIED",
+  "manifest_sha256": "5270740b154232179e812d0bae342b4b500260c606dde237e7fa173f01ccf0ec",
+  "feature_tuning": "fixed a priori settings; no search on fold outcomes",
+  "interpretation": "Hybrid frozen-CNN-feature pipelines, not end-to-end CNN training and not CNN-free image pipelines."
+}

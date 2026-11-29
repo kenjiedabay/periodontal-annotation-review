@@ -1,0 +1,166 @@
+{
+  "baseline": {
+    "overall": {
+      "count": 703,
+      "mean_pixel_error": 35.68524731199629,
+      "pck_0.05": 0.4864864864864865,
+      "pck_0.10": 0.5561877667140825
+    },
+    "per_landmark": {
+      "CEJ-m": {
+        "count": 105,
+        "mean_pixel_error": 34.89840586618298
+      },
+      "BL-m": {
+        "count": 106,
+        "mean_pixel_error": 33.07390876603105
+      },
+      "RL-m": {
+        "count": 42,
+        "mean_pixel_error": 39.350984221446545
+      },
+      "CEJ-d": {
+        "count": 106,
+        "mean_pixel_error": 36.22078585843926
+      },
+      "BL-d": {
+        "count": 105,
+        "mean_pixel_error": 36.89811904563228
+      },
+      "RL-d": {
+        "count": 43,
+        "mean_pixel_error": 59.45205766022237
+      },
+      "RL-c": {
+        "count": 70,
+        "mean_pixel_error": 53.30136249585147
+      },
+      "FA": {
+        "count": 42,
+        "mean_pixel_error": 16.84469305438567
+      },
+      "FBL-m": {
+        "count": 42,
+        "mean_pixel_error": 18.2890350994163
+      },
+      "FBL-d": {
+        "count": 42,
+        "mean_pixel_error": 18.73724620331755
+      },
+      "ARR": {
+        "count": 0,
+        "mean_pixel_error": null
+      }
+    },
+    "by_root_class": {
+      "single_root": {
+        "count": 318,
+        "mean_pixel_error": 31.01133484343921
+      },
+      "double_root": {
+        "count": 306,
+        "mean_pixel_error": 38.34371729048342
+      },
+      "triple_root": {
+        "count": 79,
+        "mean_pixel_error": 44.20185935736456
+      }
+    },
+    "rbl": {
+      "mesial": {
+        "count": 97,
+        "mae": 30.951128112227035,
+        "rmse": 49.1967012377317,
+        "invalid": 7
+      },
+      "distal": {
+        "count": 97,
+        "mae": 30.854617471063545,
+        "rmse": 48.18873249720274,
+        "invalid": 6
+      }
+    }
+  },
+  "geometry_pilot": {
+    "overall": {
+      "count": 703,
+      "mean_pixel_error": 41.14621837535785,
+      "pck_0.05": 0.4267425320056899,
+      "pck_0.10": 0.4907539118065434
+    },
+    "per_landmark": {
+      "CEJ-m": {
+        "count": 105,
+        "mean_pixel_error": 34.898720963972494
+      },
+      "BL-m": {
+        "count": 106,
+        "mean_pixel_error": 36.29407510889061
+      },
+      "RL-m": {
+        "count": 42,
+        "mean_pixel_error": 90.71416910768284
+      },
+      "CEJ-d": {
+        "count": 106,
+        "mean_pixel_error": 34.85156550991396
+      },
+      "BL-d": {
+        "count": 105,
+        "mean_pixel_error": 34.396695392816866
+      },
+      "RL-d": {
+        "count": 43,
+        "mean_pixel_error": 70.87091044672756
+      },
+      "RL-c": {
+        "count": 70,
+        "mean_pixel_error": 63.81660636161226
+      },
+      "FA": {
+        "count": 42,
+        "mean_pixel_error": 15.061035534804423
+      },
+      "FBL-m": {
+        "count": 42,
+        "mean_pixel_error": 15.906390584330492
+      },
+      "FBL-d": {
+        "count": 42,
+        "mean_pixel_error": 35.311816685045635
+      },
+      "ARR": {
+        "count": 0,
+        "mean_pixel_error": null
+      }
+    },
+    "by_root_class": {
+      "single_root": {
+        "count": 318,
+        "mean_pixel_error": 34.96950193462632
+      },
+      "double_root": {
+        "count": 306,
+        "mean_pixel_error": 46.51512447256716
+      },
+      "triple_root": {
+        "count": 79,
+        "mean_pixel_error": 45.21344068430191
+      }
+    },
+    "rbl": {
+      "mesial": {
+        "count": 90,
+        "mae": 49.024872251355376,
+        "rmse": 76.66427285765096,
+        "invalid": 14
+      },
+      "distal": {
+        "count": 93,
+        "mae": 37.61358774195498,
+        "rmse": 54.374577392179596,
+        "invalid": 10
+      }
+    }
+  }
+}

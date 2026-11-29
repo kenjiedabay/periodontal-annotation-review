@@ -1,0 +1,107 @@
+{
+  "batch_id": "denpar-correction-calibration-v1",
+  "purpose": "10-case assisted structural correction usability pilot; not an evaluation sample",
+  "selection": "First 10 Training entries ordered by SHA256(correction-v1:case_id)",
+  "entries": [
+    {
+      "case_id": "denpar-Training-80",
+      "source_id": "80",
+      "partition": "Training",
+      "flag": "multiple_apex_candidates",
+      "image_hash": "f9cfc2cfe92e6799f5f822bdbbcc59b41d4c7e25a40ed97487b7d4948d3531ce",
+      "annotation_hash": "bbbc339c01a2dd7712cbf1628973d2f54615842f8239eb6a09ffa883cc550fd4",
+      "width": 1171,
+      "height": 886
+    },
+    {
+      "case_id": "denpar-Training-1029",
+      "source_id": "1029",
+      "partition": "Training",
+      "flag": "high_confidence_non_clipped",
+      "image_hash": "68f82ad2c9e5d67a681a6e8766de696e45e880bea635d8dd687f00a6b4b757db",
+      "annotation_hash": "5f61bcea40c698a8d12be6eb363d4a0b7ec50835ff9e38677b54b815223f4ccf",
+      "width": 1168,
+      "height": 883
+    },
+    {
+      "case_id": "denpar-Training-82",
+      "source_id": "82",
+      "partition": "Training",
+      "flag": "clipped_or_boundary",
+      "image_hash": "80b8d9f31a013c1240f34ed7cc510e1d1bc15e99ca0ce2acc965f286a88c529b",
+      "annotation_hash": "7b898aef2296b2620e752bfa6f7b37c2588a4daa05baa1b812573a4bd5bdb256",
+      "width": 885,
+      "height": 1167
+    },
+    {
+      "case_id": "denpar-Training-355",
+      "source_id": "355",
+      "partition": "Training",
+      "flag": "ambiguous_bone_line",
+      "image_hash": "ec502a15248e4e9d41866fc0b4fef1073d86f86641e6f59b8aef0c5ecdc92817",
+      "annotation_hash": "334e335a93bcfb760cf54989fe74a50cce16c4c2e5530740391a021d7008dec0",
+      "width": 885,
+      "height": 1167
+    },
+    {
+      "case_id": "denpar-Training-123",
+      "source_id": "123",
+      "partition": "Training",
+      "flag": "ambiguous_bone_line",
+      "image_hash": "4f4461a1273f0fe44cd91aa76e82137a8896354111e53c54337f4f8d6ce151a6",
+      "annotation_hash": "c81c0c3860fd90d3a5f2cf66d64dc347b929f8fdf6037142ad89d0c8f687211f",
+      "width": 885,
+      "height": 1167
+    },
+    {
+      "case_id": "denpar-Training-3",
+      "source_id": "3",
+      "partition": "Training",
+      "flag": "ambiguous_bone_line",
+      "image_hash": "dd224b7a0df8e83f5c56fff40712a33444a9a15ee53a55250876f5ba24a400a1",
+      "annotation_hash": "9edbfff3a55f3cfce72fdb38c0bea7af7b94331b24699c23eda2a0d8f4bdbcf5",
+      "width": 885,
+      "height": 1167
+    },
+    {
+      "case_id": "denpar-Training-76",
+      "source_id": "76",
+      "partition": "Training",
+      "flag": "high_confidence_non_clipped",
+      "image_hash": "d5575020ffb3d545969c9cab17ad8990e7666fe7792214f125c0ccf4978e7b72",
+      "annotation_hash": "df9882a344e5fbbc36aa23f307d973d4540c928b100ea6414bdf572ef1872366",
+      "width": 886,
+      "height": 1171
+    },
+    {
+      "case_id": "denpar-Training-560",
+      "source_id": "560",
+      "partition": "Training",
+      "flag": "multiple_apex_candidates",
+      "image_hash": "65925c0eb82fa214644775ebd09b003e1c22294f5aea427d174b8139ce3441f3",
+      "annotation_hash": "5f817234cb61c0c8f14dd12f1372e4dab6f5a3e9e02ccb82c0493e3e97ce0406",
+      "width": 785,
+      "height": 1077
+    },
+    {
+      "case_id": "denpar-Training-91",
+      "source_id": "91",
+      "partition": "Training",
+      "flag": "multiple_apex_candidates",
+      "image_hash": "a29b1f8438dd6d680285692867f99d7312d39face5927c966a332ad87424eff5",
+      "annotation_hash": "6e30fd66a7995ed71aaf73eadbe5129cbad6755c069ac4b2dce9bcbd7a5fbad5",
+      "width": 1171,
+      "height": 886
+    },
+    {
+      "case_id": "denpar-Training-1175",
+      "source_id": "1175",
+      "partition": "Training",
+      "flag": "multiple_apex_candidates",
+      "image_hash": "8fcb0f5223ec85aeb4a8c074b560f6269b84ecc61e8159277b178042eec8f803",
+      "annotation_hash": "8a0b6d15577c306e520a0a77a41712de360a4354c6506eb89943939f8987ba8b",
+      "width": 791,
+      "height": 886
+    }
+  ]
+}

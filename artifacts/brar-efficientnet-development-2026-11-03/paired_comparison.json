@@ -1,0 +1,38 @@
+{
+  "records": 839,
+  "test_evaluated": false,
+  "patient_independence": "UNVERIFIED",
+  "point_metrics": {
+    "resnet18": {
+      "accuracy": 0.6150178784266984,
+      "macro_f1": 0.5896968933457633,
+      "qwk": 0.49708957063018233,
+      "ordinal_mae": 0.4064362336114422,
+      "recall_per_level": [
+        0.6319444444444444,
+        0.6491596638655462,
+        0.5296803652968036
+      ]
+    },
+    "efficientnet_b0": {
+      "accuracy": 0.6400476758045291,
+      "macro_f1": 0.623327706696326,
+      "qwk": 0.5592039620210425,
+      "ordinal_mae": 0.3778307508939213,
+      "recall_per_level": [
+        0.7083333333333334,
+        0.6323529411764706,
+        0.6118721461187214
+      ]
+    }
+  },
+  "efficientnet_minus_resnet_macro_f1": {
+    "point": 0.03363081335056273,
+    "bootstrap_95_percentile_ci": [
+      -0.0032527149216749706,
+      0.06829730664221954
+    ],
+    "resamples": 2000,
+    "seed": 42
+  }
+}

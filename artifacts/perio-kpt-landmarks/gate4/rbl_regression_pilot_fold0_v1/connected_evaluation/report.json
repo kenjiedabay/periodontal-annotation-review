@@ -1,0 +1,31 @@
+{
+  "condition": "B: DenPAR predicted tooth box -> 20% expanded crop -> direct RBL model",
+  "matched_teeth": 106,
+  "missed_teeth": 0,
+  "minimum_match_iou": 0.5,
+  "metrics": {
+    "mesial": {
+      "paired_count": 106,
+      "mae_percentage_points": 5.442311768900945,
+      "rmse_percentage_points": 6.783155749631078,
+      "acceptable_count": 2,
+      "acceptable_coverage": 0.018867924528301886,
+      "mean_root_class_spread": 0.42181168862108914
+    },
+    "distal": {
+      "paired_count": 104,
+      "mae_percentage_points": 6.78750246440025,
+      "rmse_percentage_points": 8.534523906644939,
+      "acceptable_count": 0,
+      "acceptable_coverage": 0.0,
+      "mean_root_class_spread": 0.4174169393686148
+    }
+  },
+  "root_class_note": "Ground-truth root class used only to isolate detector-crop error; frontend has no validated root-class input.",
+  "frontend_ready": false,
+  "reasons": [
+    "category coverage must be adequate",
+    "root-class inference is not validated",
+    "dentist label review remains incomplete"
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "dataset": "C:\\Users\\ADMIN\\Downloads\\periodontal-annotation-review\\datasets\\prepared\\project_dataset\\gingivitis_clean_v1\\cleaned\\Dataset",
+  "output": "C:\\Users\\ADMIN\\Downloads\\periodontal-annotation-review\\artifacts\\gingivitis-detection\\ordinal-v2-smoke-20260930-01",
+  "epochs": 1,
+  "batch_size": 1,
+  "accumulation": 2,
+  "workers": 2,
+  "seed": 42,
+  "min_size": 512,
+  "max_size": 768,
+  "decode_max_side": 1024,
+  "lr": 0.0025,
+  "batch_cooldown": 0.1,
+  "pause_c": 72,
+  "resume_c": 65,
+  "stop_c": 78,
+  "smoke": true,
+  "patience": 3,
+  "min_delta": 0.0001,
+  "ordinal_weight": 0.2,
+  "smoke_train_samples": 8,
+  "smoke_val_samples": 4
+}

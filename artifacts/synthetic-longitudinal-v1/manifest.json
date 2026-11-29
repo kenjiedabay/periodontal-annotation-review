@@ -1,0 +1,43 @@
+{
+  "dataset_name": "simulated longitudinal periodontal trajectories",
+  "dataset_status": "SYNTHETIC_SIMULATION_NOT_CLINICALLY_VALIDATED",
+  "generator_version": "synthetic-longitudinal-v1",
+  "created_utc": "2026-11-09T06:50:50.150433+00:00",
+  "random_seed": 20261109,
+  "patients": 500,
+  "time_months": [
+    0,
+    12,
+    36,
+    60
+  ],
+  "records": 2000,
+  "scenario_counts": {
+    "faster_change": 107,
+    "slow_change": 230,
+    "stable": 163
+  },
+  "assumptions": {
+    "baseline_rbl_percent": "Normal(mean=25.0, sd=10.0), clipped to [5.0, 60.0]",
+    "scenario_annual_rbl_change_percentage_points": {
+      "stable": 0.0,
+      "slow_change": 0.5,
+      "faster_change": 1.5
+    },
+    "patient_rate_noise_percentage_points_per_year": 0.15,
+    "observed_measurement_noise_percentage_points": 1.5,
+    "followup_missing_probability": 0.15
+  },
+  "allowed_uses": [
+    "prototype development",
+    "visualisation",
+    "software and data-pipeline testing",
+    "sensitivity analysis"
+  ],
+  "prohibited_uses": [
+    "clinical progression forecasting validation",
+    "replacement for observed patient follow-up",
+    "final validation or test-set records",
+    "claims of clinical accuracy or generalisability"
+  ]
+}

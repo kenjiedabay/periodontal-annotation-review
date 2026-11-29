@@ -1,0 +1,21 @@
+{
+  "dataset": "C:\\Users\\ADMIN\\Downloads\\periodontal-annotation-review\\datasets\\prepared\\project_dataset\\gingivitis_clean_v1\\cleaned\\Dataset",
+  "split_manifest": "C:\\Users\\ADMIN\\Downloads\\periodontal-annotation-review\\artifacts\\gingivitis-image-level-split-v2\\split_manifest.csv",
+  "output": "artifacts\\gingivitis-detection\\two-stage-v5-balanced-mgi-pilot-w0",
+  "torch_cache": "C:\\Users\\ADMIN\\Downloads\\periodontal-annotation-review\\.torch-cache",
+  "legacy_checkpoint": "C:\\Users\\ADMIN\\Downloads\\periodontal-annotation-review\\artifacts\\gingivitis-detection\\pilot-20260930-01\\best.pt",
+  "legacy_analysis": "C:\\Users\\ADMIN\\Downloads\\periodontal-annotation-review\\artifacts\\gingivitis-detection\\pilot-20260930-01\\validation_analysis_v1\\analysis_report.json",
+  "detector_epochs": 5,
+  "detector_checkpoint": null,
+  "classifier_epochs": 5,
+  "classifier_batch": 16,
+  "classifier_balanced_sampling": true,
+  "workers": 0,
+  "seed": 42,
+  "patience": 2,
+  "cooldown": 0.05,
+  "split_manifest_sha256": "eca26af6d4857a13cb7fa22ea09cbab0aae72be57f58419b6a14ce1eb2d5f0e8",
+  "architecture": "class-agnostic Faster R-CNN + ResNet-18 dual-head ordinal classifier",
+  "test_split_used": false,
+  "source_labels_modified": false
+}

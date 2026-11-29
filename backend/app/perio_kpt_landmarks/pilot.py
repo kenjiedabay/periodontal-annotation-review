@@ -1,5 +1,5 @@
 """Controlled fold-0 Condition-A pilot; architecture and holdout are locked."""
-
+#pilot.py
 from __future__ import annotations
 
 import argparse
@@ -19,6 +19,7 @@ from .checkpointing import (load_exact_checkpoint, save_exact_checkpoint,
                             seed_worker, worker_seed_config)
 from .geometry import calculate_rbl
 from .model import PerioLandmarkNet, balanced_masked_heatmap_loss
+from .auxiliary import target_guided_anatomical_consistency_loss
 from .schema import LANDMARK_NAMES, OBJECT_CLASS_NAMES, TOOTH_CLASSES, rbl_indices
 from .thermal import ThermalMonitor
 from .train import DEFAULT_ENCODER, DEFAULT_MANIFEST, seed_everything
@@ -29,7 +30,7 @@ OUTPUT = ROOT / "artifacts/perio-kpt-landmarks/gate2/pilot_fold0"
 DEFAULT_RESUMABLE_OUTPUT = ROOT / "artifacts/perio-kpt-landmarks/gate2/pilot_fold0_30epoch_resumable_v1"
 
 
-def run_epoch(model, loader, device, monitor, optimizer=None, scaler=None) -> float:
+def run_epoch(model, loader, device, monitor, optimizer=None, scaler=None, geometry=False) -> float:
     training = optimizer is not None
     model.train(training); values = []
     for batch in loader:
@@ -41,7 +42,12 @@ def run_epoch(model, loader, device, monitor, optimizer=None, scaler=None) -> fl
         content = batch["valid_content"].to(device, non_blocking=True)
         if training: optimizer.zero_grad(set_to_none=True)
         with torch.set_grad_enabled(training), torch.amp.autocast("cuda", enabled=True):
-            loss, _ = balanced_masked_heatmap_loss(model(images), targets, available, content)
+            logits = model(images)
+            loss, _ = balanced_masked_heatmap_loss(logits, targets, available, content)
+            if geometry:
+                loss = loss + target_guided_anatomical_consistency_loss(
+                    logits, batch["points"].to(device), available,
+                    batch["class_id"].to(device), content)
         if not torch.isfinite(loss): raise FloatingPointError("non-finite pilot loss")
         if training:
             scaler.scale(loss).backward(); scaler.unscale_(optimizer)
@@ -153,6 +159,7 @@ def run(args) -> dict:
     scaler = torch.amp.GradScaler("cuda", enabled=True)
     config = {"fold": 0, "maximum_epochs": args.epochs, "seed": 42, "image_size": 256,
               "batch_size": 4, "workers": 2, "amp": True, "augmentation": "none",
+              "target_guided_geometry": bool(args.geometry),
               "allowed_classes": [0,1,2], "train_records": len(train_data),
               "validation_records": len(validation_data), "encoder_weights": str(DEFAULT_ENCODER),
               "manifest_sha256": manifest["manifest_sha256"], "early_stopping_patience": args.patience}
@@ -177,8 +184,8 @@ def run(args) -> dict:
     try:
         for epoch in range(start_epoch, args.epochs + 1):
             try:
-                train_loss = run_epoch(model, train_loader, device, monitor, optimizer, scaler)
-                validation_loss = run_epoch(model, validation_loader, device, monitor)
+                train_loss = run_epoch(model, train_loader, device, monitor, optimizer, scaler, args.geometry)
+                validation_loss = run_epoch(model, validation_loader, device, monitor, geometry=args.geometry)
             except RuntimeError as error:
                 if str(error) != "thermal_stop": raise
                 thermal_stop = True
@@ -253,6 +260,7 @@ def main() -> None:
     parser.add_argument("--fold", type=int, required=True); parser.add_argument("--epochs", type=int, default=10)
     parser.add_argument("--seed", type=int, default=42); parser.add_argument("--patience", type=int, default=3)
     parser.add_argument("--minimum-delta", type=float, default=1e-4)
+    parser.add_argument("--geometry", action="store_true")
     parser.add_argument("--resume", type=Path)
     parser.add_argument("--output", type=Path, default=DEFAULT_RESUMABLE_OUTPUT)
     args = parser.parse_args(); run(args)

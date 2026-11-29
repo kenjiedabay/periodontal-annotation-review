@@ -1,0 +1,42 @@
+{
+  "scope": "Read-only follow-up to legacy_evaluator_v1 decision report. No model inference, training, calibration, expert-result analysis, or holdout scoring.",
+  "parent_report": "artifacts/perio-kpt-landmarks/gate5/legacy_evaluator_v1_decision_report_2026-11-24.json",
+  "parent_report_sha256": "2280D878961DEEA74FF7842876D3B19F696DD5B98E9D61455BE560D560E2D8D6",
+  "status": "DRAFT_PENDING_INDEPENDENT_REVIEW",
+  "parity_coverage": {
+    "rbl": "The 16 frozen RBL fixtures execute against geometry.calculate_rbl and train_perio_kpt_cv.rbl_from_points.",
+    "nme_and_summary": "There is one object-level NME/PCK summary implementation exposed for this conformance suite: legacy_evaluator_v1. The geometry module has no second object-summary evaluator to compare. This is implementation coverage, not independent validation of the convention."
+  },
+  "u3_u4_u8_status": {
+    "interpretation": "These tests are regression locks for observed legacy behavior only. Passing them does not establish that the behavior is intended.",
+    "historical_nonfinite_scan": {
+      "scope": "artifacts/perio-kpt-landmarks/gate5/pilot_fold0_geometry_target_v3/validation_predictions.jsonl",
+      "objects": 106,
+      "available_landmarks": 703,
+      "rows_with_nonfinite_prediction_or_nonfinite_available_target": 0,
+      "result": "No U3-like malformed available-coordinate event was found in this retained prediction artifact. Unavailable targets may be serialized as non-finite placeholders and were not counted as malformed. This does not establish absence from every historical artifact."
+    },
+    "u4_relevance": "Two of the 106 retained objects have no available root pair. U4 can affect root-normalized NME inclusion, but cannot directly explain the 41.146218 versus 41.293904 pixel-error mismatch because both values are mean_pixel_error over the same stated 703 available landmarks, rather than root-normalized NME."
+  },
+  "historical_41_15_vs_41_29_audit": {
+    "saved_prediction_file": "artifacts/perio-kpt-landmarks/gate5/pilot_fold0_geometry_target_v3/validation_predictions.jsonl",
+    "saved_prediction_file_sha256": "7E3328A1C576B93E8C8A45DB8AD0735B6F553D59014042155EA979241AD1C34F",
+    "resummary": {
+      "method": "app.perio_kpt_landmarks.evaluation.summarize_predictions on saved rows",
+      "objects": 106,
+      "available_landmarks": 703,
+      "mean_pixel_error": 41.29390431697808,
+      "conclusion": "The retained row-level predictions reproduce pilot_report.json exactly."
+    },
+    "separate_re_evaluation": {
+      "artifact": "artifacts/perio-kpt-landmarks/gate5/pilot_fold0_geometry_target_v3/baseline_comparison.json",
+      "artifact_sha256": "8269BA04CABF1DD82EFFC0F1FEB5AE1D395A4668BDCD08BE29A799D98606ED6F",
+      "geometry_pilot_mean_pixel_error": 41.14621837535785,
+      "generator": "backend/app/perio_kpt_landmarks/compare_pilots.py",
+      "generator_sha256": "8AEA2992BDFE9BACBB892EAA0E0DEFCE7767E1D7244236D3B76FCB374662D808",
+      "limitation": "This artifact does not retain its row-level prediction file or a prediction-file hash. Therefore landmark identities and per-landmark errors cannot be compared from the available evidence."
+    },
+    "next_bounded_check": "If the historical value must be reconciled, rerun both paths from one pinned checkpoint and manifest, save row-level predictions and their SHA-256 hashes, then compare record_id/landmark identities, valid_content masking, decoding, filtering, and aggregation. Do not use either historical number as the decoder baseline; the decoder pass must emit a canonical-evaluator baseline from its own pinned inputs."
+  },
+  "review_lifecycle": "Do not overwrite the parent report. After independent review, issue a new dated addendum with the reviewer decision, updated fixture hash, exact code commit, and explicit disposition for U3/U4/U8."
+}

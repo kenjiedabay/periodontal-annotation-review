@@ -1,0 +1,170 @@
+[
+  {
+    "pixel_sha256": "ba6f81099aac34f52099b0906daf8fdbad94329f43ef2afd0ccfd5986faed3f7",
+    "records": [
+      "Training:00271",
+      "Test:00943"
+    ],
+    "partitions": [
+      "Test",
+      "Training"
+    ],
+    "cross_split": true
+  },
+  {
+    "pixel_sha256": "41b12e34816645b9416d2112970f9ebf2db7a1122de93b1882e11a52b5ef1b5b",
+    "records": [
+      "Training:00273",
+      "Test:00945"
+    ],
+    "partitions": [
+      "Test",
+      "Training"
+    ],
+    "cross_split": true
+  },
+  {
+    "pixel_sha256": "36491b4323815a7d4999662d4203a0fb7352a5b837d188ef8e01aca0b0dbca27",
+    "records": [
+      "Training:00275",
+      "Test:00947"
+    ],
+    "partitions": [
+      "Test",
+      "Training"
+    ],
+    "cross_split": true
+  },
+  {
+    "pixel_sha256": "09abd18043f09508b021d545b8e1a993b02ea91b22e5b136689e9d0f3edc846d",
+    "records": [
+      "Training:00562",
+      "Training:00719"
+    ],
+    "partitions": [
+      "Training"
+    ],
+    "cross_split": false,
+    "canonical_record": "Training:00562"
+  },
+  {
+    "pixel_sha256": "ecc7a2b8bc5c949179ce2c3b1d47f079c8cff83824f1e6d4bfbf3b371738fa0e",
+    "records": [
+      "Training:00564",
+      "Training:00720"
+    ],
+    "partitions": [
+      "Training"
+    ],
+    "cross_split": false,
+    "canonical_record": "Training:00564"
+  },
+  {
+    "pixel_sha256": "296f99cb32444f411747162c1ecb8ddc62eebef848479474a3a7d2fca9cb2185",
+    "records": [
+      "Training:00566",
+      "Test:00944"
+    ],
+    "partitions": [
+      "Test",
+      "Training"
+    ],
+    "cross_split": true
+  },
+  {
+    "pixel_sha256": "c5e3a75aaac53f4a02645c719bc51c3588f7d30d63c6f6ce61c2ffb53535f33f",
+    "records": [
+      "Training:00568",
+      "Test:00946"
+    ],
+    "partitions": [
+      "Test",
+      "Training"
+    ],
+    "cross_split": true
+  },
+  {
+    "pixel_sha256": "4c8fe9cf15206ae72d26c02b539199db5b038568f8d365c7c63a101d7e192f94",
+    "records": [
+      "Training:00570",
+      "Test:00948"
+    ],
+    "partitions": [
+      "Test",
+      "Training"
+    ],
+    "cross_split": true
+  },
+  {
+    "pixel_sha256": "8d76606cdac96841f1acc882b27bc5b0d229e8d427074e5c801f8ee9c48daf38",
+    "records": [
+      "Training:00572",
+      "Test:00949"
+    ],
+    "partitions": [
+      "Test",
+      "Training"
+    ],
+    "cross_split": true
+  },
+  {
+    "pixel_sha256": "f3af5bf02dded91a043c31ae03681026f1eec10f6852752a64eb9fc773a031ba",
+    "records": [
+      "Training:00574",
+      "Training:00721"
+    ],
+    "partitions": [
+      "Training"
+    ],
+    "cross_split": false,
+    "canonical_record": "Training:00574"
+  },
+  {
+    "pixel_sha256": "dd140caf9e8a90ca36e76fe73dfad4de82f5a5170dd41cb0e043da66bd9d53ad",
+    "records": [
+      "Training:00576",
+      "Training:00722"
+    ],
+    "partitions": [
+      "Training"
+    ],
+    "cross_split": false,
+    "canonical_record": "Training:00576"
+  },
+  {
+    "pixel_sha256": "f003490a922229af76aceee20ea407e74d6fa924e19399a995c12f0dab94b288",
+    "records": [
+      "Training:00578",
+      "Training:00723"
+    ],
+    "partitions": [
+      "Training"
+    ],
+    "cross_split": false,
+    "canonical_record": "Training:00578"
+  },
+  {
+    "pixel_sha256": "53e5332f71d68514b82588a75aaa6db9fa09e84e677172a41a229f5445c4aa26",
+    "records": [
+      "Training:00580",
+      "Training:00724"
+    ],
+    "partitions": [
+      "Training"
+    ],
+    "cross_split": false,
+    "canonical_record": "Training:00580"
+  },
+  {
+    "pixel_sha256": "9e55e2d64200e1992f2fa6229c442288d7f76663771a35a3a34119465b2c3429",
+    "records": [
+      "Training:00590",
+      "Validation:00735"
+    ],
+    "partitions": [
+      "Training",
+      "Validation"
+    ],
+    "cross_split": true
+  }
+]

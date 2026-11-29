@@ -5,7 +5,7 @@ The baseline is implemented in `backend/app/tooth_instance_baseline/` and is str
 Run from `backend/`:
 
 ```text
-python -m app.tooth_instance_baseline.train --dataset-root "../DenPAR Radiographs Dataset/Dataset" --output-dir "../models/tooth_instance_maskrcnn_baseline"
+python -m app.tooth_instance_baseline.train --skip-test --dataset-root "../datasets/sources/denpar/Dataset" --training-images-dir "../datasets/prepared/project_dataset/raw" --output-dir "../models/tooth_instance_maskrcnn_validation_only"
 ```
 
 The loader validates nonempty binary masks, dimensions, image availability, and mask-derived boxes before admitting any record. It uses a recorded longest-side resize with bilinear image and nearest-mask interpolation, a deterministic optional horizontal flip, Mask R-CNN's native RPN/classification/box/mask losses, validation Dice for early stopping, `ReduceLROnPlateau`, best-checkpoint metadata, test Dice/IoU/precision/recall, instance matching at IoU 0.50, per-image output, and qualitative overlays.

@@ -1,5 +1,5 @@
 """Train BRAR image-only or image-plus-safe-metadata severity baselines."""
-
+#train_brar_baseline.py
 from __future__ import annotations
 
 import argparse

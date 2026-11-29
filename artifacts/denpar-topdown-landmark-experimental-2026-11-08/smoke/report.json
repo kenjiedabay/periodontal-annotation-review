@@ -1,0 +1,12 @@
+{
+  "train_crops": 2642,
+  "validation_crops": 600,
+  "history": [
+    {
+      "epoch": 1,
+      "loss": 1.353775410853844
+    }
+  ],
+  "test_used": false,
+  "labeling": "nearest-mask geometric proxy"
+}

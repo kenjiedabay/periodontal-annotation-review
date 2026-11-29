@@ -1,0 +1,1057 @@
+{
+  "purpose": "development dentist-rating pilot; not independent-final evaluation",
+  "source": "artifacts\\denpar-bone-loss-v5\\bone_loss_sites.csv",
+  "seed": 42,
+  "partitions": [
+    "Training",
+    "Validation"
+  ],
+  "testing_rows_used": false,
+  "sampling": {
+    "per_partition_per_derived_stratum": 5,
+    "unique_images": 30,
+    "planned_sites_per_image": 6,
+    "planned_unique_sites": 180,
+    "blinded_repeat_images_per_rater": 3,
+    "planned_presentations_per_rater": 33
+  },
+  "caveats": [
+    "Derived bands are annotation-geometry sampling strata, not clinical stage labels.",
+    "Raters may mark any site unassessable; planned sites are not guaranteed analyzable ratings.",
+    "Training/Validation development cases cannot establish independent final performance."
+  ],
+  "cases": [
+    {
+      "case_code": "T-640",
+      "partition": "Training",
+      "source_image_id": "640",
+      "derived_sampling_stratum": "I (<15%)",
+      "planned_sites": [
+        {
+          "tooth_index": 2,
+          "side": "left"
+        },
+        {
+          "tooth_index": 2,
+          "side": "right"
+        },
+        {
+          "tooth_index": 3,
+          "side": "left"
+        },
+        {
+          "tooth_index": 3,
+          "side": "right"
+        },
+        {
+          "tooth_index": 4,
+          "side": "left"
+        },
+        {
+          "tooth_index": 4,
+          "side": "right"
+        }
+      ]
+    },
+    {
+      "case_code": "T-791",
+      "partition": "Training",
+      "source_image_id": "791",
+      "derived_sampling_stratum": "I (<15%)",
+      "planned_sites": [
+        {
+          "tooth_index": 1,
+          "side": "left"
+        },
+        {
+          "tooth_index": 1,
+          "side": "right"
+        },
+        {
+          "tooth_index": 2,
+          "side": "left"
+        },
+        {
+          "tooth_index": 2,
+          "side": "right"
+        },
+        {
+          "tooth_index": 3,
+          "side": "left"
+        },
+        {
+          "tooth_index": 3,
+          "side": "right"
+        }
+      ]
+    },
+    {
+      "case_code": "T-1118",
+      "partition": "Training",
+      "source_image_id": "1118",
+      "derived_sampling_stratum": "I (<15%)",
+      "planned_sites": [
+        {
+          "tooth_index": 0,
+          "side": "left"
+        },
+        {
+          "tooth_index": 0,
+          "side": "right"
+        },
+        {
+          "tooth_index": 1,
+          "side": "left"
+        },
+        {
+          "tooth_index": 1,
+          "side": "right"
+        },
+        {
+          "tooth_index": 3,
+          "side": "left"
+        },
+        {
+          "tooth_index": 3,
+          "side": "right"
+        }
+      ]
+    },
+    {
+      "case_code": "T-1132",
+      "partition": "Training",
+      "source_image_id": "1132",
+      "derived_sampling_stratum": "I (<15%)",
+      "planned_sites": [
+        {
+          "tooth_index": 0,
+          "side": "left"
+        },
+        {
+          "tooth_index": 0,
+          "side": "right"
+        },
+        {
+          "tooth_index": 1,
+          "side": "left"
+        },
+        {
+          "tooth_index": 1,
+          "side": "right"
+        },
+        {
+          "tooth_index": 3,
+          "side": "left"
+        },
+        {
+          "tooth_index": 3,
+          "side": "right"
+        }
+      ]
+    },
+    {
+      "case_code": "T-1142",
+      "partition": "Training",
+      "source_image_id": "1142",
+      "derived_sampling_stratum": "I (<15%)",
+      "planned_sites": [
+        {
+          "tooth_index": 1,
+          "side": "left"
+        },
+        {
+          "tooth_index": 1,
+          "side": "right"
+        },
+        {
+          "tooth_index": 2,
+          "side": "left"
+        },
+        {
+          "tooth_index": 2,
+          "side": "right"
+        },
+        {
+          "tooth_index": 3,
+          "side": "left"
+        },
+        {
+          "tooth_index": 3,
+          "side": "right"
+        }
+      ]
+    },
+    {
+      "case_code": "T-538",
+      "partition": "Training",
+      "source_image_id": "538",
+      "derived_sampling_stratum": "II (15-33%)",
+      "planned_sites": [
+        {
+          "tooth_index": 0,
+          "side": "left"
+        },
+        {
+          "tooth_index": 0,
+          "side": "right"
+        },
+        {
+          "tooth_index": 1,
+          "side": "left"
+        },
+        {
+          "tooth_index": 1,
+          "side": "right"
+        },
+        {
+          "tooth_index": 2,
+          "side": "left"
+        },
+        {
+          "tooth_index": 2,
+          "side": "right"
+        }
+      ]
+    },
+    {
+      "case_code": "T-793",
+      "partition": "Training",
+      "source_image_id": "793",
+      "derived_sampling_stratum": "II (15-33%)",
+      "planned_sites": [
+        {
+          "tooth_index": 0,
+          "side": "left"
+        },
+        {
+          "tooth_index": 0,
+          "side": "right"
+        },
+        {
+          "tooth_index": 1,
+          "side": "left"
+        },
+        {
+          "tooth_index": 1,
+          "side": "right"
+        },
+        {
+          "tooth_index": 2,
+          "side": "left"
+        },
+        {
+          "tooth_index": 2,
+          "side": "right"
+        }
+      ]
+    },
+    {
+      "case_code": "T-818",
+      "partition": "Training",
+      "source_image_id": "818",
+      "derived_sampling_stratum": "II (15-33%)",
+      "planned_sites": [
+        {
+          "tooth_index": 0,
+          "side": "left"
+        },
+        {
+          "tooth_index": 0,
+          "side": "right"
+        },
+        {
+          "tooth_index": 1,
+          "side": "left"
+        },
+        {
+          "tooth_index": 1,
+          "side": "right"
+        },
+        {
+          "tooth_index": 2,
+          "side": "left"
+        },
+        {
+          "tooth_index": 2,
+          "side": "right"
+        }
+      ]
+    },
+    {
+      "case_code": "T-941",
+      "partition": "Training",
+      "source_image_id": "941",
+      "derived_sampling_stratum": "II (15-33%)",
+      "planned_sites": [
+        {
+          "tooth_index": 2,
+          "side": "left"
+        },
+        {
+          "tooth_index": 2,
+          "side": "right"
+        },
+        {
+          "tooth_index": 3,
+          "side": "left"
+        },
+        {
+          "tooth_index": 3,
+          "side": "right"
+        },
+        {
+          "tooth_index": 4,
+          "side": "left"
+        },
+        {
+          "tooth_index": 4,
+          "side": "right"
+        }
+      ]
+    },
+    {
+      "case_code": "T-978",
+      "partition": "Training",
+      "source_image_id": "978",
+      "derived_sampling_stratum": "II (15-33%)",
+      "planned_sites": [
+        {
+          "tooth_index": 0,
+          "side": "left"
+        },
+        {
+          "tooth_index": 0,
+          "side": "right"
+        },
+        {
+          "tooth_index": 1,
+          "side": "left"
+        },
+        {
+          "tooth_index": 1,
+          "side": "right"
+        },
+        {
+          "tooth_index": 2,
+          "side": "left"
+        },
+        {
+          "tooth_index": 2,
+          "side": "right"
+        }
+      ]
+    },
+    {
+      "case_code": "T-26",
+      "partition": "Training",
+      "source_image_id": "26",
+      "derived_sampling_stratum": "III (>33%)",
+      "planned_sites": [
+        {
+          "tooth_index": 0,
+          "side": "left"
+        },
+        {
+          "tooth_index": 0,
+          "side": "right"
+        },
+        {
+          "tooth_index": 1,
+          "side": "left"
+        },
+        {
+          "tooth_index": 1,
+          "side": "right"
+        },
+        {
+          "tooth_index": 2,
+          "side": "left"
+        },
+        {
+          "tooth_index": 2,
+          "side": "right"
+        }
+      ]
+    },
+    {
+      "case_code": "T-59",
+      "partition": "Training",
+      "source_image_id": "59",
+      "derived_sampling_stratum": "III (>33%)",
+      "planned_sites": [
+        {
+          "tooth_index": 0,
+          "side": "left"
+        },
+        {
+          "tooth_index": 0,
+          "side": "right"
+        },
+        {
+          "tooth_index": 1,
+          "side": "left"
+        },
+        {
+          "tooth_index": 1,
+          "side": "right"
+        },
+        {
+          "tooth_index": 2,
+          "side": "left"
+        },
+        {
+          "tooth_index": 2,
+          "side": "right"
+        }
+      ]
+    },
+    {
+      "case_code": "T-114",
+      "partition": "Training",
+      "source_image_id": "114",
+      "derived_sampling_stratum": "III (>33%)",
+      "planned_sites": [
+        {
+          "tooth_index": 0,
+          "side": "left"
+        },
+        {
+          "tooth_index": 0,
+          "side": "right"
+        },
+        {
+          "tooth_index": 1,
+          "side": "left"
+        },
+        {
+          "tooth_index": 1,
+          "side": "right"
+        },
+        {
+          "tooth_index": 2,
+          "side": "left"
+        },
+        {
+          "tooth_index": 2,
+          "side": "right"
+        }
+      ]
+    },
+    {
+      "case_code": "T-699",
+      "partition": "Training",
+      "source_image_id": "699",
+      "derived_sampling_stratum": "III (>33%)",
+      "planned_sites": [
+        {
+          "tooth_index": 1,
+          "side": "left"
+        },
+        {
+          "tooth_index": 1,
+          "side": "right"
+        },
+        {
+          "tooth_index": 2,
+          "side": "left"
+        },
+        {
+          "tooth_index": 2,
+          "side": "right"
+        },
+        {
+          "tooth_index": 3,
+          "side": "left"
+        },
+        {
+          "tooth_index": 3,
+          "side": "right"
+        }
+      ]
+    },
+    {
+      "case_code": "T-842",
+      "partition": "Training",
+      "source_image_id": "842",
+      "derived_sampling_stratum": "III (>33%)",
+      "planned_sites": [
+        {
+          "tooth_index": 0,
+          "side": "left"
+        },
+        {
+          "tooth_index": 0,
+          "side": "right"
+        },
+        {
+          "tooth_index": 1,
+          "side": "left"
+        },
+        {
+          "tooth_index": 1,
+          "side": "right"
+        },
+        {
+          "tooth_index": 2,
+          "side": "left"
+        },
+        {
+          "tooth_index": 2,
+          "side": "right"
+        }
+      ]
+    },
+    {
+      "case_code": "V-556",
+      "partition": "Validation",
+      "source_image_id": "556",
+      "derived_sampling_stratum": "I (<15%)",
+      "planned_sites": [
+        {
+          "tooth_index": 0,
+          "side": "left"
+        },
+        {
+          "tooth_index": 0,
+          "side": "right"
+        },
+        {
+          "tooth_index": 1,
+          "side": "left"
+        },
+        {
+          "tooth_index": 1,
+          "side": "right"
+        },
+        {
+          "tooth_index": 2,
+          "side": "left"
+        },
+        {
+          "tooth_index": 2,
+          "side": "right"
+        }
+      ]
+    },
+    {
+      "case_code": "V-724",
+      "partition": "Validation",
+      "source_image_id": "724",
+      "derived_sampling_stratum": "I (<15%)",
+      "planned_sites": [
+        {
+          "tooth_index": 0,
+          "side": "left"
+        },
+        {
+          "tooth_index": 0,
+          "side": "right"
+        },
+        {
+          "tooth_index": 1,
+          "side": "left"
+        },
+        {
+          "tooth_index": 1,
+          "side": "right"
+        },
+        {
+          "tooth_index": 2,
+          "side": "left"
+        },
+        {
+          "tooth_index": 2,
+          "side": "right"
+        }
+      ]
+    },
+    {
+      "case_code": "V-942",
+      "partition": "Validation",
+      "source_image_id": "942",
+      "derived_sampling_stratum": "I (<15%)",
+      "planned_sites": [
+        {
+          "tooth_index": 0,
+          "side": "left"
+        },
+        {
+          "tooth_index": 0,
+          "side": "right"
+        },
+        {
+          "tooth_index": 2,
+          "side": "left"
+        },
+        {
+          "tooth_index": 2,
+          "side": "right"
+        },
+        {
+          "tooth_index": 3,
+          "side": "left"
+        },
+        {
+          "tooth_index": 3,
+          "side": "right"
+        }
+      ]
+    },
+    {
+      "case_code": "V-1097",
+      "partition": "Validation",
+      "source_image_id": "1097",
+      "derived_sampling_stratum": "I (<15%)",
+      "planned_sites": [
+        {
+          "tooth_index": 0,
+          "side": "left"
+        },
+        {
+          "tooth_index": 0,
+          "side": "right"
+        },
+        {
+          "tooth_index": 1,
+          "side": "left"
+        },
+        {
+          "tooth_index": 1,
+          "side": "right"
+        },
+        {
+          "tooth_index": 2,
+          "side": "left"
+        },
+        {
+          "tooth_index": 2,
+          "side": "right"
+        }
+      ]
+    },
+    {
+      "case_code": "V-1286",
+      "partition": "Validation",
+      "source_image_id": "1286",
+      "derived_sampling_stratum": "I (<15%)",
+      "planned_sites": [
+        {
+          "tooth_index": 1,
+          "side": "left"
+        },
+        {
+          "tooth_index": 1,
+          "side": "right"
+        },
+        {
+          "tooth_index": 2,
+          "side": "left"
+        },
+        {
+          "tooth_index": 2,
+          "side": "right"
+        },
+        {
+          "tooth_index": 3,
+          "side": "left"
+        },
+        {
+          "tooth_index": 3,
+          "side": "right"
+        }
+      ]
+    },
+    {
+      "case_code": "V-41",
+      "partition": "Validation",
+      "source_image_id": "41",
+      "derived_sampling_stratum": "II (15-33%)",
+      "planned_sites": [
+        {
+          "tooth_index": 0,
+          "side": "left"
+        },
+        {
+          "tooth_index": 0,
+          "side": "right"
+        },
+        {
+          "tooth_index": 1,
+          "side": "left"
+        },
+        {
+          "tooth_index": 1,
+          "side": "right"
+        },
+        {
+          "tooth_index": 2,
+          "side": "left"
+        },
+        {
+          "tooth_index": 2,
+          "side": "right"
+        }
+      ]
+    },
+    {
+      "case_code": "V-111",
+      "partition": "Validation",
+      "source_image_id": "111",
+      "derived_sampling_stratum": "II (15-33%)",
+      "planned_sites": [
+        {
+          "tooth_index": 0,
+          "side": "left"
+        },
+        {
+          "tooth_index": 0,
+          "side": "right"
+        },
+        {
+          "tooth_index": 1,
+          "side": "left"
+        },
+        {
+          "tooth_index": 1,
+          "side": "right"
+        },
+        {
+          "tooth_index": 2,
+          "side": "left"
+        },
+        {
+          "tooth_index": 2,
+          "side": "right"
+        }
+      ]
+    },
+    {
+      "case_code": "V-113",
+      "partition": "Validation",
+      "source_image_id": "113",
+      "derived_sampling_stratum": "II (15-33%)",
+      "planned_sites": [
+        {
+          "tooth_index": 0,
+          "side": "left"
+        },
+        {
+          "tooth_index": 0,
+          "side": "right"
+        },
+        {
+          "tooth_index": 1,
+          "side": "left"
+        },
+        {
+          "tooth_index": 1,
+          "side": "right"
+        },
+        {
+          "tooth_index": 2,
+          "side": "left"
+        },
+        {
+          "tooth_index": 2,
+          "side": "right"
+        }
+      ]
+    },
+    {
+      "case_code": "V-928",
+      "partition": "Validation",
+      "source_image_id": "928",
+      "derived_sampling_stratum": "II (15-33%)",
+      "planned_sites": [
+        {
+          "tooth_index": 1,
+          "side": "left"
+        },
+        {
+          "tooth_index": 1,
+          "side": "right"
+        },
+        {
+          "tooth_index": 2,
+          "side": "left"
+        },
+        {
+          "tooth_index": 2,
+          "side": "right"
+        },
+        {
+          "tooth_index": 3,
+          "side": "left"
+        },
+        {
+          "tooth_index": 3,
+          "side": "right"
+        }
+      ]
+    },
+    {
+      "case_code": "V-1210",
+      "partition": "Validation",
+      "source_image_id": "1210",
+      "derived_sampling_stratum": "II (15-33%)",
+      "planned_sites": [
+        {
+          "tooth_index": 1,
+          "side": "left"
+        },
+        {
+          "tooth_index": 1,
+          "side": "right"
+        },
+        {
+          "tooth_index": 2,
+          "side": "left"
+        },
+        {
+          "tooth_index": 2,
+          "side": "right"
+        },
+        {
+          "tooth_index": 3,
+          "side": "left"
+        },
+        {
+          "tooth_index": 3,
+          "side": "right"
+        }
+      ]
+    },
+    {
+      "case_code": "V-533",
+      "partition": "Validation",
+      "source_image_id": "533",
+      "derived_sampling_stratum": "III (>33%)",
+      "planned_sites": [
+        {
+          "tooth_index": 0,
+          "side": "left"
+        },
+        {
+          "tooth_index": 0,
+          "side": "right"
+        },
+        {
+          "tooth_index": 1,
+          "side": "left"
+        },
+        {
+          "tooth_index": 1,
+          "side": "right"
+        },
+        {
+          "tooth_index": 3,
+          "side": "left"
+        },
+        {
+          "tooth_index": 3,
+          "side": "right"
+        }
+      ]
+    },
+    {
+      "case_code": "V-705",
+      "partition": "Validation",
+      "source_image_id": "705",
+      "derived_sampling_stratum": "III (>33%)",
+      "planned_sites": [
+        {
+          "tooth_index": 0,
+          "side": "left"
+        },
+        {
+          "tooth_index": 0,
+          "side": "right"
+        },
+        {
+          "tooth_index": 1,
+          "side": "left"
+        },
+        {
+          "tooth_index": 1,
+          "side": "right"
+        },
+        {
+          "tooth_index": 2,
+          "side": "left"
+        },
+        {
+          "tooth_index": 2,
+          "side": "right"
+        }
+      ]
+    },
+    {
+      "case_code": "V-785",
+      "partition": "Validation",
+      "source_image_id": "785",
+      "derived_sampling_stratum": "III (>33%)",
+      "planned_sites": [
+        {
+          "tooth_index": 0,
+          "side": "left"
+        },
+        {
+          "tooth_index": 0,
+          "side": "right"
+        },
+        {
+          "tooth_index": 1,
+          "side": "left"
+        },
+        {
+          "tooth_index": 1,
+          "side": "right"
+        },
+        {
+          "tooth_index": 2,
+          "side": "left"
+        },
+        {
+          "tooth_index": 2,
+          "side": "right"
+        }
+      ]
+    },
+    {
+      "case_code": "V-826",
+      "partition": "Validation",
+      "source_image_id": "826",
+      "derived_sampling_stratum": "III (>33%)",
+      "planned_sites": [
+        {
+          "tooth_index": 0,
+          "side": "left"
+        },
+        {
+          "tooth_index": 0,
+          "side": "right"
+        },
+        {
+          "tooth_index": 1,
+          "side": "left"
+        },
+        {
+          "tooth_index": 1,
+          "side": "right"
+        },
+        {
+          "tooth_index": 2,
+          "side": "left"
+        },
+        {
+          "tooth_index": 2,
+          "side": "right"
+        }
+      ]
+    },
+    {
+      "case_code": "V-871",
+      "partition": "Validation",
+      "source_image_id": "871",
+      "derived_sampling_stratum": "III (>33%)",
+      "planned_sites": [
+        {
+          "tooth_index": 0,
+          "side": "left"
+        },
+        {
+          "tooth_index": 0,
+          "side": "right"
+        },
+        {
+          "tooth_index": 1,
+          "side": "left"
+        },
+        {
+          "tooth_index": 1,
+          "side": "right"
+        },
+        {
+          "tooth_index": 2,
+          "side": "left"
+        },
+        {
+          "tooth_index": 2,
+          "side": "right"
+        }
+      ]
+    }
+  ],
+  "rater_order_templates": {
+    "rater_a": [
+      "T-114",
+      "T-941",
+      "V-41-repeat",
+      "V-533",
+      "T-538",
+      "V-1286",
+      "T-640-repeat",
+      "T-842",
+      "T-791",
+      "V-724",
+      "T-26",
+      "T-793",
+      "V-785",
+      "V-942",
+      "V-41",
+      "T-1132",
+      "V-1210",
+      "T-978",
+      "V-111",
+      "V-705",
+      "V-113",
+      "V-1097",
+      "V-826",
+      "V-556",
+      "T-699",
+      "V-928",
+      "T-1132-repeat",
+      "V-871",
+      "T-1142",
+      "T-818",
+      "T-640",
+      "T-1118",
+      "T-59"
+    ],
+    "rater_b": [
+      "V-785",
+      "V-871",
+      "T-978",
+      "V-113",
+      "V-826",
+      "T-640-repeat",
+      "V-41",
+      "V-556",
+      "V-724",
+      "T-114",
+      "V-942",
+      "T-640",
+      "T-538",
+      "T-791",
+      "V-41-repeat",
+      "T-699",
+      "T-818",
+      "T-793",
+      "T-1132-repeat",
+      "V-1286",
+      "V-111",
+      "T-941",
+      "T-26",
+      "T-1142",
+      "V-928",
+      "T-1132",
+      "T-59",
+      "T-1118",
+      "T-842",
+      "V-1097",
+      "V-533",
+      "V-1210",
+      "V-705"
+    ]
+  }
+}

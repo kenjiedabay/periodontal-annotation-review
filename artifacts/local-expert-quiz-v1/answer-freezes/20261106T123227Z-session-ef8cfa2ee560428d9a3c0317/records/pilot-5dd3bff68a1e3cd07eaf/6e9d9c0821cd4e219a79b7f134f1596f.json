@@ -1,0 +1,37 @@
+{
+  "parent_id": "9e238874d7754f54b4f3709b326a908c",
+  "decision": "draft",
+  "revision_reason": "",
+  "assessment": {
+    "quality": "suitable",
+    "assessability": "assessable",
+    "uncertainty_reasons": [
+      "Not yet assessed"
+    ],
+    "comments": "",
+    "teeth": [],
+    "cej_rule_confirmed": false,
+    "quiz_answers": {
+      "tooth_visibility": "fully_visible",
+      "adjacent_separation": "correct",
+      "segmentation_suitability": "accept"
+    }
+  },
+  "schema_version": 2,
+  "record_id": "6e9d9c0821cd4e219a79b7f134f1596f",
+  "study_id": "local-historical-pilot-v1",
+  "session_id": "session-ef8cfa2ee560428d9a3c0317",
+  "case_id": "pilot-5dd3bff68a1e3cd07eaf",
+  "dataset_category": "denpar",
+  "source_image_code": "Testing-74",
+  "source_sha256": "d44d32fa4efd852d4dea12ceed5eae82abffa6cd4d5da452b235f7756b1f3187",
+  "created_by": "remote-expert-01",
+  "expert_name": "Dr. Bong Apurado",
+  "identity_status": "VERIFIED",
+  "created_at": "2026-11-06T11:20:17.288503+00:00",
+  "version": 2,
+  "blind": true,
+  "historical_image_review": true,
+  "patient_independence": "UNVERIFIED",
+  "clinical_validation": false
+}

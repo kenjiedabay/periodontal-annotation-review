@@ -1,0 +1,27 @@
+.thesis-navigation{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px;padding:12px 24px;background:#fff;border-bottom:1px solid #d9e2e8;font-family:inherit}
+.thesis-navigation a{display:flex;flex-direction:column;gap:4px;text-decoration:none;color:#344651;padding:12px 16px;border-radius:8px;border:1px solid transparent;min-width:0}
+.thesis-navigation a:hover{background:#f3f6f8}.thesis-navigation a[aria-current=page]{background:#eaf3f3;border-color:#9fbfbe;color:#164e4c}
+.thesis-navigation strong{font-size:14px}.thesis-navigation span,.thesis-navigation small{font-size:12px;line-height:1.4}
+.thesis-navigation a:focus-visible,.thesis-navigation summary:focus-visible{outline:3px solid #247f7b;outline-offset:2px}
+
+/* The same navigation is used as a full-width header in study views and as
+   the application sidebar in the upload workspace. Keep sidebar controls
+   visually and behaviourally equivalent to links. */
+.sidebar{position:sticky;top:0;height:100vh;box-sizing:border-box;overflow-y:auto}
+.sidebar .thesis-navigation{display:flex;flex:0 0 auto;flex-direction:column;gap:6px;padding:10px 0;background:transparent;border:0}
+.sidebar .thesis-navigation a,.sidebar .thesis-navigation details>summary{box-sizing:border-box;width:100%;border:1px solid transparent;border-radius:7px;color:#c9d5d4}
+.sidebar .thesis-navigation a{padding:12px}
+.sidebar .thesis-navigation a:hover,.sidebar .thesis-navigation a[aria-current=page]{color:#fff;background:#294047;border-color:#3c575b}
+.sidebar .thesis-navigation a[aria-current=page]{box-shadow:inset 3px 0 #91cdbf}
+.sidebar .thesis-navigation strong{font-size:12px;letter-spacing:.01em}
+.sidebar .thesis-navigation span{color:#92a4a4;font-size:10px}
+.sidebar .thesis-navigation details{display:grid;gap:5px}
+.sidebar .thesis-navigation details>summary{cursor:pointer;padding:12px;list-style:none;font-size:12px;font-weight:700}
+.sidebar .thesis-navigation details>summary::-webkit-details-marker{display:none}
+.sidebar .thesis-navigation details>summary::after{float:right;content:'+';color:#9cc9bd;font-size:16px;line-height:.7}
+.sidebar .thesis-navigation details[open]>summary{color:#fff;background:#294047;border-color:#3c575b}
+.sidebar .thesis-navigation details[open]>summary::after{content:'−'}
+.sidebar .thesis-navigation details a{margin-left:8px;width:calc(100% - 8px);padding:10px 12px;color:#b9c9c7;font-size:11px}
+.dataset-audit-links{padding:14px 24px;background:#f3f6f8;border-bottom:1px solid #d9e2e8}.dataset-audit-links summary{cursor:pointer;font-weight:600}.dataset-audit-links a{display:inline-block;margin:8px 20px 8px 0;color:#205f60}.dataset-audit-links p{line-height:1.5}
+@media(max-width:800px){.thesis-navigation{grid-template-columns:repeat(2,minmax(0,1fr));padding:8px}.thesis-navigation a{padding:10px}.thesis-navigation small{display:none}}
+@media(max-width:700px){.sidebar{position:static;height:auto;overflow:visible}.sidebar .thesis-navigation{flex-direction:row;align-items:stretch;overflow-x:auto;padding:0}.sidebar .thesis-navigation>a,.sidebar .thesis-navigation>details{flex:1 0 190px}.sidebar .thesis-navigation a{min-height:58px}.sidebar .thesis-navigation details{position:relative}.sidebar .thesis-navigation details[open]>a{position:absolute;z-index:20;top:calc(100% + 5px);left:0;width:100%;margin:0;border-color:#3c575b;background:#203239;box-shadow:0 8px 20px #17242b55}.sidebar .thesis-navigation details>summary{min-height:58px}.sidebar .thesis-navigation span{display:block}}

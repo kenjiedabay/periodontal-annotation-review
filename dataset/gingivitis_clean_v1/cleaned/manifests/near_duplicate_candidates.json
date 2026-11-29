@@ -1,0 +1,32 @@
+[
+  {
+    "left": "Training:00038",
+    "right": "Test:00986",
+    "dhash_hamming_distance": 3,
+    "interpretation": "manual_review_candidate_not_automatically_quarantined"
+  },
+  {
+    "left": "Training:00166",
+    "right": "Validation:00798",
+    "dhash_hamming_distance": 3,
+    "interpretation": "manual_review_candidate_not_automatically_quarantined"
+  },
+  {
+    "left": "Training:00272",
+    "right": "Test:00945",
+    "dhash_hamming_distance": 3,
+    "interpretation": "manual_review_candidate_not_automatically_quarantined"
+  },
+  {
+    "left": "Training:00558",
+    "right": "Validation:00816",
+    "dhash_hamming_distance": 3,
+    "interpretation": "manual_review_candidate_not_automatically_quarantined"
+  },
+  {
+    "left": "Training:00571",
+    "right": "Test:00949",
+    "dhash_hamming_distance": 2,
+    "interpretation": "manual_review_candidate_not_automatically_quarantined"
+  }
+]

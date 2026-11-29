@@ -1,0 +1,22 @@
+{
+  "model": "maskrcnn_perio_kpt",
+  "checkpoint_identities": {
+    "maskrcnn": {
+      "identifier": "best_checkpoint.pt",
+      "sha256": "5190a3eb1e459076dc9a6c5b1269f53f20d2e630875012eba7458df5e5da62ac"
+    },
+    "perio_kpt": {
+      "identifier": "best.pt",
+      "sha256": "10bf207771e4351db60e5b89895b697ba6b7058801e4fd5a9d118f7ce201cdd3"
+    },
+    "experimental_rbl": {
+      "identifier": "best.pt",
+      "sha256": "11363014ca826de6bb0ac2053c37c5f0c474a8bebe89675eac393a63186aeb8a"
+    },
+    "rbl_calibration": {
+      "identifier": "calibration.json",
+      "sha256": "68c5467bceb85e8743277294c5d2eaf44df87c824dac735fa5b743454e1e922c"
+    }
+  },
+  "note": "Availability and hash audit only; no inference or training"
+}

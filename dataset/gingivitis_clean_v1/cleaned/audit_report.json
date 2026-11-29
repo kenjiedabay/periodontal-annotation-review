@@ -1,0 +1,50 @@
+{
+  "schema_version": "gingivitis-clean-v1",
+  "source": "C:\\Users\\ADMIN\\Downloads\\periodontal-annotation-review\\datasets\\prepared\\project_dataset\\gingivitis_clean_v1\\Dataset",
+  "source_preserved": true,
+  "cleaning_policy": "exclude entire record when image, label, caption, or expected 12-tooth structure is invalid; never infer or rewrite clinical labels",
+  "class_names": {
+    "0": "maxillary_roi",
+    "1": "mandibular_roi",
+    "2": "MGI0_normal",
+    "3": "MGI1_mild_localized",
+    "4": "MGI2_mild_generalized",
+    "5": "MGI3_moderate",
+    "6": "MGI4_severe"
+  },
+  "records_total": 1096,
+  "records_included": 1061,
+  "records_quarantined": 35,
+  "included_by_split": {
+    "Training": 707,
+    "Validation": 180,
+    "Test": 174
+  },
+  "quarantined_by_split": {
+    "Training": 25,
+    "Validation": 2,
+    "Test": 8
+  },
+  "included_class_counts": {
+    "0": 1061,
+    "1": 1061,
+    "2": 294,
+    "3": 1795,
+    "4": 3757,
+    "5": 4690,
+    "6": 2196
+  },
+  "exact_duplicate_groups": 14,
+  "cross_split_exact_duplicate_groups": 8,
+  "near_duplicate_candidates_cross_split": 5,
+  "materialization": {
+    "hardlink": 2122
+  },
+  "limitations": [
+    "MGI0 is substantially underrepresented.",
+    "Annotations are bounding boxes, not gingival segmentation masks.",
+    "Only 12 anterior teeth in standardized frontal photographs are represented.",
+    "Near-duplicate candidates are reported but not automatically excluded.",
+    "Clinical labels were preserved exactly and were not corrected without expert adjudication."
+  ]
+}

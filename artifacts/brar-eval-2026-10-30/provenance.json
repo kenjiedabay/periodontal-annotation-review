@@ -1,0 +1,12 @@
+{
+  "created_at": "2026-10-30T08:49:53.518555+08:00",
+  "prediction_scope": "839 development OOF rows: 690 train + 149 validation; unique paired keys and labels checked",
+  "bootstrap_replicates": 2000,
+  "seed": 42,
+  "sha256": {
+    "scripts/brar/evaluate_predictions.py": "718b8fc4b8c329f190b5ab6545780b3bef8eefc70dc77a1d119b873933ea6b4f",
+    "models/brar_cv_ordinal/oof_predictions.csv": "ce3cc8560a77cf21d261a3ed61a300c5dc4016efcd5bac3917b670e0b0e34890",
+    "models/brar_cv_ce/oof_predictions.csv": "d1c3def0aae2792abbf9a40590b437ac6c7edc2f6ddc68b1923ac5299a97153d",
+    "datasets/sources/brar/BRAR-anchored multimodal dataset/meta_data.csv": "da5e5bdddbb4c77dc5cc14b8f7e47cc860d42ec5c28e8f32748f97a73b3e4197"
+  }
+}

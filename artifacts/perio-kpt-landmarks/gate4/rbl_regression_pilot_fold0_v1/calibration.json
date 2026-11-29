@@ -1,0 +1,8 @@
+{
+  "method": "fold-0 validation absolute residual 90th percentile",
+  "error_radius_percentage_points": {
+    "mesial": 8.986796760559082,
+    "distal": 13.38868064880371
+  },
+  "rule": "uncertain when prediction +/- calibrated radius crosses 15% or 33%; no clinical stage assigned"
+}

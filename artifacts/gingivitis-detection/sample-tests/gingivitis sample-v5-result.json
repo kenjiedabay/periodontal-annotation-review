@@ -1,0 +1,40 @@
+{
+  "image_id": "gingivitis sample",
+  "task": "gingivitis_intraoral_photo_screening",
+  "model_version": "gingivitis-two-stage-v5-detector-e2-ordinal-e2",
+  "confidence_threshold": 0.7,
+  "width": 612,
+  "height": 408,
+  "expected_input": "frontal color intraoral photograph",
+  "model_status": "available",
+  "device": "cuda",
+  "detections": [
+    {
+      "detection_id": 1,
+      "bbox": [
+        125.66421508789062,
+        98.80457305908203,
+        185.0567169189453,
+        160.82505798339844
+      ],
+      "class_id": 3,
+      "label": "MGI3",
+      "category": "moderate-to-marked visible inflammation",
+      "confidence": 0.22026526927947998,
+      "region_confidence": 0.7231447696685791,
+      "grade_confidence": 0.30459359288215637
+    }
+  ],
+  "summary": {
+    "detection_count": 1,
+    "highest_visible_mgi": "MGI3",
+    "highest_visible_category": "moderate-to-marked visible inflammation"
+  },
+  "screening_wording": "Visible findings may be compatible with gingival inflammation.",
+  "recommendation": "Professional dental examination is recommended.",
+  "limitations": [
+    "Research prototype trained on frontal intraoral photographs; it is not intended for radiographs.",
+    "MGI categories are model estimates and not a definitive diagnosis.",
+    "MGI0 remains weak on validation data; absence of a detected region does not rule out disease."
+  ]
+}

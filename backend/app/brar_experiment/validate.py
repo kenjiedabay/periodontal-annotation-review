@@ -1,5 +1,5 @@
 """Repeated stratified validation and proxy-signal controls for BRAR."""
-
+#validate.py
 from __future__ import annotations
 
 import argparse

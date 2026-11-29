@@ -1,0 +1,229 @@
+{
+  "parent_id": null,
+  "decision": "draft",
+  "revision_reason": "",
+  "assessment": {
+    "quality": "suitable",
+    "assessability": "assessable",
+    "uncertainty_reasons": [
+      "Not yet assessed"
+    ],
+    "comments": "",
+    "teeth": [
+      {
+        "tooth_key": "tooth-cb1b5842",
+        "fdi": "41",
+        "tooth_type": "unknown",
+        "root_information": "",
+        "annotation_provenance": "expert_created",
+        "roots": [
+          {
+            "root_id": "root-1",
+            "apex": {
+              "state": "uncertain",
+              "point": null,
+              "reason": "Not yet assessed"
+            }
+          }
+        ],
+        "surfaces": [
+          {
+            "surface": "mesial",
+            "finding": "indeterminate",
+            "pattern": "indeterminate",
+            "severity": "uncertain",
+            "annotation_provenance": "expert_created",
+            "rbl_percent": null,
+            "cej": {
+              "state": "uncertain",
+              "point": null,
+              "reason": "Not yet assessed"
+            },
+            "crest": {
+              "state": "uncertain",
+              "point": null,
+              "reason": "Not yet assessed"
+            },
+            "root_id": "root-1",
+            "uncertainty_reasons": [
+              "Not yet assessed"
+            ],
+            "notes": ""
+          },
+          {
+            "surface": "distal",
+            "finding": "indeterminate",
+            "pattern": "indeterminate",
+            "severity": "uncertain",
+            "annotation_provenance": "expert_created",
+            "rbl_percent": null,
+            "cej": {
+              "state": "uncertain",
+              "point": null,
+              "reason": "Not yet assessed"
+            },
+            "crest": {
+              "state": "uncertain",
+              "point": null,
+              "reason": "Not yet assessed"
+            },
+            "root_id": "root-1",
+            "uncertainty_reasons": [
+              "Not yet assessed"
+            ],
+            "notes": ""
+          }
+        ],
+        "mask_polygon": []
+      },
+      {
+        "tooth_key": "tooth-e92abcd0",
+        "fdi": "31",
+        "tooth_type": "unknown",
+        "root_information": "",
+        "annotation_provenance": "expert_created",
+        "roots": [
+          {
+            "root_id": "root-1",
+            "apex": {
+              "state": "uncertain",
+              "point": null,
+              "reason": "Not yet assessed"
+            }
+          }
+        ],
+        "surfaces": [
+          {
+            "surface": "mesial",
+            "finding": "indeterminate",
+            "pattern": "indeterminate",
+            "severity": "uncertain",
+            "annotation_provenance": "expert_created",
+            "rbl_percent": null,
+            "cej": {
+              "state": "uncertain",
+              "point": null,
+              "reason": "Not yet assessed"
+            },
+            "crest": {
+              "state": "uncertain",
+              "point": null,
+              "reason": "Not yet assessed"
+            },
+            "root_id": "root-1",
+            "uncertainty_reasons": [
+              "Not yet assessed"
+            ],
+            "notes": ""
+          },
+          {
+            "surface": "distal",
+            "finding": "indeterminate",
+            "pattern": "indeterminate",
+            "severity": "uncertain",
+            "annotation_provenance": "expert_created",
+            "rbl_percent": null,
+            "cej": {
+              "state": "uncertain",
+              "point": null,
+              "reason": "Not yet assessed"
+            },
+            "crest": {
+              "state": "uncertain",
+              "point": null,
+              "reason": "Not yet assessed"
+            },
+            "root_id": "root-1",
+            "uncertainty_reasons": [
+              "Not yet assessed"
+            ],
+            "notes": ""
+          }
+        ],
+        "mask_polygon": []
+      },
+      {
+        "tooth_key": "tooth-291f5a3d",
+        "fdi": "32",
+        "tooth_type": "unknown",
+        "root_information": "",
+        "annotation_provenance": "expert_created",
+        "roots": [
+          {
+            "root_id": "root-1",
+            "apex": {
+              "state": "not_visible",
+              "point": null,
+              "reason": "Not visible on this image"
+            }
+          }
+        ],
+        "surfaces": [
+          {
+            "surface": "mesial",
+            "finding": "present",
+            "pattern": "indeterminate",
+            "severity": "indeterminate",
+            "annotation_provenance": "expert_created",
+            "rbl_percent": null,
+            "cej": {
+              "state": "uncertain",
+              "point": null,
+              "reason": "Not yet assessed"
+            },
+            "crest": {
+              "state": "uncertain",
+              "point": null,
+              "reason": "Not yet assessed"
+            },
+            "root_id": "root-1",
+            "uncertainty_reasons": [],
+            "notes": ""
+          },
+          {
+            "surface": "distal",
+            "finding": "present",
+            "pattern": "indeterminate",
+            "severity": "indeterminate",
+            "annotation_provenance": "expert_created",
+            "rbl_percent": null,
+            "cej": {
+              "state": "uncertain",
+              "point": null,
+              "reason": "Not yet assessed"
+            },
+            "crest": {
+              "state": "uncertain",
+              "point": null,
+              "reason": "Not yet assessed"
+            },
+            "root_id": "root-1",
+            "uncertainty_reasons": [],
+            "notes": ""
+          }
+        ],
+        "mask_polygon": []
+      }
+    ],
+    "cej_rule_confirmed": false,
+    "quiz_answers": {}
+  },
+  "schema_version": 2,
+  "record_id": "52c3a362408a4eb6b2c9a469b074158a",
+  "study_id": "local-historical-pilot-v1",
+  "session_id": "session-ef8cfa2ee560428d9a3c0317",
+  "case_id": "BRAR-015",
+  "dataset_category": "brar",
+  "source_image_code": "BRAR-015",
+  "source_sha256": "c10d557ca66c4c4f33420c778dec5eea922cd6d8fd806025bd9eb04fd8886d53",
+  "created_by": "remote-expert-01",
+  "expert_name": "Dr. Bong Apurado",
+  "identity_status": "VERIFIED",
+  "created_at": "2026-11-06T11:34:12.598204+00:00",
+  "version": 1,
+  "blind": true,
+  "historical_image_review": true,
+  "patient_independence": "UNVERIFIED",
+  "clinical_validation": false,
+  "brar_measurement_protocol": "For BRAR, scan the full panoramic image and identify one radiographically worst assessable tooth surface. Record the expert-measured bone loss at that site and calculate BRAR from that percentage and age. This is an image-level comparison only: the current BRAR model does not produce per-tooth landmarks. An optional second candidate site is an adjudication note only and is not a second measurement or scoring input."
+}

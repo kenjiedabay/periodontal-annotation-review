@@ -1,0 +1,4 @@
+partition,images,decoded,decode_failures,bone_json,landmark_json,radiograph_masks,tooth_mask_files
+Training,650,650,0,651,650,650,2882
+Validation,150,150,0,151,150,150,655
+Testing,200,200,0,201,200,200,864

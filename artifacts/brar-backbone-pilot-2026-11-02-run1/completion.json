@@ -1,0 +1,14 @@
+{
+  "status": "complete",
+  "runs": 3,
+  "test_evaluated": false,
+  "gpu": {
+    "enabled": true,
+    "max_temp_c": 68.0,
+    "pause_events": 0,
+    "total_paused_seconds": 0.0,
+    "pause_c": 72.0,
+    "resume_c": 65.0,
+    "abort_c": 78.0
+  }
+}

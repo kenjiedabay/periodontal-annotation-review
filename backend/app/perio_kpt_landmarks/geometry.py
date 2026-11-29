@@ -1,5 +1,5 @@
 """Auditable crop, heatmap, and radiographic bone-loss geometry."""
-
+#geometry.py
 from __future__ import annotations
 
 from dataclasses import asdict, dataclass

@@ -1,0 +1,30 @@
+{
+  "scope": "paired official DenPAR validation; no test use",
+  "images": 147,
+  "standardized_tolerance_fraction_of_width": 0.015625,
+  "summary": {
+    "v2": {
+      "precision": 0.6881478010762336,
+      "recall": 0.6450645040187927,
+      "f1": 0.6319268457117014,
+      "p2g": 0.038001152832859715,
+      "g2p": 0.03350292288622436,
+      "symmetric": 0.035752037859542035
+    },
+    "v3": {
+      "precision": 0.8521381729246178,
+      "recall": 0.8705729958371615,
+      "f1": 0.847235405464476,
+      "p2g": 0.01426280676807787,
+      "g2p": 0.01533403567438319,
+      "symmetric": 0.01479842122123053
+    }
+  },
+  "decision": {
+    "v3_improves_f1": true,
+    "v3_improves_geometry": true,
+    "promote": true
+  },
+  "expert_review_status": "pending",
+  "reviewer_bundle": "C:\\Users\\ADMIN\\Downloads\\periodontal-annotation-review\\artifacts\\denpar-bone-line\\v2_v3_comparison_final\\dentist_review\\reviewer_bundle"
+}

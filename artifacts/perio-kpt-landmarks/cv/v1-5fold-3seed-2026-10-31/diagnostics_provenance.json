@@ -1,0 +1,15 @@
+{
+  "generated_at_utc": "2026-11-22T02:36:31.181033+00:00",
+  "report": "..\\artifacts\\perio-kpt-landmarks\\cv\\v1-5fold-3seed-2026-10-31\\diagnostics.json",
+  "report_sha256": "76cc384177c6430d3d2ada11bd95d5dc7bfffd60be1511b550b8780008a97742",
+  "previous_report_sha256": "4a4cefa2ca76f6a72ca231fe8b2a77af40a14671cbcd1e55e9ffca54cd2c0a31",
+  "diagnostic_source_sha256": "5e3db372b8337ab3a1516a274ce353539c6bb3e83378690dd44a44ac4377b463",
+  "manifest": "..\\artifacts\\perio-kpt-landmarks\\gate1\\five_fold_manifest.json",
+  "manifest_sha256": "c4586352afbc42d067d979ddf13560aa89d8c9b3a2ef7f0f7a2462abd66802ba",
+  "holdout_predictions_scored": false,
+  "method_notes": [
+    "Constants are fit from assessable ground-truth surfaces in the other validation folds, then scored only on matched truth-and-model-assessable surfaces.",
+    "Confidence intervals are paired image-cluster bootstrap intervals; patient-level clustering is unavailable because patient identifiers are unavailable.",
+    "Axial projection is exploratory and does not replace the repository Euclidean RBL definition."
+  ]
+}

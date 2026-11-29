@@ -1,0 +1,88 @@
+{
+  "scope": "existing checkpoint; validation-only; no training or test use",
+  "validation_images": 151,
+  "rows": [
+    {
+      "threshold": 0.55,
+      "tolerance_pixels_at_256": 6,
+      "precision": 0.21507954125046244,
+      "recall": 0.8394027964294178,
+      "f1": 0.3424208484660316,
+      "prediction_to_truth_mean_px": 42.56266592951029,
+      "truth_to_prediction_mean_px": 4.098993380023213,
+      "truth_to_prediction_p95_px": 16.585117530822746
+    },
+    {
+      "threshold": 0.6,
+      "tolerance_pixels_at_256": 6,
+      "precision": 0.23136964916605043,
+      "recall": 0.8181530926613476,
+      "f1": 0.36072737915822367,
+      "prediction_to_truth_mean_px": 41.30495809641716,
+      "truth_to_prediction_mean_px": 4.577024466562576,
+      "truth_to_prediction_p95_px": 19.182326507568344
+    },
+    {
+      "threshold": 0.65,
+      "tolerance_pixels_at_256": 6,
+      "precision": 0.25113993783849176,
+      "recall": 0.8040129552097323,
+      "f1": 0.38273081545441173,
+      "prediction_to_truth_mean_px": 40.06342465463625,
+      "truth_to_prediction_mean_px": 4.968117135670411,
+      "truth_to_prediction_p95_px": 21.775196075439453
+    },
+    {
+      "threshold": 0.7,
+      "tolerance_pixels_at_256": 6,
+      "precision": 0.2752161692449632,
+      "recall": 0.7833162177107197,
+      "f1": 0.40732110118199627,
+      "prediction_to_truth_mean_px": 38.599482014191146,
+      "truth_to_prediction_mean_px": 5.618631770226786,
+      "truth_to_prediction_p95_px": 25.1968994140625
+    },
+    {
+      "threshold": 0.75,
+      "tolerance_pixels_at_256": 6,
+      "precision": 0.3011898734177215,
+      "recall": 0.7503752271111462,
+      "f1": 0.42984579757493735,
+      "prediction_to_truth_mean_px": 37.01756475299219,
+      "truth_to_prediction_mean_px": 6.655366395357727,
+      "truth_to_prediction_p95_px": 29.970234107971173
+    },
+    {
+      "threshold": 0.8,
+      "tolerance_pixels_at_256": 6,
+      "precision": 0.33743483469870156,
+      "recall": 0.690259894146457,
+      "f1": 0.4532819459766761,
+      "prediction_to_truth_mean_px": 35.19770268134316,
+      "truth_to_prediction_mean_px": 8.44885342827773,
+      "truth_to_prediction_p95_px": 39.37984619140623
+    },
+    {
+      "threshold": 0.85,
+      "tolerance_pixels_at_256": 6,
+      "precision": 0.37911374803003617,
+      "recall": 0.5958606525001975,
+      "f1": 0.4633946596959245,
+      "prediction_to_truth_mean_px": 34.53555172951458,
+      "truth_to_prediction_mean_px": 11.713651508551957,
+      "truth_to_prediction_p95_px": 52.80853538513158
+    }
+  ],
+  "selected": {
+    "threshold": 0.85,
+    "tolerance_pixels_at_256": 6,
+    "precision": 0.37911374803003617,
+    "recall": 0.5958606525001975,
+    "f1": 0.4633946596959245,
+    "prediction_to_truth_mean_px": 34.53555172951458,
+    "truth_to_prediction_mean_px": 11.713651508551957,
+    "truth_to_prediction_p95_px": 52.80853538513158
+  },
+  "old_threshold": 0.7,
+  "measurement_note": "Distances are measured at 256x256 and must be scaled to original pixels."
+}

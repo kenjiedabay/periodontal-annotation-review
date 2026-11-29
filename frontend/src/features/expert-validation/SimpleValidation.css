@@ -1,0 +1,94 @@
+/* Simplified expert validation. Everything is scoped under .sv so it cannot clash with the older ev-/dv- styles. */
+.sv{--ink:#12262d;--muted:#53686f;--line:#d3dfe3;--paper:#f5f8f9;--card:#fff;--accent:#0b6e6b;--accent-soft:#e0f2f0;--warn:#7a5200;--warn-soft:#fff5df;--err:#8b1833;--err-soft:#fff0f2;
+  color:var(--ink);background:var(--paper);min-height:100vh;font:16px/1.55 system-ui,-apple-system,"Segoe UI",sans-serif}
+.sv *,.sv *::before,.sv *::after{box-sizing:border-box}
+.sv-shell{max-width:1240px;margin:0 auto;padding:clamp(14px,3vw,32px) clamp(14px,3vw,32px) 110px}
+.sv h1{font-size:clamp(24px,4vw,34px);line-height:1.15;margin:0 0 4px;letter-spacing:-.02em}
+.sv h2{font-size:20px;line-height:1.3;margin:0 0 14px}
+.sv p{margin:6px 0}.sv small{display:block;color:var(--muted);font-size:13px}
+.sv button,.sv input,.sv select,.sv textarea{font:inherit}
+.sv button{padding:9px 14px;border:1px solid var(--line);border-radius:8px;background:#fff;color:var(--ink);cursor:pointer;min-height:42px}
+.sv button:hover:not(:disabled){border-color:var(--accent)}
+.sv button:disabled{opacity:.5;cursor:default}
+.sv .sv-primary{background:var(--accent);border-color:var(--accent);color:#fff;font-weight:650}
+.sv .sv-danger{color:var(--err);margin-top:10px}
+.sv :focus-visible{outline:3px solid #277b79;outline-offset:2px}
+.sv label{display:flex;flex-direction:column;gap:5px;margin:12px 0;font-size:14px;font-weight:600}
+.sv input:not([type=radio]):not([type=checkbox]),.sv select,.sv textarea{padding:10px;border:1px solid #aabdc8;border-radius:8px;background:#fff;color:var(--ink);max-width:100%;font-weight:400}
+.sv textarea{min-height:76px}
+
+.sv-header{display:flex;justify-content:space-between;align-items:flex-start;gap:16px;padding-bottom:16px;margin-bottom:18px;border-bottom:1px solid var(--line)}
+.sv-header p{color:var(--muted);margin:0}
+.sv-card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:20px}
+.sv-signin .sv-card{max-width:520px}
+.sv-access-method{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:14px}
+.sv-access-method button.on{background:var(--accent-soft);border-color:var(--accent);color:#0d4f4d;font-weight:650}
+.sv-hint{color:var(--muted);font-size:14px}
+.sv-error{background:var(--err-soft);color:var(--err);border:1px solid #d9a3af;border-radius:8px;padding:12px}
+.sv-ok{background:var(--accent-soft);border-radius:8px;padding:10px 12px;color:#0d4f4d}
+.sv-note{background:var(--warn-soft);border:1px solid #d3af6a;color:var(--warn);border-radius:8px;padding:12px}
+.sv-empty{border:1px dashed #aabdc8;border-radius:10px;padding:18px;color:var(--muted)}
+
+/* Queue */
+.sv-progress{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
+.sv-progress progress{display:block;width:min(360px,100%);height:9px;margin-top:8px;accent-color:var(--accent)}
+.sv-filters{display:flex;gap:14px;align-items:flex-end;flex-wrap:wrap;margin:18px 0 8px}.sv-filters label{margin:0}
+.sv-queue{list-style:none;margin:12px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:10px}
+.sv-queue button{width:100%;display:flex;justify-content:space-between;align-items:center;gap:10px;text-align:left;padding:14px;min-height:72px}
+.sv-id{display:block;font-family:ui-monospace,Menlo,monospace;font-size:13px;overflow-wrap:anywhere}
+.sv-badge{font-size:12px;padding:4px 10px;border-radius:999px;background:#edf2f5;border:1px solid var(--line);white-space:nowrap}
+.sv-badge-done{background:var(--accent-soft);border-color:#9fd3cf;color:#0d4f4d}
+
+/* Review */
+.sv-topbar{display:flex;align-items:center;gap:16px;position:sticky;top:0;z-index:20;background:#f5f8f9ee;backdrop-filter:blur(8px);padding:10px 0;border-bottom:1px solid var(--line)}
+.sv-topbar>div{flex:1}.sv-saved{color:var(--muted);font-size:13px}.sv-dirty{color:var(--warn);font-size:13px;font-weight:650}
+.sv-steps{display:flex;list-style:none;padding:0;margin:16px 0;gap:8px;counter-reset:step}
+.sv-steps li{flex:1;counter-increment:step}
+.sv-steps button{width:100%;border-radius:999px;color:var(--muted);font-size:14px}
+.sv-steps button::before{content:counter(step);display:inline-grid;place-items:center;width:22px;height:22px;margin-right:8px;border-radius:50%;background:#edf2f5;font-size:12px}
+.sv-steps .on button{background:var(--accent-soft);border-color:var(--accent);color:#0d4f4d;font-weight:650}
+.sv-steps .done button::before{content:"✓";background:var(--accent);color:#fff}
+.sv-layout{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(320px,1fr);gap:22px;align-items:start}
+.sv-image{position:sticky;top:64px;min-width:0}
+.sv-blind{font-size:13px;color:var(--muted);margin:0 0 8px}
+.sv-zoom{display:flex;align-items:center;justify-content:flex-end;gap:6px;margin:0 0 8px}.sv-zoom span{margin-right:auto;color:var(--muted);font-size:13px;font-weight:650}.sv-zoom button{min-width:42px;min-height:36px;padding:5px 10px}
+.sv-image .ev-radiograph{background:#101c22;border-radius:10px;overflow:auto;max-height:75vh}
+.sv-image .ev-radiograph svg{display:block;height:auto;cursor:default}
+.sv-image[data-placing=true] .ev-radiograph svg{cursor:crosshair}
+.sv-image[data-placing=true] .ev-radiograph{box-shadow:0 0 0 3px var(--accent)}
+.sv-loading{padding:60px 0;text-align:center;color:var(--muted)}
+.sv-prompt{display:flex;justify-content:space-between;align-items:center;gap:12px;background:var(--accent-soft);border:1px solid #9fd3cf;border-radius:10px;padding:10px 12px;margin-bottom:10px;font-weight:600}
+.sv-panel{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:20px;min-width:0}
+
+.sv-choice{border:0;padding:0;margin:14px 0}
+.sv-choice legend{font-weight:650;margin-bottom:8px;padding:0}
+.sv-choice>div{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px}
+.sv-choice label{flex-direction:row;align-items:center;gap:10px;margin:0;padding:12px;border:1px solid #cbd9df;border-radius:10px;background:#f8fafb;font-weight:500;cursor:pointer;min-height:48px}
+.sv-choice label:has(input:checked){border-color:var(--accent);background:var(--accent-soft);box-shadow:inset 0 0 0 1px var(--accent)}
+.sv-choice input{accent-color:var(--accent);width:18px;height:18px;margin:0}
+
+.sv-teeth{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:8px}
+.sv-teeth .on{background:var(--accent-soft);border-color:var(--accent);font-weight:650}
+.sv-surface{border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin:14px 0}.sv-surface legend{font-weight:650;padding:0 6px}
+.sv-row{display:flex;gap:10px;flex-wrap:wrap;align-items:flex-end}.sv-row label{margin:6px 0}
+.sv-slots{list-style:none;padding:0;margin:10px 0}
+.sv-slot{display:grid;grid-template-columns:1fr auto auto;gap:6px;align-items:center;padding:8px;border-radius:8px;border:1px solid transparent}
+.sv-slot+.sv-slot{border-top-color:var(--line)}
+.sv-slot-active{background:var(--accent-soft);border-color:var(--accent)!important}
+.sv-slot button{padding:6px 10px;min-height:36px;font-size:14px}
+.sv-summary{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:10px;margin:0 0 12px}
+.sv-summary div{border-left:3px solid var(--line);padding-left:10px}.sv-summary dt{font-size:13px;color:var(--muted)}.sv-summary dd{margin:2px 0 0;font-weight:650}
+.sv-check{flex-direction:row!important;align-items:flex-start!important;font-weight:500!important}.sv-check input{margin-top:4px}
+.sv-issues{background:var(--warn-soft);border:1px solid #d3af6a;border-radius:8px;padding:12px 14px;color:var(--warn)}.sv-issues ul{margin:6px 0 0;padding-left:20px}
+.sv output{display:block;padding:10px;border-radius:8px;background:#edf4f5;font-weight:650}
+
+.sv-actions{display:flex;gap:10px;justify-content:flex-end;position:sticky;bottom:0;margin-top:20px;padding:12px;background:#fffffff2;backdrop-filter:blur(8px);border:1px solid var(--line);border-radius:12px;z-index:25}
+.sv-actions .sv-primary{min-width:200px}
+
+@media(max-width:860px){
+  .sv-layout{grid-template-columns:1fr}.sv-image{position:static}
+  .sv-steps button{font-size:0;padding:9px}.sv-steps button::before{margin:0;font-size:12px}.sv-steps .on button{font-size:13px}.sv-steps .on button::before{margin-right:8px}
+  .sv-actions{position:fixed;left:0;right:0;bottom:0;border-radius:14px 14px 0 0;padding:10px 10px calc(10px + env(safe-area-inset-bottom))}
+  .sv-actions button{flex:1;padding:10px 8px;font-size:14px}.sv-actions .sv-primary{flex:2;min-width:0}
+  .sv input:not([type=radio]):not([type=checkbox]),.sv select,.sv textarea{font-size:16px}
+}

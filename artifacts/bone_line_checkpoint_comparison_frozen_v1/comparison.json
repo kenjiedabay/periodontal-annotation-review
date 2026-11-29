@@ -1,0 +1,231 @@
+{
+  "scope": "Validation only; frozen ID list required",
+  "test_used": false,
+  "record_ids": "C:\\Users\\ADMIN\\Downloads\\periodontal-annotation-review\\artifacts\\bone_line_record_ids.json",
+  "record_ids_sha256": "612f56a2526d67d4d20b474e9c77650117d7ee094b67fceebfd1fa3bfd811a82",
+  "validation_records": 147,
+  "experiments": {
+    "v2": {
+      "checkpoint": "C:\\Users\\ADMIN\\Downloads\\periodontal-annotation-review\\models\\bone_line_unet_256_v2_pilot\\best.pt",
+      "checkpoint_sha256": "194373e4d8a0f2c15267c28d32753d8d9a3d982c525959e28bf0a9936b7957a0",
+      "input_size": 256,
+      "threshold_grid": [
+        0.35,
+        0.4,
+        0.45,
+        0.5,
+        0.55,
+        0.6,
+        0.65,
+        0.7,
+        0.75,
+        0.8,
+        0.85,
+        0.9
+      ],
+      "selected_validation": {
+        "threshold": 0.35,
+        "precision": 0.6845533313414999,
+        "recall": 0.6828173088242714,
+        "f1": 0.6836842180502356,
+        "tolerance_radius_px": 6,
+        "pred_to_gt_mean_px": 15.485566480175669,
+        "gt_to_pred_mean_px": 12.241834907807123,
+        "pred_to_gt_normalized": 0.042773238549403556,
+        "gt_to_pred_normalized": 0.03381361124014301
+      },
+      "all_thresholds": [
+        {
+          "threshold": 0.35,
+          "precision": 0.6845533313414999,
+          "recall": 0.6828173088242714,
+          "f1": 0.6836842180502356,
+          "tolerance_radius_px": 6,
+          "pred_to_gt_mean_px": 15.485566480175669,
+          "gt_to_pred_mean_px": 12.241834907807123,
+          "pred_to_gt_normalized": 0.042773238549403556,
+          "gt_to_pred_normalized": 0.03381361124014301
+        },
+        {
+          "threshold": 0.4,
+          "precision": 0.691961752653147,
+          "recall": 0.6737861791762668,
+          "f1": 0.6827530243179764
+        },
+        {
+          "threshold": 0.45,
+          "precision": 0.6996212876220849,
+          "recall": 0.6665545483594288,
+          "f1": 0.682687746498674
+        },
+        {
+          "threshold": 0.5,
+          "precision": 0.7070497423101141,
+          "recall": 0.6602647113233885,
+          "f1": 0.6828568114044032
+        },
+        {
+          "threshold": 0.55,
+          "precision": 0.7141381599980327,
+          "recall": 0.6477859437278216,
+          "f1": 0.6793457295612935
+        },
+        {
+          "threshold": 0.6,
+          "precision": 0.7213599025679562,
+          "recall": 0.6394779771615008,
+          "f1": 0.6779555128069804
+        },
+        {
+          "threshold": 0.65,
+          "precision": 0.7292254582317323,
+          "recall": 0.6270496628041909,
+          "f1": 0.6742888232635037
+        },
+        {
+          "threshold": 0.7,
+          "precision": 0.7392293556573228,
+          "recall": 0.6182371638553001,
+          "f1": 0.6733411892092186
+        },
+        {
+          "threshold": 0.75,
+          "precision": 0.750218968968969,
+          "recall": 0.6053884058458485,
+          "f1": 0.670066973811621
+        },
+        {
+          "threshold": 0.8,
+          "precision": 0.7613494236554778,
+          "recall": 0.5920351154538269,
+          "f1": 0.6661012903712082
+        },
+        {
+          "threshold": 0.85,
+          "precision": 0.7736718837131492,
+          "recall": 0.5684061822034611,
+          "f1": 0.6553417314054749
+        },
+        {
+          "threshold": 0.9,
+          "precision": 0.7909342413279421,
+          "recall": 0.5319957619279864,
+          "f1": 0.6361238513218471
+        }
+      ]
+    },
+    "v3": {
+      "checkpoint": "C:\\Users\\ADMIN\\Downloads\\periodontal-annotation-review\\models\\bone_line_resnet18_unet_384_v3_tol9\\best.pt",
+      "checkpoint_sha256": "b974acb05ce4a404038a56ab7ba6d8d2e94e9ba3147f8daea2552b4342d14d6c",
+      "input_size": 384,
+      "threshold_grid": [
+        0.35,
+        0.4,
+        0.45,
+        0.5,
+        0.55,
+        0.6,
+        0.65,
+        0.7,
+        0.75,
+        0.8,
+        0.85,
+        0.9
+      ],
+      "selected_validation": {
+        "threshold": 0.65,
+        "precision": 0.8339868699515091,
+        "recall": 0.8366884037425574,
+        "f1": 0.8353354526150226,
+        "tolerance_radius_px": 9,
+        "pred_to_gt_mean_px": 17.299009638977118,
+        "gt_to_pred_mean_px": 10.44522503790022,
+        "pred_to_gt_normalized": 0.031854809957115024,
+        "gt_to_pred_normalized": 0.019234087123225933
+      },
+      "all_thresholds": [
+        {
+          "threshold": 0.35,
+          "precision": 0.6243143667116147,
+          "recall": 0.9296058973631982,
+          "f1": 0.746970524191254
+        },
+        {
+          "threshold": 0.4,
+          "precision": 0.6810362649784,
+          "recall": 0.9156677062659484,
+          "f1": 0.7811127495984268
+        },
+        {
+          "threshold": 0.45,
+          "precision": 0.7229739617377052,
+          "recall": 0.9020130422455345,
+          "f1": 0.8026303485416186
+        },
+        {
+          "threshold": 0.5,
+          "precision": 0.7599478608418433,
+          "recall": 0.8875645024099802,
+          "f1": 0.8188135761655844
+        },
+        {
+          "threshold": 0.55,
+          "precision": 0.7914717440119761,
+          "recall": 0.8725035440884604,
+          "f1": 0.8300146121576799
+        },
+        {
+          "threshold": 0.6,
+          "precision": 0.815624453766824,
+          "recall": 0.8539608732633966,
+          "f1": 0.834352529957387
+        },
+        {
+          "threshold": 0.65,
+          "precision": 0.8339868699515091,
+          "recall": 0.8366884037425574,
+          "f1": 0.8353354526150226,
+          "tolerance_radius_px": 9,
+          "pred_to_gt_mean_px": 17.299009638977118,
+          "gt_to_pred_mean_px": 10.44522503790022,
+          "pred_to_gt_normalized": 0.031854809957115024,
+          "gt_to_pred_normalized": 0.019234087123225933
+        },
+        {
+          "threshold": 0.7,
+          "precision": 0.850272874150293,
+          "recall": 0.8116926566487099,
+          "f1": 0.830534972363218
+        },
+        {
+          "threshold": 0.75,
+          "precision": 0.8651272701525826,
+          "recall": 0.785426708250638,
+          "f1": 0.8233527323609977
+        },
+        {
+          "threshold": 0.8,
+          "precision": 0.8785942838548728,
+          "recall": 0.7509157924581797,
+          "f1": 0.8097529834278375
+        },
+        {
+          "threshold": 0.85,
+          "precision": 0.8898340951413577,
+          "recall": 0.7004933371136943,
+          "f1": 0.7838924766571561
+        },
+        {
+          "threshold": 0.9,
+          "precision": 0.9042372703851873,
+          "recall": 0.6178508647575843,
+          "f1": 0.7341017468756775
+        }
+      ]
+    }
+  },
+  "limitations": [
+    "Threshold remains selected on Validation for each checkpoint.",
+    "This standardizes record IDs, metric implementation, normalized tolerance, and threshold grid; architecture and preprocessing remain different."
+  ]
+}

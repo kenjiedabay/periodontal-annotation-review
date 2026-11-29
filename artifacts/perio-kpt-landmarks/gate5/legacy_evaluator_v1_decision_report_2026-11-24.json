@@ -1,0 +1,46 @@
+{
+  "scope": "Step 1 reproducibility only: synthetic golden fixtures and historical evaluator code; no model inference, training, calibration, expert-result analysis, or holdout scoring.",
+  "decision": "legacy_evaluator_v1 is the canonical reproducibility adapter. It preserves the historical Euclidean CEJ-to-BL RBL numerator, 1.25 projection gate, 5-pixel root minimum, and object-mean-root NME convention. It is not a clinical measurement rule.",
+  "fixture": {
+    "path": "backend/golden_evaluator_fixtures_legacy_v1.json",
+    "sha256": "A12774CADE913C5DE1D1DF2F6760B332CBCBE02DD159C2C4E964003735D24A8A",
+    "version": "0.3.0-DRAFT",
+    "status": "DRAFT_PENDING_INDEPENDENT_REVIEW"
+  },
+  "canonical_adapter": {
+    "path": "backend/app/perio_kpt_landmarks/legacy_evaluator_v1.py",
+    "sha256": "A7C96AE7DAC722BAC33DE0CF06964C39D38F3721726DB4C9BD16AF133C7EB382",
+    "rbl_source": "backend/app/perio_kpt_landmarks/geometry.py",
+    "rbl_source_sha256": "02F056E4EFDEC26DD9776A97B9663A0D5F957D7255C410CC44765431F43045B7",
+    "cv_compatibility_source": "backend/train_perio_kpt_cv.py",
+    "cv_compatibility_source_sha256": "02384428280DBCF9CEE9112C3FBA9D4704EC34A6B4CF0FD3763F58620ED3E092"
+  },
+  "conformance": {
+    "command": "backend/.venv/Scripts/python.exe -m pytest test_golden_evaluator_legacy_v1.py test_train_perio_kpt_cv.py --basetemp=../artifacts/pytest-tmp/golden-evaluator-20261124 -p no:cacheprovider -ra",
+    "result": "102 passed",
+    "frozen_cases": {"nme": 6, "rbl": 16, "surface_summary": 2},
+    "production_implementations": ["geometry.calculate_rbl", "train_perio_kpt_cv.rbl_from_points"],
+    "finding": "Both implementations conform to every frozen RBL fixture. Object-level NME/PCK is exercised through the canonical adapter because geometry.py does not expose an object-summary evaluator."
+  },
+  "unresolved_fixture_topics": {
+    "U3": "Current code behavior is documented and separately tested: missing landmarks take precedence; non-finite CEJ/root yields invalid_root_length; non-finite BL with finite root yields non_finite_geometry. No golden expected case is added pending independent review.",
+    "U4": "Current code behavior is documented and separately tested: no available root produces mean_root_length=null and no NME values. No golden expected case is added pending independent review.",
+    "U8": "Current runner behavior is documented and separately tested: bias is prediction minus ground truth; generic RBL field is unassessable_rate, while coverage is threshold-sweep-specific. No golden expected case is added pending independent review.",
+    "U9": "Resolved for frozen cases: both production RBL implementations agree; this does not explain the historical 41.15 versus 41.29 landmark-pixel discrepancy."
+  },
+  "historical_41_15_vs_41_29": {
+    "baseline_comparison_path": "artifacts/perio-kpt-landmarks/gate5/pilot_fold0_geometry_target_v3/baseline_comparison.json",
+    "baseline_comparison_sha256": "8269BA04CABF1DD82EFFC0F1FEB5AE1D395A4668BDCD08BE29A799D98606ED6F",
+    "baseline_comparison_geometry_mean_pixel_error": 41.14621837535785,
+    "pilot_report_path": "artifacts/perio-kpt-landmarks/gate5/pilot_fold0_geometry_target_v3/pilot_report.json",
+    "pilot_report_sha256": "965553B4A7A1CC263BA48140695620CC40C3B70A0B0F15B69F0307BC07F8C55E",
+    "pilot_report_mean_pixel_error": 41.29390431697808,
+    "status": "NOT_RESOLVED_BY_GEOMETRY_FIXTURES. Both reports contain 703 landmarks; reproduce from pinned prediction inputs and evaluator versions before citing either as canonical."
+  },
+  "independent_review": {
+    "status": "PENDING_EXTERNAL_REVIEWER",
+    "required": "An independent reviewer must approve or revise the unresolved U3/U4/U8 fixture decisions before those topics become frozen expected values."
+  },
+  "holdout_predictions_scored": false,
+  "patient_independence": "UNVERIFIED"
+}

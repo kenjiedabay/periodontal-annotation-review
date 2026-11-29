@@ -1,0 +1,51 @@
+{
+  "status": "completed",
+  "train_loss": 0.35439829405361006,
+  "validation_loss": 0.31561923027038574,
+  "loss_components": {
+    "heatmap": 0.18184214562756343,
+    "classification": 0.7774827827527685,
+    "coordinate": 0.03291788608179364,
+    "separation": 0.0007204629788265645,
+    "anatomical_order": 0.27463553476136615
+  },
+  "root_class_accuracy": 0.6509433962264151,
+  "mean_landmark_error_pixels": 103.96973453578705,
+  "thermal": {
+    "maximum_temperature_c": 54,
+    "events": []
+  },
+  "memory": {
+    "nvidia_smi_max_used_mib": 564,
+    "torch_peak_allocated_mib": 434.189453125
+  },
+  "runtime_seconds": 54.53058850000525,
+  "checkpoint": {
+    "path": "C:\\Users\\ADMIN\\Downloads\\periodontal-annotation-review\\artifacts\\perio-kpt-landmarks\\gate3\\v2_low_resource_smoke_fold0_retry2\\latest.pt",
+    "sha256": "e7138804c116003c4ddfde39390dca3883477cae7f3154929ddfa716a3e5476f",
+    "sidecar": "C:\\Users\\ADMIN\\Downloads\\periodontal-annotation-review\\artifacts\\perio-kpt-landmarks\\gate3\\v2_low_resource_smoke_fold0_retry2\\latest.pt.sha256"
+  },
+  "checkpoint_reload": {
+    "success": true,
+    "verified_sha256": "e7138804c116003c4ddfde39390dca3883477cae7f3154929ddfa716a3e5476f"
+  },
+  "config": {
+    "architecture": "class-aware-resnet18-unet-v2",
+    "fold": 0,
+    "maximum_epochs": 1,
+    "seed": 42,
+    "image_size": 256,
+    "batch_size": 2,
+    "gradient_accumulation": 2,
+    "effective_batch_size": 4,
+    "workers": 2,
+    "amp": true,
+    "batch_cooldown_seconds": 0.05,
+    "thermal": {
+      "pause_c": 72,
+      "resume_c": 65,
+      "stop_c": 78
+    },
+    "manifest_sha256": "81cf56b4c9b1a7befb35cbaeeea6f78eab0c64e37ed8baced362be5e3a9f63d7"
+  }
+}

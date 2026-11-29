@@ -1,5 +1,5 @@
 """Research baseline for image-level DenPAR bone-line segmentation."""
-
+#train_bone_lines.py
 from __future__ import annotations
 
 import argparse
@@ -15,7 +15,7 @@ from torch.utils.data import DataLoader, Dataset
 
 
 ROOT = Path(__file__).resolve().parents[1]
-DATA = ROOT / "DenPAR Radiographs Dataset" / "Dataset"
+DATA = ROOT / "datasets" / "sources" / "denpar" / "Dataset"
 
 
 def records(split: str) -> list[dict]:

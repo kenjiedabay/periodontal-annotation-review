@@ -1,0 +1,35 @@
+{
+  "parent_id": null,
+  "decision": "submitted",
+  "revision_reason": "",
+  "assessment": {
+    "quality": "suitable",
+    "assessability": "assessable",
+    "uncertainty_reasons": [],
+    "comments": "",
+    "teeth": [],
+    "cej_rule_confirmed": false,
+    "quiz_answers": {
+      "highest_visible_mgi": "MGI0",
+      "inflammation_distribution": "generalized",
+      "assessment_confidence": "high"
+    }
+  },
+  "schema_version": 2,
+  "record_id": "c0b8ad84d9ee472bbc48fe835fe916dc",
+  "study_id": "local-historical-pilot-v1",
+  "session_id": "session-ef8cfa2ee560428d9a3c0317",
+  "case_id": "MGI-00941",
+  "dataset_category": "gingivitis_mgi",
+  "source_image_code": "MGI-00941",
+  "source_sha256": "1e5e4959c09cbfd02b1d247c160805fa92c7defa6903055cd79d9f2c8db46740",
+  "created_by": "remote-expert-01",
+  "expert_name": "Dr. Bong Apurado",
+  "identity_status": "VERIFIED",
+  "created_at": "2026-11-06T11:57:43.194054+00:00",
+  "version": 1,
+  "blind": true,
+  "historical_image_review": true,
+  "patient_independence": "UNVERIFIED",
+  "clinical_validation": false
+}

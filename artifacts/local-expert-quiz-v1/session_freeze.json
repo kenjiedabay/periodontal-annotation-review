@@ -1,0 +1,382 @@
+{
+  "schema_version": 1,
+  "purpose": "local_expert_quiz_session_freeze",
+  "frozen_at": "2026-11-04T03:11:05.120703+00:00",
+  "assignment_manifest": "artifacts/local-expert-quiz-v1/assignment_manifest.json",
+  "assignment_manifest_sha256": "3d5810754ce23168077b9b3a9c070f0c235a3e37b4420f80063e527e3839b0b4",
+  "brar_seed": 20261104,
+  "assigned_image_count": 60,
+  "counts_by_dataset": {
+    "perio_kpt": 18,
+    "denpar": 12,
+    "brar": 15,
+    "gingivitis_mgi": 15
+  },
+  "assigned_images": [
+    {
+      "case_id": "pilot-fb73439cbc8e79c78008",
+      "dataset_category": "perio_kpt",
+      "source_path": "datasets/sources/perio-kpt/extracted/Periodontal_Keypoint_Dataset/1_Experiment/holdout_test_standard_box/images/Image84.png",
+      "sha256": "8ff6411c2328d70fbbb7c30d350954220869981cdda1a81f88ce790525fe2f8f"
+    },
+    {
+      "case_id": "pilot-49553466af033dd25d62",
+      "dataset_category": "perio_kpt",
+      "source_path": "datasets/sources/perio-kpt/extracted/Periodontal_Keypoint_Dataset/1_Experiment/holdout_test_standard_box/images/Image158.png",
+      "sha256": "8bee15389353e47f6fbfcec48d7df25571375d5d80670b92c78e5e62ff29d25e"
+    },
+    {
+      "case_id": "pilot-c9ab93ec6180e7a5c996",
+      "dataset_category": "perio_kpt",
+      "source_path": "datasets/sources/perio-kpt/extracted/Periodontal_Keypoint_Dataset/1_Experiment/holdout_test_standard_box/images/Image2.png",
+      "sha256": "d500e5ddb4eb84fe446cdeeadf9158f3552d0e9f99d6c6a951b1045e98545852"
+    },
+    {
+      "case_id": "pilot-cd026ea487889a3dc734",
+      "dataset_category": "perio_kpt",
+      "source_path": "datasets/sources/perio-kpt/extracted/Periodontal_Keypoint_Dataset/1_Experiment/holdout_test_standard_box/images/Image60.png",
+      "sha256": "8c77617b81bd0153136bef30b8f0d8c284af1aa439db279ec8c3e883648dd8af"
+    },
+    {
+      "case_id": "pilot-c84e1d3e9ec7847ae84c",
+      "dataset_category": "perio_kpt",
+      "source_path": "datasets/sources/perio-kpt/extracted/Periodontal_Keypoint_Dataset/1_Experiment/holdout_test_standard_box/images/Image131.png",
+      "sha256": "0d18c1081b662eb2d783fc053b4e35529f00d7a0388bfe1064fb7cf2265e32e6"
+    },
+    {
+      "case_id": "pilot-cfa1a8aa69cec281da93",
+      "dataset_category": "perio_kpt",
+      "source_path": "datasets/sources/perio-kpt/extracted/Periodontal_Keypoint_Dataset/1_Experiment/holdout_test_standard_box/images/Image4.png",
+      "sha256": "947e8132f202d3f43fbddf695c8c2e97e7e608f71ca17c1f0638a39b92aad91a"
+    },
+    {
+      "case_id": "pilot-9367c10d6fd70a1dde37",
+      "dataset_category": "perio_kpt",
+      "source_path": "datasets/sources/perio-kpt/extracted/Periodontal_Keypoint_Dataset/1_Experiment/holdout_test_standard_box/images/Image24.png",
+      "sha256": "8852d97a7300cdb54b85608bfcdbb8244a79969f446de20e030a52124431170a"
+    },
+    {
+      "case_id": "pilot-dd858ef136a4497c3d55",
+      "dataset_category": "perio_kpt",
+      "source_path": "datasets/sources/perio-kpt/extracted/Periodontal_Keypoint_Dataset/1_Experiment/holdout_test_standard_box/images/Image43.png",
+      "sha256": "5e71d9abf42f70c69aef15fe2ad291c7e7019c9269488fd974f9d1af39b95fb0"
+    },
+    {
+      "case_id": "pilot-3f1a6afde78321627313",
+      "dataset_category": "perio_kpt",
+      "source_path": "datasets/sources/perio-kpt/extracted/Periodontal_Keypoint_Dataset/1_Experiment/holdout_test_standard_box/images/Image70.png",
+      "sha256": "f536efde0aaf9930a5b411f9f28bc6748b47277bfa2f5e122ca47c1be2bbccc9"
+    },
+    {
+      "case_id": "pilot-91de969edf31fd619b67",
+      "dataset_category": "perio_kpt",
+      "source_path": "datasets/sources/perio-kpt/extracted/Periodontal_Keypoint_Dataset/1_Experiment/holdout_test_standard_box/images/Image108.png",
+      "sha256": "44ef501eb3141267d119e36f4678641dca55d1be429a0c0996644a456bb4ab96"
+    },
+    {
+      "case_id": "pilot-5c0c4c1955ff835db7e7",
+      "dataset_category": "perio_kpt",
+      "source_path": "datasets/sources/perio-kpt/extracted/Periodontal_Keypoint_Dataset/1_Experiment/holdout_test_standard_box/images/Image208.png",
+      "sha256": "076df83485b50ff7b7dc154fc2e074b395676674304aa102b37165aee547edb2"
+    },
+    {
+      "case_id": "pilot-f884fbe8724611fd4f1f",
+      "dataset_category": "perio_kpt",
+      "source_path": "datasets/sources/perio-kpt/extracted/Periodontal_Keypoint_Dataset/1_Experiment/holdout_test_standard_box/images/Image48.png",
+      "sha256": "e230188a363b4567edca37698a710540810767a8d1492969e8c1a57cd3a2d312"
+    },
+    {
+      "case_id": "pilot-eb8b195cee6fa8222c39",
+      "dataset_category": "perio_kpt",
+      "source_path": "datasets/sources/perio-kpt/extracted/Periodontal_Keypoint_Dataset/1_Experiment/holdout_test_standard_box/images/Image152.png",
+      "sha256": "2beb21a98e44bcfe9594bcba73d2f67502234cdf6fcb3087833e3aac1d6db1a8"
+    },
+    {
+      "case_id": "pilot-ebeb9f67ed82616881ae",
+      "dataset_category": "perio_kpt",
+      "source_path": "datasets/sources/perio-kpt/extracted/Periodontal_Keypoint_Dataset/1_Experiment/holdout_test_standard_box/images/Image75.png",
+      "sha256": "e360f02f0d80a356d0abc95bbe13df093925ff897bbdf580c36dfa742fcea9d2"
+    },
+    {
+      "case_id": "pilot-4cd3618a7c5e47b1e91f",
+      "dataset_category": "perio_kpt",
+      "source_path": "datasets/sources/perio-kpt/extracted/Periodontal_Keypoint_Dataset/1_Experiment/holdout_test_standard_box/images/Image74.png",
+      "sha256": "90cf5485f7163778f7f3bb850976ccef60fe03e3afaf857a794454cb3f9a4b8f"
+    },
+    {
+      "case_id": "pilot-352fb6989761ee9f689b",
+      "dataset_category": "perio_kpt",
+      "source_path": "datasets/sources/perio-kpt/extracted/Periodontal_Keypoint_Dataset/1_Experiment/holdout_test_standard_box/images/Image211.png",
+      "sha256": "b8ea48ca9526ab3ec1ea5a6f1a712ebf989afb9788068c323021c1d91801ad0d"
+    },
+    {
+      "case_id": "pilot-e7ffe6474de0753d99fa",
+      "dataset_category": "perio_kpt",
+      "source_path": "datasets/sources/perio-kpt/extracted/Periodontal_Keypoint_Dataset/1_Experiment/holdout_test_standard_box/images/Image154.png",
+      "sha256": "d5af363adc7cb31e611fb93181065d0a02b0a58c3fe01f11a77e5feddc8ea573"
+    },
+    {
+      "case_id": "pilot-17de17fb4debb058b33c",
+      "dataset_category": "perio_kpt",
+      "source_path": "datasets/sources/perio-kpt/extracted/Periodontal_Keypoint_Dataset/1_Experiment/holdout_test_standard_box/images/Image87.png",
+      "sha256": "8802bc11f8f121a704d9cc67aa79c4bc82aff661b732df60e68d9de4e17b5cff"
+    },
+    {
+      "case_id": "pilot-379ebcd4fbb6399dd1f6",
+      "dataset_category": "denpar",
+      "source_path": "DenPAR Radiographs Dataset/Dataset/Images/549.jpg",
+      "sha256": "6e094c106e211b39e910834b15f4553198304eac682144d23eca5c5638062b57"
+    },
+    {
+      "case_id": "pilot-de65418dcde8e690c83a",
+      "dataset_category": "denpar",
+      "source_path": "DenPAR Radiographs Dataset/Dataset/Images/1121.jpg",
+      "sha256": "486a69c9fb871503272ea23bf1bb27e255b5674db37a15ccedac212d70643c92"
+    },
+    {
+      "case_id": "pilot-e9a72309cb5ce85cb3a9",
+      "dataset_category": "denpar",
+      "source_path": "DenPAR Radiographs Dataset/Dataset/Images/178.jpg",
+      "sha256": "91e2b46973daaa072f6de4534ddbcb6e3c2b79fe2e6762c312825bb07ab2a06d"
+    },
+    {
+      "case_id": "pilot-22f753812fa0d4e96a3e",
+      "dataset_category": "denpar",
+      "source_path": "DenPAR Radiographs Dataset/Dataset/Images/150.jpg",
+      "sha256": "94c81da9aa43279e12045625b9a66a8e9a4a0584fc1ea3e2ab96fb7aac8f99bb"
+    },
+    {
+      "case_id": "pilot-c11858824b8897bfc78e",
+      "dataset_category": "denpar",
+      "source_path": "DenPAR Radiographs Dataset/Dataset/Images/799.jpg",
+      "sha256": "9f0ff3f5936d442627ad8d13e43f06ca2e8a2470fdba164b9bd658c738c849a9"
+    },
+    {
+      "case_id": "pilot-7951e2772fd754ce8cb4",
+      "dataset_category": "denpar",
+      "source_path": "DenPAR Radiographs Dataset/Dataset/Images/201.jpg",
+      "sha256": "29bb1d11c9fd6180afe4685b9ae8d3a0a4e726f7f8f227d12506340be6429aec"
+    },
+    {
+      "case_id": "pilot-5dd3bff68a1e3cd07eaf",
+      "dataset_category": "denpar",
+      "source_path": "DenPAR Radiographs Dataset/Dataset/Images/74.jpg",
+      "sha256": "d44d32fa4efd852d4dea12ceed5eae82abffa6cd4d5da452b235f7756b1f3187"
+    },
+    {
+      "case_id": "pilot-1da9f53283d7c8e8b3df",
+      "dataset_category": "denpar",
+      "source_path": "DenPAR Radiographs Dataset/Dataset/Images/539.jpg",
+      "sha256": "3ad480190d5d50ec1b90504779d96e2601ea80487c43d85cc508da57840b735a"
+    },
+    {
+      "case_id": "pilot-756a40a5a87ada0a388a",
+      "dataset_category": "denpar",
+      "source_path": "DenPAR Radiographs Dataset/Dataset/Images/1224.jpg",
+      "sha256": "de44a681700a7251ba47d65bdcac8b3cb772cf71a9995f12be331e6e34f21497"
+    },
+    {
+      "case_id": "pilot-0676e3dd13b1ccab4326",
+      "dataset_category": "denpar",
+      "source_path": "DenPAR Radiographs Dataset/Dataset/Images/769.jpg",
+      "sha256": "e8749d805691a80f150dc7f79eda0bcf1412bc14c5739c3a22cb5fb43fc4978a"
+    },
+    {
+      "case_id": "pilot-6a2cf64e998c63fdf7b9",
+      "dataset_category": "denpar",
+      "source_path": "DenPAR Radiographs Dataset/Dataset/Images/757.jpg",
+      "sha256": "af9b0883b5ee4d4211683348a85f70a6a9e2826ea26f5bd7f7675b3e2dc51b0f"
+    },
+    {
+      "case_id": "pilot-e5121c27bcc85257bd1d",
+      "dataset_category": "denpar",
+      "source_path": "DenPAR Radiographs Dataset/Dataset/Images/885.jpg",
+      "sha256": "72b4b723dec6272a6c045151444ccefc899b83a8cfb91256c8959507a3f60caf"
+    },
+    {
+      "case_id": "BRAR-030",
+      "dataset_category": "brar",
+      "source_path": "BRAR Dataset/BRAR-anchored multimodal dataset/level_1/patient_image_000559_a0f01261.jpg",
+      "sha256": "f6c59f7655cc6a6f379b72f3174cdb7069458ccefbae40f392b1746d0999fe29"
+    },
+    {
+      "case_id": "BRAR-028",
+      "dataset_category": "brar",
+      "source_path": "BRAR Dataset/BRAR-anchored multimodal dataset/level_1/patient_image_000845_a53d6d29.jpg",
+      "sha256": "da8b276dc8e74cce95f505937d383e244935d238d9144391eb2129181b51fbc9"
+    },
+    {
+      "case_id": "BRAR-004",
+      "dataset_category": "brar",
+      "source_path": "BRAR Dataset/BRAR-anchored multimodal dataset/level_1/patient_image_000535_44b5a8c9.jpg",
+      "sha256": "57ad7896e4d2b98913f58348a3abeed203c9f5192795bd2b088ce9fabd7c3393"
+    },
+    {
+      "case_id": "BRAR-015",
+      "dataset_category": "brar",
+      "source_path": "BRAR Dataset/BRAR-anchored multimodal dataset/level_1/patient_image_000055_084cf9be.jpg",
+      "sha256": "c10d557ca66c4c4f33420c778dec5eea922cd6d8fd806025bd9eb04fd8886d53"
+    },
+    {
+      "case_id": "BRAR-040",
+      "dataset_category": "brar",
+      "source_path": "BRAR Dataset/BRAR-anchored multimodal dataset/level_1/patient_image_000022_4eb9fa52.jpg",
+      "sha256": "df1f7500dbc5c511d50a13e723a79260311f8f25628dad9fffe6262321161203"
+    },
+    {
+      "case_id": "BRAR-026",
+      "dataset_category": "brar",
+      "source_path": "BRAR Dataset/BRAR-anchored multimodal dataset/level_2/patient_image_000599_f9a4c92e.jpg",
+      "sha256": "9f3ff1fa31973e9e120e4e23a3de023fba0ee094edbe1e79533e4964771d2582"
+    },
+    {
+      "case_id": "BRAR-031",
+      "dataset_category": "brar",
+      "source_path": "BRAR Dataset/BRAR-anchored multimodal dataset/level_2/patient_image_000970_8ce3e7bf.jpg",
+      "sha256": "f308b605db2d7ca1b5cd4189821c41cc29f1d8b27f1671665970be22f768f942"
+    },
+    {
+      "case_id": "BRAR-006",
+      "dataset_category": "brar",
+      "source_path": "BRAR Dataset/BRAR-anchored multimodal dataset/level_2/patient_image_000397_05ddedc7.jpg",
+      "sha256": "1ef1425f16fb89d7e123de1071f83a0d154a63d189d22538be6740590814570d"
+    },
+    {
+      "case_id": "BRAR-013",
+      "dataset_category": "brar",
+      "source_path": "BRAR Dataset/BRAR-anchored multimodal dataset/level_2/patient_image_000627_a087afec.jpg",
+      "sha256": "73a7ef5b1ef7014e59d23f3d1570f829b1b2c23acacb294c6629394bd12a7d23"
+    },
+    {
+      "case_id": "BRAR-024",
+      "dataset_category": "brar",
+      "source_path": "BRAR Dataset/BRAR-anchored multimodal dataset/level_2/patient_image_000018_38bd4f5d.jpg",
+      "sha256": "24d4dbcf1eab863622bc662be2e941cf9800b31c3811c3696b5a0995c7c81ed1"
+    },
+    {
+      "case_id": "BRAR-005",
+      "dataset_category": "brar",
+      "source_path": "BRAR Dataset/BRAR-anchored multimodal dataset/level_3/patient_image_000945_21f7d851.jpg",
+      "sha256": "cce517dc7aac578bff2fa63c9645e82bb7feec2e2f449b277a1cb95e0af51f7f"
+    },
+    {
+      "case_id": "BRAR-036",
+      "dataset_category": "brar",
+      "source_path": "BRAR Dataset/BRAR-anchored multimodal dataset/level_3/patient_image_000108_58d95f86.jpg",
+      "sha256": "67982324aaabd6b970d63f6b4cc842b06bfdcb4508323c5c8829a9ea0784e6ee"
+    },
+    {
+      "case_id": "BRAR-027",
+      "dataset_category": "brar",
+      "source_path": "BRAR Dataset/BRAR-anchored multimodal dataset/level_3/patient_image_000722_09368cb5.jpg",
+      "sha256": "e359f8083844611b2c7bd77bcc732d18dd3b83ec2de2a706a1753d89b2f0502a"
+    },
+    {
+      "case_id": "BRAR-035",
+      "dataset_category": "brar",
+      "source_path": "BRAR Dataset/BRAR-anchored multimodal dataset/level_3/patient_image_000650_ca4dd45d.jpg",
+      "sha256": "084f125da5bc6e0fcab7d5c2c4f55c1fde2d360cd016179dcc06e8486cbbcd0d"
+    },
+    {
+      "case_id": "BRAR-038",
+      "dataset_category": "brar",
+      "source_path": "BRAR Dataset/BRAR-anchored multimodal dataset/level_3/patient_image_000588_11ba2a39.jpg",
+      "sha256": "c9ff65397185afbf31014fa17128a3ac85f268f98433e439b39f853b3d68cdc8"
+    },
+    {
+      "case_id": "MGI-00929",
+      "dataset_category": "gingivitis_mgi",
+      "source_path": "datasets/sources/gingivitis_image_captioning/A DENTAL INTRAORAL IMAGE DATASET OF GINGIVITIS FOR IMAGE CAPTIONING/Dataset/Dataset/Test/Images/00929.jpg",
+      "sha256": "407d5f07b99f0a0543ee855630e60d458aa26d1191831e12e1ed7e26bea21dee"
+    },
+    {
+      "case_id": "MGI-00933",
+      "dataset_category": "gingivitis_mgi",
+      "source_path": "datasets/sources/gingivitis_image_captioning/A DENTAL INTRAORAL IMAGE DATASET OF GINGIVITIS FOR IMAGE CAPTIONING/Dataset/Dataset/Test/Images/00933.jpg",
+      "sha256": "582a830eebe885f917a970d3e08c095728de70e001525c76726a6808724752af"
+    },
+    {
+      "case_id": "MGI-01096",
+      "dataset_category": "gingivitis_mgi",
+      "source_path": "datasets/sources/gingivitis_image_captioning/A DENTAL INTRAORAL IMAGE DATASET OF GINGIVITIS FOR IMAGE CAPTIONING/Dataset/Dataset/Test/Images/01096.jpg",
+      "sha256": "c9d475d2c59b61c2f4c298d8ef232a824bf4fe67371a7804f5b0b50e3049321c"
+    },
+    {
+      "case_id": "MGI-00935",
+      "dataset_category": "gingivitis_mgi",
+      "source_path": "datasets/sources/gingivitis_image_captioning/A DENTAL INTRAORAL IMAGE DATASET OF GINGIVITIS FOR IMAGE CAPTIONING/Dataset/Dataset/Test/Images/00935.jpg",
+      "sha256": "76e8eb5357f4723073e5518acc9bcbb3f596761ad161cbb63b811af8c80e8069"
+    },
+    {
+      "case_id": "MGI-00939",
+      "dataset_category": "gingivitis_mgi",
+      "source_path": "datasets/sources/gingivitis_image_captioning/A DENTAL INTRAORAL IMAGE DATASET OF GINGIVITIS FOR IMAGE CAPTIONING/Dataset/Dataset/Test/Images/00939.jpg",
+      "sha256": "2b1796314db9141878c493f24a47ca3f3fc7df586d66ed94550035c94c87521e"
+    },
+    {
+      "case_id": "MGI-01242",
+      "dataset_category": "gingivitis_mgi",
+      "source_path": "datasets/sources/gingivitis_image_captioning/A DENTAL INTRAORAL IMAGE DATASET OF GINGIVITIS FOR IMAGE CAPTIONING/Dataset/Dataset/Test/Images/01242.jpg",
+      "sha256": "027a31d935c7d855ccfd6ac00b6caca3a38ee1f34f92d2ac9b3e40d3d359d9a6"
+    },
+    {
+      "case_id": "MGI-01252",
+      "dataset_category": "gingivitis_mgi",
+      "source_path": "datasets/sources/gingivitis_image_captioning/A DENTAL INTRAORAL IMAGE DATASET OF GINGIVITIS FOR IMAGE CAPTIONING/Dataset/Dataset/Test/Images/01252.jpg",
+      "sha256": "0dc4b639dd83a4d3ba0b4ab5a733b1cd3b0565dde08a608982dc44ab21e28e85"
+    },
+    {
+      "case_id": "MGI-00930",
+      "dataset_category": "gingivitis_mgi",
+      "source_path": "datasets/sources/gingivitis_image_captioning/A DENTAL INTRAORAL IMAGE DATASET OF GINGIVITIS FOR IMAGE CAPTIONING/Dataset/Dataset/Test/Images/00930.jpg",
+      "sha256": "2eaa2985a9d6071573a393f5a76f588044b452c8b45e2ef4c937b5a449eeadb9"
+    },
+    {
+      "case_id": "MGI-00932",
+      "dataset_category": "gingivitis_mgi",
+      "source_path": "datasets/sources/gingivitis_image_captioning/A DENTAL INTRAORAL IMAGE DATASET OF GINGIVITIS FOR IMAGE CAPTIONING/Dataset/Dataset/Test/Images/00932.jpg",
+      "sha256": "2e50d69e8a66abb9c7568050aff7a288265d9067455883d36a89a446ba3ec809"
+    },
+    {
+      "case_id": "MGI-00936",
+      "dataset_category": "gingivitis_mgi",
+      "source_path": "datasets/sources/gingivitis_image_captioning/A DENTAL INTRAORAL IMAGE DATASET OF GINGIVITIS FOR IMAGE CAPTIONING/Dataset/Dataset/Test/Images/00936.jpg",
+      "sha256": "bf4db08e3e6d895d90e9ddb78e9d476b8459ef4b5e04b2f00982d071cc7cbf12"
+    },
+    {
+      "case_id": "MGI-00937",
+      "dataset_category": "gingivitis_mgi",
+      "source_path": "datasets/sources/gingivitis_image_captioning/A DENTAL INTRAORAL IMAGE DATASET OF GINGIVITIS FOR IMAGE CAPTIONING/Dataset/Dataset/Test/Images/00937.jpg",
+      "sha256": "eb636622631d9e72babb102b22f63cd75cebc71c27257c137d0cd5d15d30bc74"
+    },
+    {
+      "case_id": "MGI-00931",
+      "dataset_category": "gingivitis_mgi",
+      "source_path": "datasets/sources/gingivitis_image_captioning/A DENTAL INTRAORAL IMAGE DATASET OF GINGIVITIS FOR IMAGE CAPTIONING/Dataset/Dataset/Test/Images/00931.jpg",
+      "sha256": "4f250e50dc9e392f5244f7f7fbdcb811e581ddf459fca47c5a45973b2686816e"
+    },
+    {
+      "case_id": "MGI-00934",
+      "dataset_category": "gingivitis_mgi",
+      "source_path": "datasets/sources/gingivitis_image_captioning/A DENTAL INTRAORAL IMAGE DATASET OF GINGIVITIS FOR IMAGE CAPTIONING/Dataset/Dataset/Test/Images/00934.jpg",
+      "sha256": "ed35070a0de3ab930469d2e1dbd78e0670861c21846b8bd57d15240d64ea52bb"
+    },
+    {
+      "case_id": "MGI-00940",
+      "dataset_category": "gingivitis_mgi",
+      "source_path": "datasets/sources/gingivitis_image_captioning/A DENTAL INTRAORAL IMAGE DATASET OF GINGIVITIS FOR IMAGE CAPTIONING/Dataset/Dataset/Test/Images/00940.jpg",
+      "sha256": "dd8ef17c28b7e854d2b10f1708e4546e9d11dd8a4780819b479f278da303776b"
+    },
+    {
+      "case_id": "MGI-00941",
+      "dataset_category": "gingivitis_mgi",
+      "source_path": "datasets/sources/gingivitis_image_captioning/A DENTAL INTRAORAL IMAGE DATASET OF GINGIVITIS FOR IMAGE CAPTIONING/Dataset/Dataset/Test/Images/00941.jpg",
+      "sha256": "1e5e4959c09cbfd02b1d247c160805fa92c7defa6903055cd79d9f2c8db46740"
+    }
+  ],
+  "notes": [
+    "Every image hash was verified against the assignment before this freeze was written.",
+    "The session identifier is derived from the reviewer code and assignment_manifest_sha256.",
+    "Do not edit this file, the assignment manifest, or listed source images after review begins."
+  ]
+}

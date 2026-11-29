@@ -1,0 +1,37 @@
+{
+  "architecture": "shared-head-perio-v2.1",
+  "source_v1": "C:\\Users\\ADMIN\\Downloads\\periodontal-annotation-review\\artifacts\\perio-kpt-landmarks\\gate2\\pilot_fold0_30epoch_resumable_v1\\best.pt",
+  "source_v1_epoch": 12,
+  "fixed_records": [
+    "Image177:object-2",
+    "Image209:object-2",
+    "Image128:object-2",
+    "Image93:object-1",
+    "Image141:object-3",
+    "Image159:object-2",
+    "Image148:object-4",
+    "Image103:object-1"
+  ],
+  "maximum_epochs": 200,
+  "seed": 42,
+  "batch_size": 2,
+  "gradient_accumulation": 2,
+  "amp": true,
+  "amp_initial_scale": 128,
+  "workers": 2,
+  "cooldown_seconds": 0.05,
+  "loss_weights": {
+    "heatmap": 1,
+    "root_class": 0.1,
+    "coordinate": 0.05,
+    "separation": 0.01,
+    "anatomical_order": 0.01
+  },
+  "auxiliary_warmup_epochs": 20,
+  "thermal": {
+    "pause_c": 72,
+    "resume_c": 65,
+    "stop_c": 78
+  },
+  "manifest_sha256": "81cf56b4c9b1a7befb35cbaeeea6f78eab0c64e37ed8baced362be5e3a9f63d7"
+}

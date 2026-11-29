@@ -1,0 +1,5 @@
+case_id,root_class,bl_d_correct,rl_d_correct,mesial_distal_association_correct,surface_assessable,reason_codes,comments
+DISTAL-001,triple_root,,,,,,
+DISTAL-002,triple_root,,,,,,
+DISTAL-003,single_root,,,,,,
+DISTAL-004,double_root,,,,,,

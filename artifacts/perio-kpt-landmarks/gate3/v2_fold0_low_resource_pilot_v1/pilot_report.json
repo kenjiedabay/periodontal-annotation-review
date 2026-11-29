@@ -1,0 +1,651 @@
+{
+  "status": "completed",
+  "best_epoch": 2,
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 0.33645960435415934,
+      "validation_loss": 0.27648345226386806,
+      "selection_score": 1.060353754802015,
+      "root_class_accuracy": 0.7075471698113207,
+      "mean_pixel_error": 116.51289283228802,
+      "rbl_mesial_mae": 63.45092075225295,
+      "rbl_distal_mae": 74.78269721625723,
+      "loss_components": {
+        "heatmap": 0.17125278136249886,
+        "classification": 0.7717979579295927,
+        "coordinate": 0.03737346987122471,
+        "separation": 0.001077672914213058,
+        "anatomical_order": 0.14111996911159824
+      }
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.24106526627991964,
+      "validation_loss": 0.24344342511217548,
+      "selection_score": 0.8864282644591344,
+      "root_class_accuracy": 0.7830188679245284,
+      "mean_pixel_error": 126.32084146909321,
+      "rbl_mesial_mae": 49.648053671917395,
+      "rbl_distal_mae": 46.51008034178606,
+      "loss_components": {
+        "heatmap": 0.11577729699970449,
+        "classification": 0.5851290665783928,
+        "coordinate": 0.04844939820830104,
+        "separation": 0.0034735628168632107,
+        "anatomical_order": 0.06487069145586451
+      }
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.18878888808986516,
+      "validation_loss": 0.20282003944212534,
+      "selection_score": 1.034242290940666,
+      "root_class_accuracy": 0.8018867924528302,
+      "mean_pixel_error": 123.2009984047959,
+      "rbl_mesial_mae": 56.1697768869898,
+      "rbl_distal_mae": 68.99500216626382,
+      "loss_components": {
+        "heatmap": 0.08590852751315219,
+        "classification": 0.48186206817626953,
+        "coordinate": 0.05019403818895299,
+        "separation": 0.004116855114155892,
+        "anatomical_order": 0.02565398238524704
+      }
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.15959671649684026,
+      "validation_loss": 0.16445377918909182,
+      "selection_score": 0.9579162577555582,
+      "root_class_accuracy": 0.8867924528301887,
+      "mean_pixel_error": 128.64497211478005,
+      "rbl_mesial_mae": 52.54301589302488,
+      "rbl_distal_mae": 52.90717410698196,
+      "loss_components": {
+        "heatmap": 0.07207623285069628,
+        "classification": 0.40893940786713534,
+        "coordinate": 0.045444706179093096,
+        "separation": 0.006799576049037639,
+        "anatomical_order": 0.01696303037530121
+      }
+    },
+    {
+      "epoch": 5,
+      "train_loss": 0.1325993102080035,
+      "validation_loss": 0.17982773995905552,
+      "selection_score": 0.9496745025596127,
+      "root_class_accuracy": 0.9056603773584906,
+      "mean_pixel_error": 114.53386658048562,
+      "rbl_mesial_mae": 54.098687968200664,
+      "rbl_distal_mae": 56.426592256285055,
+      "loss_components": {
+        "heatmap": 0.06373176307788173,
+        "classification": 0.317125885231981,
+        "coordinate": 0.0421050216785623,
+        "separation": 0.006781982343860911,
+        "anatomical_order": 0.017855348632596343
+      }
+    }
+  ],
+  "v2": {
+    "train": {
+      "overall": {
+        "count": 2621,
+        "mean_pixel_error": 124.05812053942398,
+        "normalized_mean_error": 0.3426653839636125,
+        "pck_0.02": 0.0,
+        "pck_0.05": 0.0038153376573826785,
+        "pck_0.10": 0.029759633727584892
+      },
+      "per_landmark": {
+        "CEJ-m": {
+          "count": 404,
+          "mean_pixel_error": 133.3333888407981,
+          "normalized_mean_error": 0.36828493518715266,
+          "pck_0.02": 0.0,
+          "pck_0.05": 0.0024752475247524753,
+          "pck_0.10": 0.012376237623762377
+        },
+        "BL-m": {
+          "count": 411,
+          "mean_pixel_error": 116.3870209232154,
+          "normalized_mean_error": 0.32147676459728985,
+          "pck_0.02": 0.0,
+          "pck_0.05": 0.0,
+          "pck_0.10": 0.019464720194647202
+        },
+        "RL-m": {
+          "count": 142,
+          "mean_pixel_error": 142.81254225717464,
+          "normalized_mean_error": 0.3944676447989787,
+          "pck_0.02": 0.0,
+          "pck_0.05": 0.0,
+          "pck_0.10": 0.007042253521126761
+        },
+        "CEJ-d": {
+          "count": 411,
+          "mean_pixel_error": 122.55337965981514,
+          "normalized_mean_error": 0.3385090852140031,
+          "pck_0.02": 0.0,
+          "pck_0.05": 0.004866180048661801,
+          "pck_0.10": 0.0267639902676399
+        },
+        "BL-d": {
+          "count": 409,
+          "mean_pixel_error": 107.9695166585498,
+          "normalized_mean_error": 0.2982264741824002,
+          "pck_0.02": 0.0,
+          "pck_0.05": 0.009779951100244499,
+          "pck_0.10": 0.06601466992665037
+        },
+        "RL-d": {
+          "count": 140,
+          "mean_pixel_error": 159.84718104771204,
+          "normalized_mean_error": 0.44151963153277723,
+          "pck_0.02": 0.0,
+          "pck_0.05": 0.0,
+          "pck_0.10": 0.007142857142857143
+        },
+        "RL-c": {
+          "count": 287,
+          "mean_pixel_error": 145.27270713168153,
+          "normalized_mean_error": 0.4012629544302318,
+          "pck_0.02": 0.0,
+          "pck_0.05": 0.010452961672473868,
+          "pck_0.10": 0.08362369337979095
+        },
+        "FA": {
+          "count": 139,
+          "mean_pixel_error": 104.73669186598963,
+          "normalized_mean_error": 0.28929697288080924,
+          "pck_0.02": 0.0,
+          "pck_0.05": 0.0,
+          "pck_0.10": 0.007194244604316547
+        },
+        "FBL-m": {
+          "count": 139,
+          "mean_pixel_error": 101.48726053032087,
+          "normalized_mean_error": 0.28032160205092077,
+          "pck_0.02": 0.0,
+          "pck_0.05": 0.0,
+          "pck_0.10": 0.0
+        },
+        "FBL-d": {
+          "count": 139,
+          "mean_pixel_error": 114.45485764098682,
+          "normalized_mean_error": 0.3161398671003231,
+          "pck_0.02": 0.0,
+          "pck_0.05": 0.0,
+          "pck_0.10": 0.0
+        },
+        "ARR": {
+          "count": 0,
+          "mean_pixel_error": null,
+          "normalized_mean_error": null,
+          "pck_0.02": null,
+          "pck_0.05": null,
+          "pck_0.10": null
+        }
+      },
+      "by_tooth_class": {
+        "single_root": {
+          "count": 1334,
+          "mean_pixel_error": 121.45894538516227,
+          "normalized_mean_error": 0.33548610905318266,
+          "pck_0.02": 0.0,
+          "pck_0.05": 0.0074962518740629685,
+          "pck_0.10": 0.04572713643178411
+        },
+        "double_root": {
+          "count": 1043,
+          "mean_pixel_error": 129.1367846714799,
+          "normalized_mean_error": 0.3566933443040251,
+          "pck_0.02": 0.0,
+          "pck_0.05": 0.0,
+          "pck_0.10": 0.010546500479386385
+        },
+        "triple_root": {
+          "count": 244,
+          "mean_pixel_error": 116.55915728553397,
+          "normalized_mean_error": 0.32195222861715017,
+          "pck_0.02": 0.0,
+          "pck_0.05": 0.0,
+          "pck_0.10": 0.02459016393442623
+        }
+      },
+      "root_class_accuracy": 0.8661800486618005,
+      "root_class_confusion_matrix": [
+        [
+          264,
+          2,
+          3
+        ],
+        [
+          35,
+          78,
+          4
+        ],
+        [
+          11,
+          0,
+          14
+        ]
+      ],
+      "same_family_collapse": {
+        "count": 95,
+        "eligible": 952,
+        "rate": 0.09978991596638656
+      },
+      "rbl": {
+        "mesial": {
+          "ground_truth_assessable_count": 389,
+          "paired_assessable_count": 296,
+          "prediction_invalid_count": 93,
+          "mae_percentage_points": 50.79039905254682,
+          "rmse_percentage_points": 64.8979438549062
+        },
+        "distal": {
+          "ground_truth_assessable_count": 394,
+          "paired_assessable_count": 325,
+          "prediction_invalid_count": 69,
+          "mae_percentage_points": 48.50683558173761,
+          "rmse_percentage_points": 60.20131819865791
+        }
+      },
+      "overlays": []
+    },
+    "validation": {
+      "overall": {
+        "count": 703,
+        "mean_pixel_error": 126.32084146909321,
+        "normalized_mean_error": 0.3489153265936978,
+        "pck_0.02": 0.0,
+        "pck_0.05": 0.005689900426742532,
+        "pck_0.10": 0.025604551920341393
+      },
+      "per_landmark": {
+        "CEJ-m": {
+          "count": 105,
+          "mean_pixel_error": 135.4010146731422,
+          "normalized_mean_error": 0.37399599865202376,
+          "pck_0.02": 0.0,
+          "pck_0.05": 0.0,
+          "pck_0.10": 0.0
+        },
+        "BL-m": {
+          "count": 106,
+          "mean_pixel_error": 117.35995368237765,
+          "normalized_mean_error": 0.324164137064642,
+          "pck_0.02": 0.0,
+          "pck_0.05": 0.0,
+          "pck_0.10": 0.04716981132075472
+        },
+        "RL-m": {
+          "count": 42,
+          "mean_pixel_error": 131.41135474613733,
+          "normalized_mean_error": 0.3629760158824403,
+          "pck_0.02": 0.0,
+          "pck_0.05": 0.0,
+          "pck_0.10": 0.047619047619047616
+        },
+        "CEJ-d": {
+          "count": 106,
+          "mean_pixel_error": 124.99615023271093,
+          "normalized_mean_error": 0.34525634942094663,
+          "pck_0.02": 0.0,
+          "pck_0.05": 0.0,
+          "pck_0.10": 0.009433962264150943
+        },
+        "BL-d": {
+          "count": 105,
+          "mean_pixel_error": 116.52437062944685,
+          "normalized_mean_error": 0.3218561431467829,
+          "pck_0.02": 0.0,
+          "pck_0.05": 0.01904761904761905,
+          "pck_0.10": 0.047619047619047616
+        },
+        "RL-d": {
+          "count": 43,
+          "mean_pixel_error": 141.43971181470295,
+          "normalized_mean_error": 0.3906757005986231,
+          "pck_0.02": 0.0,
+          "pck_0.05": 0.0,
+          "pck_0.10": 0.023255813953488372
+        },
+        "RL-c": {
+          "count": 70,
+          "mean_pixel_error": 160.596265234266,
+          "normalized_mean_error": 0.4435887038296206,
+          "pck_0.02": 0.0,
+          "pck_0.05": 0.02857142857142857,
+          "pck_0.10": 0.05714285714285714
+        },
+        "FA": {
+          "count": 42,
+          "mean_pixel_error": 109.63609068734306,
+          "normalized_mean_error": 0.30282977807735767,
+          "pck_0.02": 0.0,
+          "pck_0.05": 0.0,
+          "pck_0.10": 0.0
+        },
+        "FBL-m": {
+          "count": 42,
+          "mean_pixel_error": 107.06881414140973,
+          "normalized_mean_error": 0.2957386114570037,
+          "pck_0.02": 0.0,
+          "pck_0.05": 0.0,
+          "pck_0.10": 0.0
+        },
+        "FBL-d": {
+          "count": 42,
+          "mean_pixel_error": 112.31214296250116,
+          "normalized_mean_error": 0.3102213980405373,
+          "pck_0.02": 0.0,
+          "pck_0.05": 0.0,
+          "pck_0.10": 0.0
+        },
+        "ARR": {
+          "count": 0,
+          "mean_pixel_error": null,
+          "normalized_mean_error": null,
+          "pck_0.02": null,
+          "pck_0.05": null,
+          "pck_0.10": null
+        }
+      },
+      "by_tooth_class": {
+        "single_root": {
+          "count": 318,
+          "mean_pixel_error": 129.80726338932348,
+          "normalized_mean_error": 0.35854529761663634,
+          "pck_0.02": 0.0,
+          "pck_0.05": 0.012578616352201259,
+          "pck_0.10": 0.025157232704402517
+        },
+        "double_root": {
+          "count": 306,
+          "mean_pixel_error": 126.13147624022041,
+          "normalized_mean_error": 0.3483922741036318,
+          "pck_0.02": 0.0,
+          "pck_0.05": 0.0,
+          "pck_0.10": 0.0196078431372549
+        },
+        "triple_root": {
+          "count": 79,
+          "mean_pixel_error": 113.02038057544563,
+          "normalized_mean_error": 0.31217764655149205,
+          "pck_0.02": 0.0,
+          "pck_0.05": 0.0,
+          "pck_0.10": 0.05063291139240506
+        }
+      },
+      "root_class_accuracy": 0.7830188679245284,
+      "root_class_confusion_matrix": [
+        [
+          62,
+          1,
+          1
+        ],
+        [
+          14,
+          17,
+          3
+        ],
+        [
+          4,
+          0,
+          4
+        ]
+      ],
+      "same_family_collapse": {
+        "count": 30,
+        "eligible": 252,
+        "rate": 0.11904761904761904
+      },
+      "rbl": {
+        "mesial": {
+          "ground_truth_assessable_count": 104,
+          "paired_assessable_count": 89,
+          "prediction_invalid_count": 15,
+          "mae_percentage_points": 49.648053671917395,
+          "rmse_percentage_points": 66.1059558741176
+        },
+        "distal": {
+          "ground_truth_assessable_count": 103,
+          "paired_assessable_count": 89,
+          "prediction_invalid_count": 14,
+          "mae_percentage_points": 46.51008034178606,
+          "rmse_percentage_points": 58.769729580055596
+        }
+      },
+      "overlays": [
+        "C:\\Users\\ADMIN\\Downloads\\periodontal-annotation-review\\artifacts\\perio-kpt-landmarks\\gate3\\v2_fold0_low_resource_pilot_v1\\overlays\\v2_validation\\01_Image104_object-1.png",
+        "C:\\Users\\ADMIN\\Downloads\\periodontal-annotation-review\\artifacts\\perio-kpt-landmarks\\gate3\\v2_fold0_low_resource_pilot_v1\\overlays\\v2_validation\\02_Image104_object-2.png",
+        "C:\\Users\\ADMIN\\Downloads\\periodontal-annotation-review\\artifacts\\perio-kpt-landmarks\\gate3\\v2_fold0_low_resource_pilot_v1\\overlays\\v2_validation\\03_Image104_object-3.png",
+        "C:\\Users\\ADMIN\\Downloads\\periodontal-annotation-review\\artifacts\\perio-kpt-landmarks\\gate3\\v2_fold0_low_resource_pilot_v1\\overlays\\v2_validation\\04_Image104_object-4.png",
+        "C:\\Users\\ADMIN\\Downloads\\periodontal-annotation-review\\artifacts\\perio-kpt-landmarks\\gate3\\v2_fold0_low_resource_pilot_v1\\overlays\\v2_validation\\05_Image106_object-1.png",
+        "C:\\Users\\ADMIN\\Downloads\\periodontal-annotation-review\\artifacts\\perio-kpt-landmarks\\gate3\\v2_fold0_low_resource_pilot_v1\\overlays\\v2_validation\\06_Image106_object-2.png",
+        "C:\\Users\\ADMIN\\Downloads\\periodontal-annotation-review\\artifacts\\perio-kpt-landmarks\\gate3\\v2_fold0_low_resource_pilot_v1\\overlays\\v2_validation\\07_Image106_object-3.png",
+        "C:\\Users\\ADMIN\\Downloads\\periodontal-annotation-review\\artifacts\\perio-kpt-landmarks\\gate3\\v2_fold0_low_resource_pilot_v1\\overlays\\v2_validation\\08_Image11_object-1.png"
+      ]
+    }
+  },
+  "v1_epoch12_validation": {
+    "overall": {
+      "count": 703,
+      "mean_pixel_error": 35.56442539355748,
+      "normalized_mean_error": 0.09823377486245136,
+      "pck_0.02": 0.406827880512091,
+      "pck_0.05": 0.4879089615931721,
+      "pck_0.10": 0.5576102418207681
+    },
+    "per_landmark": {
+      "CEJ-m": {
+        "count": 105,
+        "mean_pixel_error": 34.902080785660516,
+        "normalized_mean_error": 0.09640428906664553,
+        "pck_0.02": 0.42857142857142855,
+        "pck_0.05": 0.4857142857142857,
+        "pck_0.10": 0.5142857142857142
+      },
+      "BL-m": {
+        "count": 106,
+        "mean_pixel_error": 33.06688822496612,
+        "normalized_mean_error": 0.09133523787738726,
+        "pck_0.02": 0.4339622641509434,
+        "pck_0.05": 0.4716981132075472,
+        "pck_0.10": 0.5377358490566038
+      },
+      "RL-m": {
+        "count": 42,
+        "mean_pixel_error": 39.353518647806986,
+        "normalized_mean_error": 0.10869976523209206,
+        "pck_0.02": 0.35714285714285715,
+        "pck_0.05": 0.47619047619047616,
+        "pck_0.10": 0.5
+      },
+      "CEJ-d": {
+        "count": 106,
+        "mean_pixel_error": 35.234951579908156,
+        "normalized_mean_error": 0.0973237234255184,
+        "pck_0.02": 0.41509433962264153,
+        "pck_0.05": 0.4716981132075472,
+        "pck_0.10": 0.5188679245283019
+      },
+      "BL-d": {
+        "count": 105,
+        "mean_pixel_error": 36.89819961757887,
+        "normalized_mean_error": 0.10191784048111285,
+        "pck_0.02": 0.4,
+        "pck_0.05": 0.41904761904761906,
+        "pck_0.10": 0.4857142857142857
+      },
+      "RL-d": {
+        "count": 43,
+        "mean_pixel_error": 59.45205832498018,
+        "normalized_mean_error": 0.1642146624886391,
+        "pck_0.02": 0.13953488372093023,
+        "pck_0.05": 0.16279069767441862,
+        "pck_0.10": 0.37209302325581395
+      },
+      "RL-c": {
+        "count": 70,
+        "mean_pixel_error": 53.281878511607644,
+        "normalized_mean_error": 0.14717178753873264,
+        "pck_0.02": 0.4142857142857143,
+        "pck_0.05": 0.4857142857142857,
+        "pck_0.10": 0.5285714285714286
+      },
+      "FA": {
+        "count": 42,
+        "mean_pixel_error": 16.844692988055094,
+        "normalized_mean_error": 0.04652733062054392,
+        "pck_0.02": 0.5,
+        "pck_0.05": 0.7380952380952381,
+        "pck_0.10": 0.8095238095238095
+      },
+      "FBL-m": {
+        "count": 42,
+        "mean_pixel_error": 18.637764084906806,
+        "normalized_mean_error": 0.0514800366038777,
+        "pck_0.02": 0.47619047619047616,
+        "pck_0.05": 0.6666666666666666,
+        "pck_0.10": 0.7857142857142857
+      },
+      "FBL-d": {
+        "count": 42,
+        "mean_pixel_error": 18.89251442750295,
+        "normalized_mean_error": 0.052183691661531334,
+        "pck_0.02": 0.42857142857142855,
+        "pck_0.05": 0.6666666666666666,
+        "pck_0.10": 0.8095238095238095
+      },
+      "ARR": {
+        "count": 0,
+        "mean_pixel_error": null,
+        "normalized_mean_error": null,
+        "pck_0.02": null,
+        "pck_0.05": null,
+        "pck_0.10": null
+      }
+    },
+    "by_tooth_class": {
+      "single_root": {
+        "count": 318,
+        "mean_pixel_error": 31.006092882990462,
+        "normalized_mean_error": 0.08564304115493164,
+        "pck_0.02": 0.4339622641509434,
+        "pck_0.05": 0.48742138364779874,
+        "pck_0.10": 0.5377358490566038
+      },
+      "double_root": {
+        "count": 306,
+        "mean_pixel_error": 38.06869129563858,
+        "normalized_mean_error": 0.10515089752360679,
+        "pck_0.02": 0.4215686274509804,
+        "pck_0.05": 0.5065359477124183,
+        "pck_0.10": 0.5816993464052288
+      },
+      "triple_root": {
+        "count": 79,
+        "mean_pixel_error": 44.21308833436121,
+        "normalized_mean_error": 0.12212255694697907,
+        "pck_0.02": 0.24050632911392406,
+        "pck_0.05": 0.4177215189873418,
+        "pck_0.10": 0.5443037974683544
+      }
+    },
+    "root_class_accuracy": 1.0,
+    "root_class_confusion_matrix": [
+      [
+        64,
+        0,
+        0
+      ],
+      [
+        0,
+        34,
+        0
+      ],
+      [
+        0,
+        0,
+        8
+      ]
+    ],
+    "same_family_collapse": {
+      "count": 234,
+      "eligible": 252,
+      "rate": 0.9285714285714286
+    },
+    "rbl": {
+      "mesial": {
+        "ground_truth_assessable_count": 104,
+        "paired_assessable_count": 97,
+        "prediction_invalid_count": 7,
+        "mae_percentage_points": 31.35468441434951,
+        "rmse_percentage_points": 49.395061869862396
+      },
+      "distal": {
+        "ground_truth_assessable_count": 103,
+        "paired_assessable_count": 98,
+        "prediction_invalid_count": 5,
+        "mae_percentage_points": 30.67510020255639,
+        "rmse_percentage_points": 47.95335743843099
+      }
+    },
+    "overlays": [
+      "C:\\Users\\ADMIN\\Downloads\\periodontal-annotation-review\\artifacts\\perio-kpt-landmarks\\gate3\\v2_fold0_low_resource_pilot_v1\\overlays\\v1_validation\\01_Image104_object-1.png",
+      "C:\\Users\\ADMIN\\Downloads\\periodontal-annotation-review\\artifacts\\perio-kpt-landmarks\\gate3\\v2_fold0_low_resource_pilot_v1\\overlays\\v1_validation\\02_Image104_object-2.png",
+      "C:\\Users\\ADMIN\\Downloads\\periodontal-annotation-review\\artifacts\\perio-kpt-landmarks\\gate3\\v2_fold0_low_resource_pilot_v1\\overlays\\v1_validation\\03_Image104_object-3.png",
+      "C:\\Users\\ADMIN\\Downloads\\periodontal-annotation-review\\artifacts\\perio-kpt-landmarks\\gate3\\v2_fold0_low_resource_pilot_v1\\overlays\\v1_validation\\04_Image104_object-4.png",
+      "C:\\Users\\ADMIN\\Downloads\\periodontal-annotation-review\\artifacts\\perio-kpt-landmarks\\gate3\\v2_fold0_low_resource_pilot_v1\\overlays\\v1_validation\\05_Image106_object-1.png",
+      "C:\\Users\\ADMIN\\Downloads\\periodontal-annotation-review\\artifacts\\perio-kpt-landmarks\\gate3\\v2_fold0_low_resource_pilot_v1\\overlays\\v1_validation\\06_Image106_object-2.png",
+      "C:\\Users\\ADMIN\\Downloads\\periodontal-annotation-review\\artifacts\\perio-kpt-landmarks\\gate3\\v2_fold0_low_resource_pilot_v1\\overlays\\v1_validation\\07_Image106_object-3.png",
+      "C:\\Users\\ADMIN\\Downloads\\periodontal-annotation-review\\artifacts\\perio-kpt-landmarks\\gate3\\v2_fold0_low_resource_pilot_v1\\overlays\\v1_validation\\08_Image11_object-1.png"
+    ]
+  },
+  "comparison": {
+    "mean_pixel_error_change": 90.75641607553572,
+    "pck_0.05_change": -0.48221906116642954,
+    "collapse_rate_change": -0.8095238095238095
+  },
+  "thermal": {
+    "maximum_temperature_c": 56,
+    "events": []
+  },
+  "memory": {
+    "nvidia_smi_max_used_mib": 584,
+    "torch_peak_allocated_mib": 434.189453125
+  },
+  "runtime_seconds": 360.9618821999975,
+  "checkpoint_reload": {
+    "success": true,
+    "sha256": "cdbee416797fff5659208f4462e85dcffc77e294c8ed240c685b2e1c2ae920e0"
+  },
+  "config": {
+    "architecture": "class-aware-resnet18-unet-v2",
+    "fresh_imagenet_encoder": true,
+    "fold": 0,
+    "maximum_epochs": 10,
+    "seed": 42,
+    "image_size": 256,
+    "batch_size": 2,
+    "gradient_accumulation": 2,
+    "effective_batch_size": 4,
+    "workers": 2,
+    "amp": true,
+    "amp_initial_scale": 128,
+    "augmentation": "none",
+    "cooldown_seconds": 0.05,
+    "early_stopping_patience": 3,
+    "selection": "normalized landmark error + RBL MAE + invalid geometry + root-class error",
+    "thermal": {
+      "pause_c": 72,
+      "resume_c": 65,
+      "stop_c": 78
+    },
+    "manifest_sha256": "81cf56b4c9b1a7befb35cbaeeea6f78eab0c64e37ed8baced362be5e3a9f63d7"
+  }
+}

@@ -1,5 +1,5 @@
 """NVIDIA GPU telemetry with conservative thermal guards."""
-
+#thermal.py
 from __future__ import annotations
 
 import csv

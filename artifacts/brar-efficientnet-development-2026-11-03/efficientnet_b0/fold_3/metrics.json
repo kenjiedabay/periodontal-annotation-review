@@ -1,0 +1,16 @@
+{
+  "backbone": "efficientnet_b0",
+  "fold": 3,
+  "seconds": 935.313791513443,
+  "train_count": 671,
+  "validation_count": 168,
+  "accuracy": 0.6428571428571429,
+  "macro_f1": 0.635120549386797,
+  "qwk": 0.6105374077976817,
+  "ordinal_mae": 0.36904761904761907,
+  "recall_per_level": [
+    0.7241379310344828,
+    0.5684210526315789,
+    0.75
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "schema_version": "gingivitis-near-duplicate-decisions-v2",
+  "review_scope": "non-clinical image-identity and leakage review",
+  "decisions": [
+    {
+      "left": "Training:00038",
+      "right": "Test:00986",
+      "decision": "false_positive_not_duplicate",
+      "reason": "Different tooth arrangement, retractor geometry, and acquisition composition despite similar dHash."
+    },
+    {
+      "left": "Training:00166",
+      "right": "Validation:00798",
+      "decision": "false_positive_not_duplicate",
+      "reason": "Different tooth arrangement and occlusion; standardized frontal composition caused the dHash collision."
+    },
+    {
+      "left": "Training:00272",
+      "right": "Test:00945",
+      "decision": "inactive_member_not_retained",
+      "reason": "Test:00945 is absent from clean v1 after exact-duplicate quarantine."
+    },
+    {
+      "left": "Training:00558",
+      "right": "Validation:00816",
+      "decision": "false_positive_not_duplicate",
+      "reason": "Different tooth morphology, alignment, and gingival appearance despite similar dHash."
+    },
+    {
+      "left": "Training:00571",
+      "right": "Test:00949",
+      "decision": "inactive_member_not_retained",
+      "reason": "Test:00949 is absent from clean v1 after exact-duplicate quarantine."
+    }
+  ]
+}

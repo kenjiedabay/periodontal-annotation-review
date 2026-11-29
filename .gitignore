@@ -46,8 +46,30 @@ artifacts/**/images/
 !dataset/processed/.gitkeep
 !models/.gitkeep
 
+# Images are local data by default.  The only images intentionally kept in
+# Git are documentation images created for expert-annotation guidance.
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.webp
+*.bmp
+*.tif
+*.tiff
+!docs/expert-annotation-images/
+!docs/expert-annotation-images/**
+
+# Local dataset archives and generated training caches
+*.rar
+*.7z
+*.npy
+*.npz
+
 # Generated files and local tooling
 .runtime/
+artifacts/pytest-tmp/
+backend/.pytest-tmp*/
+backend/.pytest_tmp*/
 artifacts/tooth-segmentation/
 *.tsbuildinfo
 .DS_Store

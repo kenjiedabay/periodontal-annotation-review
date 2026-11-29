@@ -1,5 +1,5 @@
 """Versioned exact-resume checkpoints for future Perio-KPT training runs."""
-
+#checkpointing.py
 from __future__ import annotations
 
 import hashlib

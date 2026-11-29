@@ -1,0 +1,18 @@
+{
+  "status": "completed",
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 2.7511616945266724,
+      "validation_loss": 2.17054146528244
+    }
+  ],
+  "checkpoint_reload": true,
+  "checkpoint_sha256": "b89e6c0d898c320217ecd776a8480c7c1318c9f6fbc31d192a3a3f3b9149f81c",
+  "max_temperature_c": 61,
+  "max_vram_mib": 3427,
+  "thermal_events": [],
+  "runtime_seconds": 51.86620380000022,
+  "test_split_used": false,
+  "research_prototype": true
+}

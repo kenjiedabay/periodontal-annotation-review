@@ -1,0 +1,141 @@
+{
+  "n": 839,
+  "point": {
+    "accuracy": 0.6150178784266984,
+    "macro_f1": 0.5896968933457633,
+    "qwk": 0.49708957063018233,
+    "ordinal_mae": 0.4064362336114422
+  },
+  "ci95": {
+    "accuracy": [
+      0.5816448152562574,
+      0.6483909415971395
+    ],
+    "macro_f1": [
+      0.5535114261923113,
+      0.6267505142681716
+    ],
+    "qwk": [
+      0.44061978265859436,
+      0.5518412963524967
+    ],
+    "ordinal_mae": [
+      0.3694874851013111,
+      0.44219308700834326
+    ]
+  },
+  "per_class_recall": {
+    "1": 0.632,
+    "2": 0.649,
+    "3": 0.53
+  },
+  "confusion_matrix_rows_true": [
+    [
+      91,
+      50,
+      3
+    ],
+    [
+      75,
+      309,
+      92
+    ],
+    [
+      15,
+      88,
+      116
+    ]
+  ],
+  "paired_macro_f1_difference_A_minus_B": {
+    "A": "models\\brar_cv_ordinal\\oof_predictions.csv",
+    "B": "models\\brar_cv_ce\\oof_predictions.csv",
+    "mean": -0.0018533083167319956,
+    "ci95": [
+      -0.03600955850920897,
+      0.03184825040235086
+    ],
+    "note": "CI containing 0 means the models are not distinguishable on these predictions"
+  },
+  "B_point": {
+    "accuracy": 0.6376638855780691,
+    "macro_f1": 0.5916137862386462,
+    "qwk": 0.4976389938709852,
+    "ordinal_mae": 0.3778307508939213
+  },
+  "B_ci95": {
+    "accuracy": [
+      0.6042908224076281,
+      0.6698450536352801
+    ],
+    "macro_f1": [
+      0.5543140713706073,
+      0.6281861769284641
+    ],
+    "qwk": [
+      0.4393722988196462,
+      0.5510812584410438
+    ],
+    "ordinal_mae": [
+      0.34088200238379024,
+      0.4135876042908224
+    ]
+  },
+  "age_merge_missing": 0,
+  "age_tertiles": [
+    {
+      "tertile": 1,
+      "n": 280,
+      "age_min": 18.0,
+      "age_max": 31.0,
+      "A": {
+        "accuracy": 0.5071428571428571,
+        "macro_f1": 0.47114012653116166,
+        "qwk": 0.3945453277221047,
+        "ordinal_mae": 0.55
+      },
+      "B": {
+        "accuracy": 0.5321428571428571,
+        "macro_f1": 0.5126136919327616,
+        "qwk": 0.46136800837655534,
+        "ordinal_mae": 0.5
+      }
+    },
+    {
+      "tertile": 2,
+      "n": 280,
+      "age_min": 31.0,
+      "age_max": 45.0,
+      "A": {
+        "accuracy": 0.6535714285714286,
+        "macro_f1": 0.5930494065806157,
+        "qwk": 0.5378927911275416,
+        "ordinal_mae": 0.35
+      },
+      "B": {
+        "accuracy": 0.6642857142857143,
+        "macro_f1": 0.5328017104464159,
+        "qwk": 0.45490285023058896,
+        "ordinal_mae": 0.3464285714285714
+      }
+    },
+    {
+      "tertile": 3,
+      "n": 279,
+      "age_min": 45.0,
+      "age_max": 75.0,
+      "A": {
+        "accuracy": 0.6845878136200717,
+        "macro_f1": 0.4909413671857162,
+        "qwk": 0.3909904291299864,
+        "ordinal_mae": 0.31899641577060933
+      },
+      "B": {
+        "accuracy": 0.7168458781362007,
+        "macro_f1": 0.46535347740167016,
+        "qwk": 0.4083479880004137,
+        "ordinal_mae": 0.2867383512544803
+      }
+    }
+  ],
+  "age_tertile_method": "Equal-count groups sorted by age, ties broken by prediction row order; tied ages may span groups."
+}

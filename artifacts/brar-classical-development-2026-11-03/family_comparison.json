@@ -1,0 +1,78 @@
+{
+  "status": "complete",
+  "records": 839,
+  "test_evaluated": false,
+  "patient_independence": "UNVERIFIED",
+  "bootstrap_resamples": 2000,
+  "bootstrap_seed": 42,
+  "point_metrics": {
+    "resnet18_ordinal": {
+      "accuracy": 0.6150178784266984,
+      "macro_f1": 0.5896968933457633,
+      "qwk": 0.49708957063018233,
+      "ordinal_mae": 0.4064362336114422,
+      "recall_per_level": [
+        0.6319444444444444,
+        0.6491596638655462,
+        0.5296803652968036
+      ]
+    },
+    "rbf_svm": {
+      "accuracy": 0.5351609058402861,
+      "macro_f1": 0.5098127143233975,
+      "qwk": 0.3772884710539337,
+      "ordinal_mae": 0.5029797377830751,
+      "recall_per_level": [
+        0.5694444444444444,
+        0.5609243697478992,
+        0.45662100456621
+      ]
+    },
+    "xgboost": {
+      "accuracy": 0.5601907032181168,
+      "macro_f1": 0.487200751036589,
+      "qwk": 0.3437719981079299,
+      "ordinal_mae": 0.4600715137067938,
+      "recall_per_level": [
+        0.3333333333333333,
+        0.707983193277311,
+        0.3881278538812785
+      ]
+    }
+  },
+  "macro_f1_95_percentile_ci": {
+    "resnet18_ordinal": [
+      0.5522111261382523,
+      0.6247985512146734
+    ],
+    "rbf_svm": [
+      0.47142149899348934,
+      0.545968195439848
+    ],
+    "xgboost": [
+      0.44887164598303525,
+      0.5248678886813221
+    ]
+  },
+  "paired_macro_f1_difference_vs_resnet18": {
+    "rbf_svm": {
+      "point_difference": -0.07988417902236578,
+      "95_percentile_ci": [
+        -0.12133153127774049,
+        -0.036945696488027494
+      ]
+    },
+    "xgboost": {
+      "point_difference": -0.10249614230917425,
+      "95_percentile_ci": [
+        -0.14706616765248773,
+        -0.05718529784118033
+      ]
+    }
+  },
+  "inputs": {
+    "models\\brar_cv_ordinal\\oof_predictions.csv": "ce3cc8560a77cf21d261a3ed61a300c5dc4016efcd5bac3917b670e0b0e34890",
+    "artifacts\\brar-classical-development-2026-11-03\\oof_predictions.csv": "a1185cbbe666cb13376a44c190a7b25ea42be144637c7a769d4fccd9f5336248"
+  },
+  "interpretation": "ResNet-18 is end-to-end fine-tuned for 25 epochs. SVM and XGBoost classify fixed ImageNet ResNet-18 embeddings. The comparison uses identical development images and folds, but the model-training procedures appropriately differ by algorithm family. Testing is excluded."
+}

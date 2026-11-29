@@ -1,0 +1,33 @@
+{
+  "parent_id": null,
+  "decision": "draft",
+  "revision_reason": "",
+  "assessment": {
+    "quality": "suitable",
+    "assessability": "assessable",
+    "uncertainty_reasons": [
+      "Not yet assessed"
+    ],
+    "comments": "",
+    "teeth": [],
+    "cej_rule_confirmed": true,
+    "quiz_answers": {}
+  },
+  "schema_version": 2,
+  "record_id": "9a94ec6dc0e844d1918bba9456dbd0a4",
+  "study_id": "local-historical-pilot-v1",
+  "session_id": "session-ef8cfa2ee560428d9a3c0317",
+  "case_id": "pilot-c84e1d3e9ec7847ae84c",
+  "dataset_category": "perio_kpt",
+  "source_image_code": "Image131",
+  "source_sha256": "0d18c1081b662eb2d783fc053b4e35529f00d7a0388bfe1064fb7cf2265e32e6",
+  "created_by": "remote-expert-01",
+  "expert_name": "Dr. Bong Apurado",
+  "identity_status": "VERIFIED",
+  "created_at": "2026-11-06T10:58:54.353186+00:00",
+  "version": 1,
+  "blind": true,
+  "historical_image_review": true,
+  "patient_independence": "UNVERIFIED",
+  "clinical_validation": false
+}

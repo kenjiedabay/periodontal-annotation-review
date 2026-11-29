@@ -1,0 +1,15 @@
+{
+  "initial": {
+    "mean_landmark_error_pixels": 122.99845634945996,
+    "invalid_geometry_count": 5,
+    "assessable_surface_count": 11
+  },
+  "final": {
+    "mean_landmark_error_pixels": 4.417376351509969,
+    "invalid_geometry_count": 12,
+    "assessable_surface_count": 4
+  },
+  "pass_landmark_error": true,
+  "pass_anatomical_validity": false,
+  "overall_pass": false
+}

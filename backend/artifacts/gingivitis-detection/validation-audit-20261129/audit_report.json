@@ -1,0 +1,28 @@
+{
+  "status": "completed",
+  "evaluation_split": "Validation",
+  "test_split_used": false,
+  "source_labels_modified": false,
+  "images_exported": false,
+  "matching": {
+    "minimum_iou": 0.5,
+    "method": "descending_iou_one_to_one"
+  },
+  "region_threshold": 0.8,
+  "manifest_sha256": "eca26af6d4857a13cb7fa22ea09cbab0aae72be57f58419b6a14ce1eb2d5f0e8",
+  "detector_checkpoint": "C:\\Users\\ADMIN\\Downloads\\periodontal-annotation-review\\backend\\artifacts\\gingivitis-detection\\two-stage-v5-balanced-mgi-pilot-w0\\detector_best.pt",
+  "detector_sha256": "6e0767499d1757bcb4589c0aeb5c396f909874eea9a58e9d6504dd439634bcf1",
+  "classifier_checkpoint": "C:\\Users\\ADMIN\\Downloads\\periodontal-annotation-review\\backend\\artifacts\\gingivitis-detection\\two-stage-v5-balanced-mgi-pilot-w0\\classifier_latest.pt",
+  "classifier_sha256": "a18944d49c7248f027a8bc037fa4670afa4294c3cb9c7cef157f0e82517b634b",
+  "row_counts": {
+    "matched_correct_grade": 767,
+    "matched_grade_error": 1352,
+    "unmatched_ground_truth": 41,
+    "unmatched_prediction": 25
+  },
+  "matched_grade_mae": 0.7484662576687117,
+  "notes": [
+    "Rows are internal model-error evidence, not clinical labels or diagnostic claims.",
+    "A matched grade error requires localization IoU at least the configured threshold."
+  ]
+}

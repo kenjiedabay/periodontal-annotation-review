@@ -1,5 +1,5 @@
 """Lightweight ResNet-18 encoder with a U-Net-style heatmap decoder."""
-
+#model.py/perio_kpt_landmarks
 from __future__ import annotations
 
 from pathlib import Path
@@ -81,7 +81,8 @@ def masked_heatmap_loss(logits: torch.Tensor, targets: torch.Tensor,
 
 def balanced_masked_heatmap_loss(logits: torch.Tensor, targets: torch.Tensor,
                                  availability: torch.Tensor, valid_content: torch.Tensor,
-                                 positive_threshold: float = 0.01) -> tuple[torch.Tensor, dict]:
+                                 positive_threshold: float = 0.01,
+                                 channel_weights: torch.Tensor | None = None) -> tuple[torch.Tensor, dict]:
     """Balance positive/background MSE separately for every visible channel."""
     if logits.shape != targets.shape:
         raise ValueError("logit and target shapes differ")
@@ -98,6 +99,14 @@ def balanced_masked_heatmap_loss(logits: torch.Tensor, targets: torch.Tensor,
     if not visible.any():
         raise ValueError("batch has no available landmarks")
     per_channel = 0.5 * (foreground + background)
-    total = per_channel[visible].mean()
+    if channel_weights is None:
+        weights = torch.ones_like(per_channel)
+    else:
+        if channel_weights.ndim != 1 or channel_weights.shape[0] != logits.shape[1]:
+            raise ValueError("channel_weights must have one positive value per heatmap channel")
+        if not torch.isfinite(channel_weights).all() or (channel_weights <= 0).any():
+            raise ValueError("channel_weights must be finite and positive")
+        weights = channel_weights.to(device=logits.device, dtype=logits.dtype).unsqueeze(0).expand_as(per_channel)
+    total = (per_channel[visible] * weights[visible]).sum() / weights[visible].sum()
     return total, {"foreground": foreground, "background": background,
-                   "total": per_channel, "visible": visible}
+                   "total": per_channel, "visible": visible, "weights": weights}

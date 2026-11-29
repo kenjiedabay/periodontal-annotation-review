@@ -4,7 +4,7 @@ This model predicts the *tooth region* only.  DenPAR does not supply expert
 periodontal-disease or severity labels, so this script deliberately does not
 produce disease, severity, or progression predictions.
 """
-
+#train_tooth_localizer.py
 from __future__ import annotations
 
 import argparse

@@ -1,0 +1,72 @@
+{
+  "checkpoint": "models\\brar_holdout_ordinal_second_test_exposure_2026-10-30\\best.pt",
+  "loss": "ordinal",
+  "selection_rule": "first 3 correctly classified Validation images per level, sorted by file name",
+  "testing_used": false,
+  "caveat": "Qualitative attention maps; not lesion localization.",
+  "images": [
+    {
+      "file": "patient_image_000061_2d347679.jpg",
+      "true_level": 1,
+      "attention_share_upper_half": 0.1406140774488449,
+      "attention_share_border_5pct": 0.01547345332801342,
+      "attention_area_above_0.5": 0.07260810004340278
+    },
+    {
+      "file": "patient_image_000226_e281f557.jpg",
+      "true_level": 1,
+      "attention_share_upper_half": 0.3522684872150421,
+      "attention_share_border_5pct": 0.0038747359067201614,
+      "attention_area_above_0.5": 0.1332058376736111
+    },
+    {
+      "file": "patient_image_000505_dc092d23.jpg",
+      "true_level": 1,
+      "attention_share_upper_half": 0.33214473724365234,
+      "attention_share_border_5pct": 0.006446783896535635,
+      "attention_area_above_0.5": 0.09523857964409722
+    },
+    {
+      "file": "patient_image_000111_3f5d902f.jpg",
+      "true_level": 2,
+      "attention_share_upper_half": 0.3443771004676819,
+      "attention_share_border_5pct": 0.020357174798846245,
+      "attention_area_above_0.5": 0.1420559353298611
+    },
+    {
+      "file": "patient_image_000124_33072be7.jpg",
+      "true_level": 2,
+      "attention_share_upper_half": 0.44770145416259766,
+      "attention_share_border_5pct": 0.0035190104972571135,
+      "attention_area_above_0.5": 0.061482747395833336
+    },
+    {
+      "file": "patient_image_000126_476f739a.jpg",
+      "true_level": 2,
+      "attention_share_upper_half": 0.3467525243759155,
+      "attention_share_border_5pct": 0.026670508086681366,
+      "attention_area_above_0.5": 0.03125
+    },
+    {
+      "file": "patient_image_000063_d9146af9.jpg",
+      "true_level": 3,
+      "attention_share_upper_half": 0.35664913058280945,
+      "attention_share_border_5pct": 0.00967117864638567,
+      "attention_area_above_0.5": 0.13197157118055555
+    },
+    {
+      "file": "patient_image_000115_42f04a2c.jpg",
+      "true_level": 3,
+      "attention_share_upper_half": 0.33554551005363464,
+      "attention_share_border_5pct": 0.016236597672104836,
+      "attention_area_above_0.5": 0.15644666883680555
+    },
+    {
+      "file": "patient_image_000145_2f22d13c.jpg",
+      "true_level": 3,
+      "attention_share_upper_half": 0.5839873552322388,
+      "attention_share_border_5pct": 0.02598639391362667,
+      "attention_area_above_0.5": 0.07908460828993055
+    }
+  ]
+}

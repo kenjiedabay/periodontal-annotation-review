@@ -1,0 +1,287 @@
+{
+  "arch": "v1",
+  "n_runs": 15,
+  "smoke": false,
+  "config": {
+    "manifest": "C:\\Users\\ADMIN\\Downloads\\periodontal-annotation-review\\artifacts\\perio-kpt-landmarks\\gate1\\five_fold_manifest.json",
+    "project_root": null,
+    "output": "..\\artifacts\\perio-kpt-landmarks\\cv\\v1-5fold-3seed-2026-10-31",
+    "arch": "v1",
+    "folds": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "seeds": [
+      42,
+      43,
+      44
+    ],
+    "epochs": 50,
+    "patience": 10,
+    "min_delta": 0.0001,
+    "batch": 4,
+    "accum": 1,
+    "lr": 0.0003,
+    "weight_decay": 0.0001,
+    "workers": 2,
+    "select": "nme_root",
+    "geometry": false,
+    "box_jitter_train": 0.08,
+    "box_jitter_eval": 0.1,
+    "imagenet_normalize": false,
+    "amp": true,
+    "bootstrap": 1000,
+    "cooldown": 0.0,
+    "thermal": true,
+    "thermal_pause_c": 75,
+    "thermal_resume_c": 68,
+    "thermal_stop_c": 80,
+    "allow_cpu": false,
+    "skip_hash_check": false,
+    "smoke": false,
+    "final_holdout": false
+  },
+  "manifest_sha256": "81cf56b4c9b1a7befb35cbaeeea6f78eab0c64e37ed8baced362be5e3a9f63d7",
+  "validation": {
+    "aggregate": {
+      "nme_root": {
+        "mean": 0.2304666774079919,
+        "sd": 0.01291216529487458,
+        "n": 15
+      },
+      "pck_root_0.10": {
+        "mean": 0.5128889863132192,
+        "sd": 0.02338498646238857,
+        "n": 15
+      },
+      "pck_root_0.20": {
+        "mean": 0.5715067080549204,
+        "sd": 0.022588251898032423,
+        "n": 15
+      },
+      "rbl_mae_pp": {
+        "mean": 20.90883642512635,
+        "sd": 1.944335002737235,
+        "n": 15
+      },
+      "rbl_bias_pp": {
+        "mean": 16.880219736119486,
+        "sd": 2.4677280818943395,
+        "n": 15
+      },
+      "unassessable_rate": {
+        "mean": 0.02107872108486884,
+        "sd": 0.018629989152141414,
+        "n": 15
+      },
+      "band_accuracy_all": {
+        "mean": 0.4149326423292406,
+        "sd": 0.037336335415721955,
+        "n": 15
+      },
+      "band_macro_f1": {
+        "mean": 0.41520904003084097,
+        "sd": 0.034864450289500866,
+        "n": 15
+      },
+      "band_qwk": {
+        "mean": 0.19277088415591587,
+        "sd": 0.04162611480474948,
+        "n": 15
+      },
+      "class_accuracy": {
+        "mean": 1.0,
+        "sd": 0.0,
+        "n": 15
+      }
+    }
+  },
+  "validation_excluding_leaky": {
+    "aggregate": {
+      "nme_root": {
+        "mean": 0.23056029235121014,
+        "sd": 0.012979637304204115,
+        "n": 15
+      },
+      "pck_root_0.10": {
+        "mean": 0.5123664598893075,
+        "sd": 0.024342429578207668,
+        "n": 15
+      },
+      "pck_root_0.20": {
+        "mean": 0.5714070060150961,
+        "sd": 0.023224648536583785,
+        "n": 15
+      },
+      "rbl_mae_pp": {
+        "mean": 20.951987269284754,
+        "sd": 1.911709496317167,
+        "n": 15
+      },
+      "rbl_bias_pp": {
+        "mean": 16.93902516268075,
+        "sd": 2.4289279738169514,
+        "n": 15
+      },
+      "unassessable_rate": {
+        "mean": 0.02042640359363543,
+        "sd": 0.017884481114089173,
+        "n": 15
+      },
+      "band_accuracy_all": {
+        "mean": 0.41777505746281307,
+        "sd": 0.0365511481713049,
+        "n": 15
+      },
+      "band_macro_f1": {
+        "mean": 0.4177569328498007,
+        "sd": 0.03398188669278529,
+        "n": 15
+      },
+      "band_qwk": {
+        "mean": 0.1964618710867514,
+        "sd": 0.043374922048113496,
+        "n": 15
+      },
+      "class_accuracy": {
+        "mean": 1.0,
+        "sd": 0.0,
+        "n": 15
+      }
+    }
+  },
+  "condition_b_proxy": {
+    "aggregate": {
+      "nme_root": {
+        "mean": 0.23523279353613738,
+        "sd": 0.013871482806738857,
+        "n": 15
+      },
+      "pck_root_0.10": {
+        "mean": 0.5028762729163154,
+        "sd": 0.01974819707967019,
+        "n": 15
+      },
+      "pck_root_0.20": {
+        "mean": 0.5623949116522847,
+        "sd": 0.02182080031140327,
+        "n": 15
+      },
+      "rbl_mae_pp": {
+        "mean": 20.359457398372935,
+        "sd": 1.8454092829912103,
+        "n": 15
+      },
+      "rbl_bias_pp": {
+        "mean": 15.928989332452314,
+        "sd": 2.148133259589108,
+        "n": 15
+      },
+      "unassessable_rate": {
+        "mean": 0.024963136542990184,
+        "sd": 0.015409201093711994,
+        "n": 15
+      },
+      "band_accuracy_all": {
+        "mean": 0.40787467709044783,
+        "sd": 0.03815298618178468,
+        "n": 15
+      },
+      "band_macro_f1": {
+        "mean": 0.40953862355760345,
+        "sd": 0.03645842535105733,
+        "n": 15
+      },
+      "band_qwk": {
+        "mean": 0.18399193625207608,
+        "sd": 0.06482758924228994,
+        "n": 15
+      },
+      "class_accuracy": {
+        "mean": 1.0,
+        "sd": 0.0,
+        "n": 15
+      }
+    }
+  },
+  "runs": [
+    {
+      "fold": 0,
+      "seed": 42,
+      "best_epoch": 50
+    },
+    {
+      "fold": 0,
+      "seed": 43,
+      "best_epoch": 32
+    },
+    {
+      "fold": 0,
+      "seed": 44,
+      "best_epoch": 48
+    },
+    {
+      "fold": 1,
+      "seed": 42,
+      "best_epoch": 36
+    },
+    {
+      "fold": 1,
+      "seed": 43,
+      "best_epoch": 46
+    },
+    {
+      "fold": 1,
+      "seed": 44,
+      "best_epoch": 24
+    },
+    {
+      "fold": 2,
+      "seed": 42,
+      "best_epoch": 28
+    },
+    {
+      "fold": 2,
+      "seed": 43,
+      "best_epoch": 35
+    },
+    {
+      "fold": 2,
+      "seed": 44,
+      "best_epoch": 36
+    },
+    {
+      "fold": 3,
+      "seed": 42,
+      "best_epoch": 41
+    },
+    {
+      "fold": 3,
+      "seed": 43,
+      "best_epoch": 32
+    },
+    {
+      "fold": 3,
+      "seed": 44,
+      "best_epoch": 43
+    },
+    {
+      "fold": 4,
+      "seed": 42,
+      "best_epoch": 24
+    },
+    {
+      "fold": 4,
+      "seed": 43,
+      "best_epoch": 10
+    },
+    {
+      "fold": 4,
+      "seed": 44,
+      "best_epoch": 49
+    }
+  ]
+}

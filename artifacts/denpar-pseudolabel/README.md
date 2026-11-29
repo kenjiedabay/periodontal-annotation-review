@@ -2,7 +2,7 @@
 
 The 650 DenPAR Training radiographs in `dataset/raw` match 650 tooth-mask folders and contain 2,882 masks. The existing loader's validation report found no missing or invalid image-mask pairs. The official Validation and Testing partitions contain 150 and 200 radiographs, respectively.
 
-`split_seed42.json` fixes a 325-image labeled subset and a disjoint 325-image hidden-label subset. The split was seeded at 42 and stratified approximately by number of tooth masks per image. Regenerate it with `python scripts/prepare_denpar_pseudolabel_split.py`.
+`split_seed42.json` fixes a 325-image labeled subset and a disjoint 325-image hidden-label subset. The split was seeded at 42 and stratified approximately by number of tooth masks per image. Regenerate it with `python scripts/denpar/prepare_pseudolabel_split.py`.
 
 ## Completed experiment (seed 42)
 

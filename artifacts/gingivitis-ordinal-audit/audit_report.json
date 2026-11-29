@@ -1,0 +1,149 @@
+{
+  "schema_version": "gingivitis-ordinal-audit-v1",
+  "dataset": "C:\\Users\\ADMIN\\Downloads\\periodontal-annotation-review\\datasets\\prepared\\project_dataset\\gingivitis_clean_v1\\cleaned\\Dataset",
+  "split_manifest": "C:\\Users\\ADMIN\\Downloads\\periodontal-annotation-review\\artifacts\\gingivitis-image-level-split-v2\\split_manifest.csv",
+  "source_label_schema": {
+    "format": "YOLO detection labels",
+    "source_classes": {
+      "2": "MGI0",
+      "3": "MGI1",
+      "4": "MGI2",
+      "5": "MGI3",
+      "6": "MGI4"
+    },
+    "fixed_tooth_outputs": 12,
+    "fixed_tooth_identity_available": false,
+    "not_graded_mask_available": false,
+    "decision": "Do not train 12 identity-specific heads from these boxes until tooth IDs are supplied."
+  },
+  "records": 1061,
+  "split_counts": {
+    "Training": {
+      "MGI0": 232,
+      "MGI1": 1201,
+      "MGI2": 2112,
+      "MGI3": 3254,
+      "MGI4": 1685
+    },
+    "Validation": {
+      "MGI0": 29,
+      "MGI1": 304,
+      "MGI2": 770,
+      "MGI3": 747,
+      "MGI4": 310
+    },
+    "Test": {
+      "MGI0": 33,
+      "MGI1": 290,
+      "MGI2": 875,
+      "MGI3": 689,
+      "MGI4": 201
+    }
+  },
+  "id_block_counts": {
+    "early_le_269": {
+      "MGI0": 223,
+      "MGI1": 1181,
+      "MGI2": 1083,
+      "MGI3": 553,
+      "MGI4": 140
+    },
+    "late_gt_269": {
+      "MGI0": 71,
+      "MGI1": 614,
+      "MGI2": 2674,
+      "MGI3": 4137,
+      "MGI4": 2056
+    }
+  },
+  "id_block_definition": "early_le_269 means numeric image ID <= 269; late_gt_269 means > 269",
+  "spatial_profile": {
+    "distinct_profiles": 962,
+    "note": "Profiles are sorted by normalized box y then x and are analysis-only, not tooth identities.",
+    "top_profiles": [
+      {
+        "profile": "4,4,4,4,4,4,4,4,4,4,4,4",
+        "images": 19
+      },
+      {
+        "profile": "3,3,3,3,3,3,3,3,3,3,3,3",
+        "images": 17
+      },
+      {
+        "profile": "2,2,2,2,2,2,2,2,2,2,2,2",
+        "images": 9
+      },
+      {
+        "profile": "2,2,2,2,2,2,3,3,3,3,3,3",
+        "images": 7
+      },
+      {
+        "profile": "1,1,1,1,1,1,2,2,2,2,2,2",
+        "images": 6
+      },
+      {
+        "profile": "3,4,3,3,3,3,3,3,3,3,3,3",
+        "images": 4
+      },
+      {
+        "profile": "3,3,3,3,2,2,3,3,3,3,3,3",
+        "images": 4
+      },
+      {
+        "profile": "4,4,4,4,4,4,3,3,3,3,3,3",
+        "images": 4
+      },
+      {
+        "profile": "3,3,3,4,4,4,3,3,3,3,3,3",
+        "images": 3
+      },
+      {
+        "profile": "3,3,3,2,3,2,3,3,3,3,3,3",
+        "images": 3
+      },
+      {
+        "profile": "4,4,4,4,3,4,3,3,3,3,3,3",
+        "images": 3
+      },
+      {
+        "profile": "1,1,0,1,1,1,2,2,2,2,2,2",
+        "images": 2
+      },
+      {
+        "profile": "2,2,2,2,2,2,3,2,2,2,2,2",
+        "images": 2
+      },
+      {
+        "profile": "3,3,3,3,3,3,3,4,4,4,3,4",
+        "images": 2
+      },
+      {
+        "profile": "4,4,3,3,3,3,3,3,3,3,3,3",
+        "images": 2
+      },
+      {
+        "profile": "3,3,2,2,2,2,4,4,3,3,3,3",
+        "images": 2
+      },
+      {
+        "profile": "3,3,3,3,4,4,4,3,3,3,3,4",
+        "images": 2
+      },
+      {
+        "profile": "3,3,3,3,3,3,4,3,4,4,4,3",
+        "images": 2
+      },
+      {
+        "profile": "3,3,3,3,3,3,3,3,3,3,2,3",
+        "images": 2
+      },
+      {
+        "profile": "4,4,4,4,3,3,4,3,4,4,4,4",
+        "images": 2
+      }
+    ]
+  },
+  "image_features": true,
+  "errors": [],
+  "preparation_status": "blocked_for_12_tooth_supervision"
+}

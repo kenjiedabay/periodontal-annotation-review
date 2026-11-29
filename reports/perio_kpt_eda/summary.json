@@ -1,0 +1,546 @@
+{
+  "f0": {
+    "partition": "f0",
+    "image_count": 175,
+    "label_file_count": 175,
+    "paired_image_label_count": 175,
+    "orphan_images": 0,
+    "orphan_labels": 0,
+    "object_count": 696,
+    "images_with_zero_objects": 0,
+    "class_counts": {
+      "single-root": 333,
+      "double-root": 151,
+      "triple-root": 33,
+      "ARR": 49,
+      "PLS": 130
+    },
+    "visibility_counts": {
+      "ARR:0": 647,
+      "ARR:2": 49,
+      "BL-d:0": 180,
+      "BL-d:2": 516,
+      "BL-m:0": 177,
+      "BL-m:2": 519,
+      "CEJ-d:0": 177,
+      "CEJ-d:2": 519,
+      "CEJ-m:0": 178,
+      "CEJ-m:2": 518,
+      "FA:0": 514,
+      "FA:2": 182,
+      "FBL-d:0": 514,
+      "FBL-d:1": 163,
+      "FBL-d:2": 19,
+      "FBL-m:0": 514,
+      "FBL-m:1": 163,
+      "FBL-m:2": 19,
+      "RL-c:0": 330,
+      "RL-c:2": 366,
+      "RL-d:0": 511,
+      "RL-d:2": 185,
+      "RL-m:0": 512,
+      "RL-m:2": 184
+    },
+    "bbox_width_normalized": {
+      "min": 0.005462143101643041,
+      "p25": 0.1663226017721826,
+      "median": 0.21094764361355547,
+      "p75": 0.28138658803623584,
+      "max": 0.3958333333333333,
+      "mean": 0.21225267449590998
+    },
+    "bbox_height_normalized": {
+      "min": 0.0622626655669205,
+      "p25": 0.5748337614454313,
+      "median": 0.7120384586760724,
+      "p75": 0.8015610273059897,
+      "max": 1.0,
+      "mean": 0.6461220033695759
+    },
+    "objects_per_image": {
+      "min": 1.0,
+      "p25": 3.0,
+      "median": 4.0,
+      "p75": 5.0,
+      "max": 10.0,
+      "mean": 3.9771428571428573
+    },
+    "image_width": {
+      "min": 244.0,
+      "p25": 1200.0,
+      "median": 1484.0,
+      "p75": 1938.0,
+      "max": 1956.0,
+      "mean": 1515.28
+    },
+    "image_height": {
+      "min": 245.0,
+      "p25": 868.0,
+      "median": 1481.0,
+      "p75": 1491.0,
+      "max": 1948.0,
+      "mean": 1325.057142857143
+    },
+    "malformed_rows": [],
+    "nonfinite_rows": [],
+    "integrity_issue_rows": []
+  },
+  "f1": {
+    "partition": "f1",
+    "image_count": 175,
+    "label_file_count": 175,
+    "paired_image_label_count": 175,
+    "orphan_images": 0,
+    "orphan_labels": 0,
+    "object_count": 696,
+    "images_with_zero_objects": 0,
+    "class_counts": {
+      "single-root": 333,
+      "double-root": 151,
+      "triple-root": 33,
+      "ARR": 49,
+      "PLS": 130
+    },
+    "visibility_counts": {
+      "ARR:0": 647,
+      "ARR:2": 49,
+      "BL-d:0": 180,
+      "BL-d:2": 516,
+      "BL-m:0": 177,
+      "BL-m:2": 519,
+      "CEJ-d:0": 177,
+      "CEJ-d:2": 519,
+      "CEJ-m:0": 178,
+      "CEJ-m:2": 518,
+      "FA:0": 514,
+      "FA:2": 182,
+      "FBL-d:0": 514,
+      "FBL-d:1": 163,
+      "FBL-d:2": 19,
+      "FBL-m:0": 514,
+      "FBL-m:1": 163,
+      "FBL-m:2": 19,
+      "RL-c:0": 330,
+      "RL-c:2": 366,
+      "RL-d:0": 511,
+      "RL-d:2": 185,
+      "RL-m:0": 512,
+      "RL-m:2": 184
+    },
+    "bbox_width_normalized": {
+      "min": 0.005462143101643041,
+      "p25": 0.1663226017721826,
+      "median": 0.21094764361355547,
+      "p75": 0.28138658803623584,
+      "max": 0.3958333333333333,
+      "mean": 0.21225267449590998
+    },
+    "bbox_height_normalized": {
+      "min": 0.0622626655669205,
+      "p25": 0.5748337614454313,
+      "median": 0.7120384586760724,
+      "p75": 0.8015610273059897,
+      "max": 1.0,
+      "mean": 0.6461220033695759
+    },
+    "objects_per_image": {
+      "min": 1.0,
+      "p25": 3.0,
+      "median": 4.0,
+      "p75": 5.0,
+      "max": 10.0,
+      "mean": 3.9771428571428573
+    },
+    "image_width": {
+      "min": 244.0,
+      "p25": 1200.0,
+      "median": 1484.0,
+      "p75": 1938.0,
+      "max": 1956.0,
+      "mean": 1515.28
+    },
+    "image_height": {
+      "min": 245.0,
+      "p25": 868.0,
+      "median": 1481.0,
+      "p75": 1491.0,
+      "max": 1948.0,
+      "mean": 1325.057142857143
+    },
+    "malformed_rows": [],
+    "nonfinite_rows": [],
+    "integrity_issue_rows": []
+  },
+  "f2": {
+    "partition": "f2",
+    "image_count": 175,
+    "label_file_count": 175,
+    "paired_image_label_count": 175,
+    "orphan_images": 0,
+    "orphan_labels": 0,
+    "object_count": 696,
+    "images_with_zero_objects": 0,
+    "class_counts": {
+      "single-root": 333,
+      "double-root": 151,
+      "triple-root": 33,
+      "ARR": 49,
+      "PLS": 130
+    },
+    "visibility_counts": {
+      "ARR:0": 647,
+      "ARR:2": 49,
+      "BL-d:0": 180,
+      "BL-d:2": 516,
+      "BL-m:0": 177,
+      "BL-m:2": 519,
+      "CEJ-d:0": 177,
+      "CEJ-d:2": 519,
+      "CEJ-m:0": 178,
+      "CEJ-m:2": 518,
+      "FA:0": 514,
+      "FA:2": 182,
+      "FBL-d:0": 514,
+      "FBL-d:1": 163,
+      "FBL-d:2": 19,
+      "FBL-m:0": 514,
+      "FBL-m:1": 163,
+      "FBL-m:2": 19,
+      "RL-c:0": 330,
+      "RL-c:2": 366,
+      "RL-d:0": 511,
+      "RL-d:2": 185,
+      "RL-m:0": 512,
+      "RL-m:2": 184
+    },
+    "bbox_width_normalized": {
+      "min": 0.005462143101643041,
+      "p25": 0.1663226017721826,
+      "median": 0.21094764361355547,
+      "p75": 0.28138658803623584,
+      "max": 0.3958333333333333,
+      "mean": 0.21225267449590998
+    },
+    "bbox_height_normalized": {
+      "min": 0.0622626655669205,
+      "p25": 0.5748337614454313,
+      "median": 0.7120384586760724,
+      "p75": 0.8015610273059897,
+      "max": 1.0,
+      "mean": 0.6461220033695759
+    },
+    "objects_per_image": {
+      "min": 1.0,
+      "p25": 3.0,
+      "median": 4.0,
+      "p75": 5.0,
+      "max": 10.0,
+      "mean": 3.9771428571428573
+    },
+    "image_width": {
+      "min": 244.0,
+      "p25": 1200.0,
+      "median": 1484.0,
+      "p75": 1938.0,
+      "max": 1956.0,
+      "mean": 1515.28
+    },
+    "image_height": {
+      "min": 245.0,
+      "p25": 868.0,
+      "median": 1481.0,
+      "p75": 1491.0,
+      "max": 1948.0,
+      "mean": 1325.057142857143
+    },
+    "malformed_rows": [],
+    "nonfinite_rows": [],
+    "integrity_issue_rows": []
+  },
+  "f3": {
+    "partition": "f3",
+    "image_count": 175,
+    "label_file_count": 175,
+    "paired_image_label_count": 175,
+    "orphan_images": 0,
+    "orphan_labels": 0,
+    "object_count": 696,
+    "images_with_zero_objects": 0,
+    "class_counts": {
+      "single-root": 333,
+      "double-root": 151,
+      "triple-root": 33,
+      "ARR": 49,
+      "PLS": 130
+    },
+    "visibility_counts": {
+      "ARR:0": 647,
+      "ARR:2": 49,
+      "BL-d:0": 180,
+      "BL-d:2": 516,
+      "BL-m:0": 177,
+      "BL-m:2": 519,
+      "CEJ-d:0": 177,
+      "CEJ-d:2": 519,
+      "CEJ-m:0": 178,
+      "CEJ-m:2": 518,
+      "FA:0": 514,
+      "FA:2": 182,
+      "FBL-d:0": 514,
+      "FBL-d:1": 163,
+      "FBL-d:2": 19,
+      "FBL-m:0": 514,
+      "FBL-m:1": 163,
+      "FBL-m:2": 19,
+      "RL-c:0": 330,
+      "RL-c:2": 366,
+      "RL-d:0": 511,
+      "RL-d:2": 185,
+      "RL-m:0": 512,
+      "RL-m:2": 184
+    },
+    "bbox_width_normalized": {
+      "min": 0.005462143101643041,
+      "p25": 0.1663226017721826,
+      "median": 0.21094764361355547,
+      "p75": 0.28138658803623584,
+      "max": 0.3958333333333333,
+      "mean": 0.21225267449590998
+    },
+    "bbox_height_normalized": {
+      "min": 0.0622626655669205,
+      "p25": 0.5748337614454313,
+      "median": 0.7120384586760724,
+      "p75": 0.8015610273059897,
+      "max": 1.0,
+      "mean": 0.6461220033695759
+    },
+    "objects_per_image": {
+      "min": 1.0,
+      "p25": 3.0,
+      "median": 4.0,
+      "p75": 5.0,
+      "max": 10.0,
+      "mean": 3.9771428571428573
+    },
+    "image_width": {
+      "min": 244.0,
+      "p25": 1200.0,
+      "median": 1484.0,
+      "p75": 1938.0,
+      "max": 1956.0,
+      "mean": 1515.28
+    },
+    "image_height": {
+      "min": 245.0,
+      "p25": 868.0,
+      "median": 1481.0,
+      "p75": 1491.0,
+      "max": 1948.0,
+      "mean": 1325.057142857143
+    },
+    "malformed_rows": [],
+    "nonfinite_rows": [],
+    "integrity_issue_rows": []
+  },
+  "f4": {
+    "partition": "f4",
+    "image_count": 175,
+    "label_file_count": 175,
+    "paired_image_label_count": 175,
+    "orphan_images": 0,
+    "orphan_labels": 0,
+    "object_count": 696,
+    "images_with_zero_objects": 0,
+    "class_counts": {
+      "single-root": 333,
+      "double-root": 151,
+      "triple-root": 33,
+      "ARR": 49,
+      "PLS": 130
+    },
+    "visibility_counts": {
+      "ARR:0": 647,
+      "ARR:2": 49,
+      "BL-d:0": 180,
+      "BL-d:2": 516,
+      "BL-m:0": 177,
+      "BL-m:2": 519,
+      "CEJ-d:0": 177,
+      "CEJ-d:2": 519,
+      "CEJ-m:0": 178,
+      "CEJ-m:2": 518,
+      "FA:0": 514,
+      "FA:2": 182,
+      "FBL-d:0": 514,
+      "FBL-d:1": 163,
+      "FBL-d:2": 19,
+      "FBL-m:0": 514,
+      "FBL-m:1": 163,
+      "FBL-m:2": 19,
+      "RL-c:0": 330,
+      "RL-c:2": 366,
+      "RL-d:0": 511,
+      "RL-d:2": 185,
+      "RL-m:0": 512,
+      "RL-m:2": 184
+    },
+    "bbox_width_normalized": {
+      "min": 0.005462143101643041,
+      "p25": 0.1663226017721826,
+      "median": 0.21094764361355547,
+      "p75": 0.28138658803623584,
+      "max": 0.3958333333333333,
+      "mean": 0.21225267449590998
+    },
+    "bbox_height_normalized": {
+      "min": 0.0622626655669205,
+      "p25": 0.5748337614454313,
+      "median": 0.7120384586760724,
+      "p75": 0.8015610273059897,
+      "max": 1.0,
+      "mean": 0.6461220033695759
+    },
+    "objects_per_image": {
+      "min": 1.0,
+      "p25": 3.0,
+      "median": 4.0,
+      "p75": 5.0,
+      "max": 10.0,
+      "mean": 3.9771428571428573
+    },
+    "image_width": {
+      "min": 244.0,
+      "p25": 1200.0,
+      "median": 1484.0,
+      "p75": 1938.0,
+      "max": 1956.0,
+      "mean": 1515.28
+    },
+    "image_height": {
+      "min": 245.0,
+      "p25": 868.0,
+      "median": 1481.0,
+      "p75": 1491.0,
+      "max": 1948.0,
+      "mean": 1325.057142857143
+    },
+    "malformed_rows": [],
+    "nonfinite_rows": [],
+    "integrity_issue_rows": []
+  },
+  "holdout_test_standard_box": {
+    "partition": "holdout_test_standard_box",
+    "image_count": 18,
+    "label_file_count": 18,
+    "paired_image_label_count": 18,
+    "orphan_images": 0,
+    "orphan_labels": 0,
+    "object_count": 78,
+    "images_with_zero_objects": 0,
+    "class_counts": {
+      "single-root": 52,
+      "double-root": 9,
+      "triple-root": 1,
+      "ARR": 3,
+      "PLS": 13
+    },
+    "visibility_counts": {
+      "ARR:0": 75,
+      "ARR:2": 3,
+      "BL-d:0": 16,
+      "BL-d:2": 62,
+      "BL-m:0": 16,
+      "BL-m:2": 62,
+      "CEJ-d:0": 16,
+      "CEJ-d:2": 62,
+      "CEJ-m:0": 16,
+      "CEJ-m:2": 62,
+      "FA:0": 69,
+      "FA:2": 9,
+      "FBL-d:0": 69,
+      "FBL-d:1": 9,
+      "FBL-m:0": 69,
+      "FBL-m:1": 9,
+      "RL-c:0": 25,
+      "RL-c:2": 53,
+      "RL-d:0": 68,
+      "RL-d:2": 10,
+      "RL-m:0": 68,
+      "RL-m:2": 10
+    },
+    "bbox_width_normalized": {
+      "min": 0.007784436918775134,
+      "p25": 0.16688803311694508,
+      "median": 0.19135101520486336,
+      "p75": 0.231907251718882,
+      "max": 0.33177490234375,
+      "mean": 0.18768238595602263
+    },
+    "bbox_height_normalized": {
+      "min": 0.0670520271222616,
+      "p25": 0.5684923224940566,
+      "median": 0.6368107392615878,
+      "p75": 0.7513660247235454,
+      "max": 0.891122166766168,
+      "mean": 0.606453573907853
+    },
+    "objects_per_image": {
+      "min": 2.0,
+      "p25": 3.0,
+      "median": 4.0,
+      "p75": 5.0,
+      "max": 9.0,
+      "mean": 4.333333333333333
+    },
+    "image_width": {
+      "min": 320.0,
+      "p25": 1480.0,
+      "median": 1488.0,
+      "p75": 1942.0,
+      "max": 1952.0,
+      "mean": 1521.0
+    },
+    "image_height": {
+      "min": 245.0,
+      "p25": 1479.5,
+      "median": 1485.0,
+      "p75": 1935.0,
+      "max": 1940.0,
+      "mean": 1488.611111111111
+    },
+    "malformed_rows": [
+      {
+        "file": "Image24.txt",
+        "line": 3,
+        "value_count": 41
+      }
+    ],
+    "nonfinite_rows": [],
+    "integrity_issue_rows": []
+  },
+  "metadata": {
+    "source": "datasets/sources/perio_kpt/extracted/Periodontal_Keypoint_Dataset/1_Experiment/standard_box",
+    "expected_values_per_row": 38,
+    "keypoints": [
+      "CEJ-m",
+      "BL-m",
+      "RL-m",
+      "CEJ-d",
+      "BL-d",
+      "RL-d",
+      "RL-c",
+      "FA",
+      "FBL-m",
+      "FBL-d",
+      "ARR"
+    ],
+    "classes": {
+      "0": "single-root",
+      "1": "double-root",
+      "2": "triple-root",
+      "3": "ARR",
+      "4": "PLS"
+    }
+  }
+}

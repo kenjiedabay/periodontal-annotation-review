@@ -120,6 +120,11 @@ def test_rbl_rejects_missing_and_implausible_geometry() -> None:
     assert short["status"] == "not_assessable"
     assert short["reason"] == "invalid_root_length"
 
+    points[0], points[1], points[2] = (10, 10), (10, 20), (10, 10)
+    zero_length = calculate_rbl(points, "mesial")
+    assert zero_length["status"] == "not_assessable"
+    assert zero_length["reason"] == "invalid_root_length"
+
 
 def test_supplied_folds_split_by_radiograph_and_exclude_holdout() -> None:
     standard = DATASET / "1_Experiment/standard_box"

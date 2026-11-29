@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "test_name": "Pre-session technical dry run 2026-11-04",
+  "executed_at": "2026-11-04T03:03:26.737407+00:00",
+  "case_count": 5,
+  "case_ids_by_category": [
+    {
+      "case_id": "pilot-fb73439cbc8e79c78008",
+      "dataset_category": "perio_kpt"
+    },
+    {
+      "case_id": "pilot-379ebcd4fbb6399dd1f6",
+      "dataset_category": "denpar"
+    },
+    {
+      "case_id": "BRAR-030",
+      "dataset_category": "brar"
+    },
+    {
+      "case_id": "MGI-00929",
+      "dataset_category": "gingivitis_mgi"
+    },
+    {
+      "case_id": "pilot-49553466af033dd25d62",
+      "dataset_category": "perio_kpt"
+    }
+  ],
+  "technical_elapsed_seconds": 0.196571500000573,
+  "human_review_time_estimate": "NOT AVAILABLE: automated technical submissions are not a dentist workflow-time measurement.",
+  "records_archived_from": "C:\\Users\\ADMIN\\Downloads\\periodontal-annotation-review\\datasets\\review\\local_expert_quiz_v1\\session-04ce444a7317ca2ee783b430",
+  "records_archive": "C:\\Users\\ADMIN\\Downloads\\periodontal-annotation-review\\artifacts\\local-expert-quiz-v1\\dry-runs\\20261104T030326Z-technical-dry-run\\records",
+  "clinical_data_created": false
+}

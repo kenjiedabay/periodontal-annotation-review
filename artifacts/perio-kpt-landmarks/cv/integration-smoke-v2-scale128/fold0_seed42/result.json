@@ -1,0 +1,424 @@
+{
+  "fold": 0,
+  "seed": 42,
+  "arch": "v2",
+  "best_epoch": 1,
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 0.430916953086853,
+      "select": "nme_root",
+      "select_value": 1.0306937959480853,
+      "nme_root": 1.0306937959480853,
+      "rbl_mae_pp": 377.1292564561885
+    }
+  ],
+  "validation": {
+    "n_objects": 10,
+    "landmarks": {
+      "n": 66,
+      "mean_px_crop": 127.87530634301874,
+      "mean_px_original": 620.9248895247008,
+      "nme_root_mean": 1.0306937959480853,
+      "pck_root_0.10": 0.015151515151515152,
+      "pck_root_0.20": 0.030303030303030304,
+      "nme_root_per_landmark": {
+        "CEJ-m": 1.2635943588174174,
+        "BL-m": 1.0534263836320235,
+        "RL-m": 0.6395799670919269,
+        "CEJ-d": 0.8836238396224317,
+        "BL-d": 1.0503420937901606,
+        "RL-d": 0.9186181806954283,
+        "FA": 1.2131331764326443,
+        "FBL-m": 1.2891381034767837,
+        "FBL-d": 1.0994982839105725,
+        "RL-c": 0.8126754879206445
+      }
+    },
+    "rbl": {
+      "gt_assessable_surfaces": 20,
+      "paired_assessable": 11,
+      "mae_pp": 377.1292564561885,
+      "rmse_pp": 869.2470148451329,
+      "bias_pp": 377.1292564561885,
+      "unassessable_rate": 0.45
+    },
+    "bands": {
+      "n": 20,
+      "accuracy_all": 0.15,
+      "accuracy_assessable": 0.2727272727272727,
+      "macro_f1": 0.13333333333333333,
+      "qwk_assessable": 0.0,
+      "per_band_recall": [
+        0.0,
+        0.0,
+        0.75
+      ],
+      "confusion_rows_truth": [
+        [
+          0,
+          0,
+          2
+        ],
+        [
+          0,
+          0,
+          6
+        ],
+        [
+          0,
+          0,
+          3
+        ]
+      ],
+      "support": [
+        8,
+        8,
+        4
+      ]
+    },
+    "rejection_sweep": [
+      {
+        "min_confidence": 0.0,
+        "coverage": 0.55,
+        "rbl_mae_pp": 377.1292564561885,
+        "band_accuracy": 0.2727272727272727
+      },
+      {
+        "min_confidence": 0.2,
+        "coverage": 0.55,
+        "rbl_mae_pp": 377.1292564561885,
+        "band_accuracy": 0.2727272727272727
+      },
+      {
+        "min_confidence": 0.3,
+        "coverage": 0.55,
+        "rbl_mae_pp": 377.1292564561885,
+        "band_accuracy": 0.2727272727272727
+      },
+      {
+        "min_confidence": 0.4,
+        "coverage": 0.55,
+        "rbl_mae_pp": 377.1292564561885,
+        "band_accuracy": 0.2727272727272727
+      },
+      {
+        "min_confidence": 0.5,
+        "coverage": 0.15,
+        "rbl_mae_pp": 1196.010710816726,
+        "band_accuracy": 0.3333333333333333
+      }
+    ],
+    "class": {
+      "accuracy": 0.6
+    }
+  },
+  "validation_excluding_leaky_images": {
+    "n_objects": 10,
+    "landmarks": {
+      "n": 66,
+      "mean_px_crop": 127.87530634301874,
+      "mean_px_original": 620.9248895247008,
+      "nme_root_mean": 1.0306937959480853,
+      "pck_root_0.10": 0.015151515151515152,
+      "pck_root_0.20": 0.030303030303030304,
+      "nme_root_per_landmark": {
+        "CEJ-m": 1.2635943588174174,
+        "BL-m": 1.0534263836320235,
+        "RL-m": 0.6395799670919269,
+        "CEJ-d": 0.8836238396224317,
+        "BL-d": 1.0503420937901606,
+        "RL-d": 0.9186181806954283,
+        "FA": 1.2131331764326443,
+        "FBL-m": 1.2891381034767837,
+        "FBL-d": 1.0994982839105725,
+        "RL-c": 0.8126754879206445
+      }
+    },
+    "rbl": {
+      "gt_assessable_surfaces": 20,
+      "paired_assessable": 11,
+      "mae_pp": 377.1292564561885,
+      "rmse_pp": 869.2470148451329,
+      "bias_pp": 377.1292564561885,
+      "unassessable_rate": 0.45
+    },
+    "bands": {
+      "n": 20,
+      "accuracy_all": 0.15,
+      "accuracy_assessable": 0.2727272727272727,
+      "macro_f1": 0.13333333333333333,
+      "qwk_assessable": 0.0,
+      "per_band_recall": [
+        0.0,
+        0.0,
+        0.75
+      ],
+      "confusion_rows_truth": [
+        [
+          0,
+          0,
+          2
+        ],
+        [
+          0,
+          0,
+          6
+        ],
+        [
+          0,
+          0,
+          3
+        ]
+      ],
+      "support": [
+        8,
+        8,
+        4
+      ]
+    },
+    "rejection_sweep": [
+      {
+        "min_confidence": 0.0,
+        "coverage": 0.55,
+        "rbl_mae_pp": 377.1292564561885,
+        "band_accuracy": 0.2727272727272727
+      },
+      {
+        "min_confidence": 0.2,
+        "coverage": 0.55,
+        "rbl_mae_pp": 377.1292564561885,
+        "band_accuracy": 0.2727272727272727
+      },
+      {
+        "min_confidence": 0.3,
+        "coverage": 0.55,
+        "rbl_mae_pp": 377.1292564561885,
+        "band_accuracy": 0.2727272727272727
+      },
+      {
+        "min_confidence": 0.4,
+        "coverage": 0.55,
+        "rbl_mae_pp": 377.1292564561885,
+        "band_accuracy": 0.2727272727272727
+      },
+      {
+        "min_confidence": 0.5,
+        "coverage": 0.15,
+        "rbl_mae_pp": 1196.010710816726,
+        "band_accuracy": 0.3333333333333333
+      }
+    ],
+    "class": {
+      "accuracy": 0.6
+    }
+  },
+  "leaky_validation_images": [],
+  "validation_rbl_mae_ci95_by_image": null,
+  "condition_b_proxy_box_jitter": {
+    "magnitude": 0.1,
+    "validation": {
+      "n_objects": 10,
+      "landmarks": {
+        "n": 66,
+        "mean_px_crop": 134.8084109992751,
+        "mean_px_original": 648.2542257824201,
+        "nme_root_mean": 1.0764585890817413,
+        "pck_root_0.10": 0.015151515151515152,
+        "pck_root_0.20": 0.030303030303030304,
+        "nme_root_per_landmark": {
+          "CEJ-m": 1.2433501520490302,
+          "BL-m": 1.0624449623361483,
+          "RL-m": 0.6949869702975948,
+          "CEJ-d": 0.9387876007310088,
+          "BL-d": 1.0552147574755466,
+          "RL-d": 1.5675534888612097,
+          "FA": 1.1634044366092091,
+          "FBL-m": 1.2585845452979036,
+          "FBL-d": 1.0999492289419863,
+          "RL-c": 0.8183962455743279
+        }
+      },
+      "rbl": {
+        "gt_assessable_surfaces": 20,
+        "paired_assessable": 12,
+        "mae_pp": 274.88714902361505,
+        "rmse_pp": 581.2963486398314,
+        "bias_pp": 274.88714902361505,
+        "unassessable_rate": 0.4
+      },
+      "bands": {
+        "n": 20,
+        "accuracy_all": 0.25,
+        "accuracy_assessable": 0.4166666666666667,
+        "macro_f1": 0.2571428571428572,
+        "qwk_assessable": 0.21052631578947378,
+        "per_band_recall": [
+          0.0,
+          0.125,
+          1.0
+        ],
+        "confusion_rows_truth": [
+          [
+            0,
+            1,
+            1
+          ],
+          [
+            0,
+            1,
+            5
+          ],
+          [
+            0,
+            0,
+            4
+          ]
+        ],
+        "support": [
+          8,
+          8,
+          4
+        ]
+      },
+      "rejection_sweep": [
+        {
+          "min_confidence": 0.0,
+          "coverage": 0.6,
+          "rbl_mae_pp": 274.88714902361505,
+          "band_accuracy": 0.4166666666666667
+        },
+        {
+          "min_confidence": 0.2,
+          "coverage": 0.6,
+          "rbl_mae_pp": 274.88714902361505,
+          "band_accuracy": 0.4166666666666667
+        },
+        {
+          "min_confidence": 0.3,
+          "coverage": 0.6,
+          "rbl_mae_pp": 274.88714902361505,
+          "band_accuracy": 0.4166666666666667
+        },
+        {
+          "min_confidence": 0.4,
+          "coverage": 0.6,
+          "rbl_mae_pp": 274.88714902361505,
+          "band_accuracy": 0.4166666666666667
+        },
+        {
+          "min_confidence": 0.5,
+          "coverage": 0.2,
+          "rbl_mae_pp": 717.8791475183912,
+          "band_accuracy": 0.5
+        }
+      ],
+      "class": {
+        "accuracy": 0.6
+      }
+    }
+  },
+  "smoke": true,
+  "runtime_seconds": 16.68843549999292,
+  "peak_vram_mib": 429.93896484375,
+  "validation_with_gt_class_diagnostic": {
+    "n_objects": 10,
+    "landmarks": {
+      "n": 66,
+      "mean_px_crop": 119.18791504747838,
+      "mean_px_original": 571.1427719025033,
+      "nme_root_mean": 0.9577133806595228,
+      "pck_root_0.10": 0.015151515151515152,
+      "pck_root_0.20": 0.030303030303030304,
+      "nme_root_per_landmark": {
+        "CEJ-m": 1.1330129192322842,
+        "BL-m": 1.0476535212767661,
+        "RL-m": 0.6467453205179654,
+        "CEJ-d": 0.8623412834297396,
+        "BL-d": 1.0485074470941353,
+        "RL-d": 0.36670801460953434,
+        "FA": 1.1418970760395144,
+        "FBL-m": 0.9399176126382702,
+        "FBL-d": 1.259201597613563,
+        "RL-c": 0.8126754879206445
+      }
+    },
+    "rbl": {
+      "gt_assessable_surfaces": 20,
+      "paired_assessable": 13,
+      "mae_pp": 331.21101230100066,
+      "rmse_pp": 800.2047638897052,
+      "bias_pp": 331.21101230100066,
+      "unassessable_rate": 0.35
+    },
+    "bands": {
+      "n": 20,
+      "accuracy_all": 0.15,
+      "accuracy_assessable": 0.23076923076923078,
+      "macro_f1": 0.1176470588235294,
+      "qwk_assessable": 0.0,
+      "per_band_recall": [
+        0.0,
+        0.0,
+        0.75
+      ],
+      "confusion_rows_truth": [
+        [
+          0,
+          0,
+          4
+        ],
+        [
+          0,
+          0,
+          6
+        ],
+        [
+          0,
+          0,
+          3
+        ]
+      ],
+      "support": [
+        8,
+        8,
+        4
+      ]
+    },
+    "rejection_sweep": [
+      {
+        "min_confidence": 0.0,
+        "coverage": 0.65,
+        "rbl_mae_pp": 331.21101230100066,
+        "band_accuracy": 0.23076923076923078
+      },
+      {
+        "min_confidence": 0.2,
+        "coverage": 0.65,
+        "rbl_mae_pp": 331.21101230100066,
+        "band_accuracy": 0.23076923076923078
+      },
+      {
+        "min_confidence": 0.3,
+        "coverage": 0.65,
+        "rbl_mae_pp": 331.21101230100066,
+        "band_accuracy": 0.23076923076923078
+      },
+      {
+        "min_confidence": 0.4,
+        "coverage": 0.65,
+        "rbl_mae_pp": 331.21101230100066,
+        "band_accuracy": 0.23076923076923078
+      },
+      {
+        "min_confidence": 0.5,
+        "coverage": 0.15,
+        "rbl_mae_pp": 1196.010710816726,
+        "band_accuracy": 0.3333333333333333
+      }
+    ],
+    "class": {
+      "accuracy": 1.0
+    }
+  }
+}

@@ -1,6 +1,6 @@
 # Predictive Modeling of Localized Periodontal Disease
 
-Research prototype for oral assessment and treatment planning from anonymized periapical dental radiographs.
+Research prototype for structural localization and expert-assisted periodontal research from anonymized dental images.
 
 > Research use only. This project is not a medical device, does not provide a diagnosis, and does not replace review by a qualified dental professional.
 
@@ -42,8 +42,14 @@ Copy `frontend/.env.example` to `frontend/.env` and `backend/.env.example` to `b
 
 ## Scope
 
-This initial structure provides the dashboard and a basic image-processing API. Predictive modeling and PyTorch training/inference are intentionally deferred.
+This repository contains research training and inference experiments, plus an expert-review workflow. Their outputs remain structural or image-level research results; they are not clinically validated diagnosis, prognosis, treatment planning, or treatment recommendation.
 
 ## Model planning
 
-Architecture recommendations grounded in the current prepared dataset and annotation availability are documented in [docs/deep_learning_architecture_recommendation.md](docs/deep_learning_architecture_recommendation.md). The current dataset contains 650 processed images but no expert-validated annotations, so the report recommends data collection and label-quality gates before supervised training.
+Architecture recommendations grounded in the prepared dataset and annotation availability are documented in [docs/deep_learning_architecture_recommendation.md](docs/deep_learning_architecture_recommendation.md). Expert-validated clinical labels remain necessary before any claim about diagnosis, clinical-data fusion, or treatment planning.
+
+The end-to-end environment, data, training, evaluation, and reproducibility workflow for the research-only ResNet-18 baseline is documented in [docs/experimental_model_setup.md](docs/experimental_model_setup.md).
+
+## Research readiness audit
+
+Run `python scripts/project/research_readiness_audit.py` to regenerate the evidence inventory in `artifacts/research-readiness-audit/`. The audit distinguishes held-out experiments and qualitative artifacts from blocked tasks. In particular, it keeps progression forecasting unavailable until a verified longitudinal pair manifest, prespecified target, and held-out evaluation are present.

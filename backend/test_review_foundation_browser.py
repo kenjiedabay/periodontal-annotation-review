@@ -1,6 +1,8 @@
 """Optional browser smoke test: run after `npm.cmd run build` in frontend."""
 import base64
 import functools
+import json
+import re
 from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
 import socket
@@ -75,51 +77,63 @@ def test_blind_first_browser_flow(monkeypatch):
                 errors = []
                 page.on('pageerror', lambda error: errors.append(str(error)))
                 page.on('dialog', lambda dialog: dialog.accept())
-                page.goto(f'http://127.0.0.1:{web.server_address[1]}')
-                assert page.get_by_label('Review mode').input_value() == 'ai_assisted'
-                page.locator('input[type=file]').first.set_input_files(str(routine_path))
+                # The current UI uses review-mode cards and a frozen case
+                # library, not the earlier select/upload entrypoint. Keep the
+                # original blind/reveal/version/approval checks with synthetic
+                # library entries; do not use real source cases for this test.
+                fixtures = [image_path, routine_path, offline_path]
+                page.route('**/api/stage2c/queue', lambda route: route.fulfill(
+                    content_type='application/json', body=json.dumps({'entries': [
+                        {'source_partition': 'Validation', 'source_image_id': p.stem,
+                         'stable_image_id': 'fixture-' + p.stem, 'arch': 'Synthetic',
+                         'site': 'Software test', 'visible_tooth_count': 1} for p in fixtures]})))
+                page.route('**/structural-audit/*/image', lambda route: route.fulfill(
+                    content_type='image/png', body=next(p.read_bytes() for p in fixtures if '/' + p.stem + '/' in route.request.url)))
+                def open_fixture(index, blind=False):
+                    page.goto(f'http://127.0.0.1:{web.server_address[1]}/?pilot=individual-review')
+                    if blind:
+                        page.get_by_role('button', name=re.compile('^Independent evaluation')).click()
+                    page.locator('.library-case-grid button').nth(index).click()
+                page.goto(f'http://127.0.0.1:{web.server_address[1]}/?pilot=individual-review')
+                assert 'selected' in page.get_by_role('button', name=re.compile('^Routine AI-assisted review')).get_attribute('class')
+                open_fixture(1)
                 page.get_by_text('AI-Assisted Review', exact=True).wait_for()
-                assert page.get_by_role('button', name='Tooth segmentation').is_enabled()
-                page.reload()
-                page.get_by_label('Review mode').select_option('independent_evaluation')
-                page.locator('input[type=file]').first.set_input_files(str(image_path))
+                assert page.get_by_role('button', name='Save raw Mask R-CNN prediction').is_enabled()
+                open_fixture(0, blind=True)
                 page.get_by_text('Independent Review', exact=True).wait_for()
-                assert page.get_by_role('button', name='Tooth segmentation').is_disabled()
+                assert not review_foundation._state('stage1_case')['revealed']
+                assert page.get_by_role('button', name='Save raw Mask R-CNN prediction').count() == 0
                 assert page.get_by_role('button', name='Reveal AI after independent annotation').count() == 0
                 page.get_by_label('Reviewer ID').fill('reviewer-browser')
                 page.locator('.spatial-canvas canvas').first.click(position={'x': 250, 'y': 250})
                 page.get_by_role('button', name='Save current').click()
                 page.get_by_text('Independent annotation version 1 saved.').wait_for()
                 assert page.get_by_role('button', name='Reveal AI after independent annotation').is_visible()
-                page.reload()
-                page.get_by_label('Review mode').select_option('independent_evaluation')
-                page.locator('input[type=file]').first.set_input_files(str(image_path))
+                open_fixture(0, blind=True)
                 page.get_by_text('Independent Review', exact=True).wait_for()
-                assert page.get_by_role('button', name='Tooth segmentation').is_disabled()
+                assert not review_foundation._state('stage1_case')['revealed']
                 assert page.get_by_role('button', name='Reveal AI after independent annotation').is_visible()
                 page.get_by_label('Reviewer ID').fill('reviewer-browser')
                 page.get_by_role('button', name='Reveal AI after independent annotation').click()
                 page.get_by_text('AI-Assisted Review', exact=True).wait_for()
-                assert page.get_by_role('button', name='Tooth segmentation').is_enabled()
+                assert review_foundation._state('stage1_case')['revealed']
                 assert page.get_by_text('AI-generated—awaiting expert review').count() > 0
                 page.locator('.spatial-canvas canvas').first.click(position={'x': 280, 'y': 280})
                 page.get_by_role('button', name='Save current').click()
                 page.get_by_text('Expert correction version 1 saved.').wait_for()
                 page.get_by_role('button', name='Approve', exact=True).click()
                 page.get_by_text('Final decision approved saved as a new record.').wait_for()
-                page.reload()
-                page.get_by_label('Review mode').select_option('independent_evaluation')
-                page.locator('input[type=file]').first.set_input_files(str(image_path))
+                open_fixture(0, blind=True)
                 page.get_by_text('AI-Assisted Review', exact=True).wait_for()
-                assert page.get_by_role('button', name='Tooth segmentation').is_enabled()
+                assert review_foundation._state('stage1_case')['revealed']
                 page.route('**/api/review/sources', lambda route: route.fulfill(
                     status=503, content_type='application/json', body='{"detail":"service unavailable"}'))
-                page.reload()
-                page.locator('input[type=file]').first.set_input_files(str(offline_path))
-                page.get_by_text('offline_case.png').wait_for()
-                assert page.get_by_role('button', name='Versioned review').is_disabled()
-                assert page.get_by_role('button', name='Tooth segmentation').is_disabled()
-                assert page.get_by_alt_text('Original radiograph offline_case.png').is_visible()
+                open_fixture(2)
+                page.get_by_text('offline_case.jpg', exact=True).wait_for()
+                page.get_by_text(re.compile('Versioned registration failed:')).wait_for()
+                assert review_foundation._records('offline_case') == []
+                assert page.get_by_role('button', name='Save raw Mask R-CNN prediction').count() == 0
+                assert page.get_by_alt_text('Original radiograph offline_case.jpg').is_visible()
                 assert not errors, errors
                 browser.close()
         finally:

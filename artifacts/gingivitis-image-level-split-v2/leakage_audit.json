@@ -1,0 +1,48 @@
+{
+  "schema_version": "gingivitis-image-level-split-v2",
+  "status": "passed",
+  "split_strategy": "frozen source image-level partitions with exact/pixel duplicate and reviewed near-duplicate controls",
+  "patient_independent": false,
+  "patient_id_status": "unavailable",
+  "source_modified": false,
+  "records": 1061,
+  "distribution": {
+    "Training": {
+      "images": 707,
+      "MGI0": 232,
+      "MGI1": 1201,
+      "MGI2": 2112,
+      "MGI3": 3254,
+      "MGI4": 1685
+    },
+    "Validation": {
+      "images": 180,
+      "MGI0": 29,
+      "MGI1": 304,
+      "MGI2": 770,
+      "MGI3": 747,
+      "MGI4": 310
+    },
+    "Test": {
+      "images": 174,
+      "MGI0": 33,
+      "MGI1": 290,
+      "MGI2": 875,
+      "MGI3": 689,
+      "MGI4": 201
+    }
+  },
+  "retained_exact_file_duplicate_groups": 0,
+  "retained_exact_pixel_duplicate_groups": 0,
+  "cross_split_exact_file_duplicate_groups": 0,
+  "cross_split_exact_pixel_duplicate_groups": 0,
+  "near_duplicate_candidates_reviewed": 5,
+  "active_near_duplicate_candidates": 3,
+  "active_confirmed_near_duplicates": 0,
+  "unresolved_candidates": 0,
+  "limitations": [
+    "Patient identifiers are unavailable, so patient-level independence cannot be established.",
+    "Future results must be described as image-level, duplicate-controlled evaluation.",
+    "The frozen Test split must not be used for model selection or threshold calibration."
+  ]
+}

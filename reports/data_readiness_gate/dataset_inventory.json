@@ -1,0 +1,426 @@
+{
+  "project_local": {
+    "files": 650,
+    "extensions": {
+      ".png": 650
+    },
+    "decoded": 650,
+    "decode_failures": 0,
+    "failure_keys": [],
+    "dimensions": {
+      "1024x1024": 650
+    },
+    "modes": {
+      "L": 650
+    },
+    "exact_duplicate_groups": 5,
+    "exact_duplicate_file_count": 10,
+    "hash_method": "SHA-256 of original file bytes; duplicates do not establish patient identity",
+    "image_count": 650,
+    "annotation_files": 2,
+    "record_status_counts": {
+      "missing": 650
+    },
+    "malformed_annotation_count": 0,
+    "image_id_mismatch_count": 0,
+    "orphan_annotation_count": 2,
+    "disease_label_distribution": {},
+    "severity_distribution": {},
+    "expert_validated_count": 0,
+    "privacy_safe_failure_keys": [],
+    "semantics": "Project-local annotation schema; expert validation is counted only when explicitly true.",
+    "path": "datasets/prepared/project_dataset/processed"
+  },
+  "denpar": {
+    "source": "DenPAR Radiographs Dataset",
+    "path": "datasets/sources/denpar/Dataset",
+    "partitions": {
+      "Training": {
+        "images": {
+          "files": 0,
+          "extensions": {},
+          "decoded": 0,
+          "decode_failures": 0,
+          "failure_keys": [],
+          "dimensions": {},
+          "modes": {},
+          "exact_duplicate_groups": 0,
+          "exact_duplicate_file_count": 0,
+          "hash_method": "SHA-256 of original file bytes; duplicates do not establish patient identity"
+        },
+        "annotation_component_counts": {
+          "images": 0,
+          "bone_line_annotations": 651,
+          "landmark_annotations": 650,
+          "radiograph_masks": 650,
+          "tooth_masks": 2882
+        }
+      },
+      "Validation": {
+        "images": {
+          "files": 150,
+          "extensions": {
+            ".jpg": 150
+          },
+          "decoded": 150,
+          "decode_failures": 0,
+          "failure_keys": [],
+          "dimensions": {
+            "1019x886": 1,
+            "1022x886": 1,
+            "1026x886": 1,
+            "1041x864": 1,
+            "1048x698": 1,
+            "1050x800": 1,
+            "1050x851": 1,
+            "1086x777": 1,
+            "1086x886": 1,
+            "1114x825": 1,
+            "1120x753": 1,
+            "1122x794": 1,
+            "1122x842": 1,
+            "1165x883": 1,
+            "1167x885": 1,
+            "1168x883": 25,
+            "1168x886": 12,
+            "1170x883": 2,
+            "1170x884": 2,
+            "1171x886": 54,
+            "1366x1533": 1,
+            "627x881": 1,
+            "765x1028": 1,
+            "778x1020": 1,
+            "780x1090": 1,
+            "808x1171": 1,
+            "837x1091": 1,
+            "850x1167": 1,
+            "851x1134": 1,
+            "865x1105": 1,
+            "882x1167": 1,
+            "885x1167": 16,
+            "885x1168": 2,
+            "886x1171": 7,
+            "931x886": 1,
+            "935x883": 1,
+            "950x883": 1,
+            "999x886": 1
+          },
+          "modes": {
+            "RGB": 150
+          },
+          "exact_duplicate_groups": 0,
+          "exact_duplicate_file_count": 0,
+          "hash_method": "SHA-256 of original file bytes; duplicates do not establish patient identity"
+        },
+        "annotation_component_counts": {
+          "images": 150,
+          "bone_line_annotations": 151,
+          "landmark_annotations": 150,
+          "radiograph_masks": 150,
+          "tooth_masks": 655
+        }
+      },
+      "Testing": {
+        "images": {
+          "files": 200,
+          "extensions": {
+            ".jpg": 200
+          },
+          "decoded": 200,
+          "decode_failures": 0,
+          "failure_keys": [],
+          "dimensions": {
+            "1002x883": 1,
+            "1026x769": 1,
+            "1037x886": 1,
+            "1043x732": 1,
+            "1047x799": 1,
+            "1050x758": 1,
+            "1059x886": 1,
+            "1066x886": 1,
+            "1071x794": 1,
+            "1112x724": 1,
+            "1116x886": 1,
+            "1129x788": 1,
+            "1141x848": 1,
+            "1155x886": 1,
+            "1168x883": 23,
+            "1168x886": 17,
+            "1170x884": 2,
+            "1171x886": 78,
+            "1542x1370": 1,
+            "567x840": 1,
+            "737x1096": 1,
+            "749x1167": 1,
+            "761x1052": 1,
+            "781x886": 1,
+            "784x1114": 1,
+            "785x1023": 1,
+            "789x1119": 1,
+            "793x1103": 1,
+            "795x1095": 1,
+            "798x1001": 1,
+            "804x1167": 1,
+            "811x946": 1,
+            "826x685": 1,
+            "830x1103": 1,
+            "831x1057": 1,
+            "862x886": 1,
+            "867x1078": 1,
+            "882x1164": 1,
+            "882x1167": 2,
+            "882x1168": 1,
+            "883x886": 1,
+            "885x1049": 1,
+            "885x1167": 32,
+            "885x779": 1,
+            "886x1171": 6,
+            "990x886": 1,
+            "994x885": 1
+          },
+          "modes": {
+            "RGB": 200
+          },
+          "exact_duplicate_groups": 0,
+          "exact_duplicate_file_count": 0,
+          "hash_method": "SHA-256 of original file bytes; duplicates do not establish patient identity"
+        },
+        "annotation_component_counts": {
+          "images": 200,
+          "bone_line_annotations": 201,
+          "landmark_annotations": 200,
+          "radiograph_masks": 200,
+          "tooth_masks": 864
+        }
+      }
+    },
+    "grouping": {
+      "status": "UNKNOWN",
+      "reason": "Patient identifiers are not verified in the available structural release."
+    },
+    "label_semantics": {
+      "tooth_masks": "tooth-instance/region structure; not periodontal disease labels",
+      "bone_line_annotations": "image-level bone-line structural annotations; not expert lesion masks",
+      "landmark_annotations": "CEJ/apex/keypoint annotations; not a disease taxonomy",
+      "radiograph_masks": "radiograph-wise structural masks; disease meaning not established by this audit"
+    }
+  },
+  "brar": {
+    "source": "BRAR",
+    "path": "datasets/sources/brar/BRAR-anchored multimodal dataset",
+    "metadata_path": "datasets/sources/brar/BRAR-anchored multimodal dataset/meta_data.csv",
+    "image_summary": {
+      "files": 988,
+      "extensions": {
+        ".jpg": 988
+      },
+      "decoded": 988,
+      "decode_failures": 0,
+      "failure_keys": [],
+      "dimensions": {
+        "2457x1316": 1,
+        "2459x1316": 3,
+        "2767x1316": 1,
+        "2770x1316": 1,
+        "2771x1316": 1,
+        "2775x1480": 52,
+        "2781x1316": 2,
+        "2783x1316": 2,
+        "2784x1316": 3,
+        "2785x1316": 14,
+        "2786x1316": 110,
+        "2787x1316": 51,
+        "2788x1316": 2,
+        "2789x1316": 5,
+        "2790x1316": 8,
+        "2791x1316": 6,
+        "2792x1316": 2,
+        "2793x1316": 14,
+        "2794x1316": 30,
+        "2795x1316": 309,
+        "2796x1316": 222,
+        "2797x1316": 5,
+        "2798x1316": 1,
+        "2976x1536": 143
+      },
+      "modes": {
+        "RGB": 988
+      },
+      "exact_duplicate_groups": 0,
+      "exact_duplicate_file_count": 0,
+      "hash_method": "SHA-256 of original file bytes; duplicates do not establish patient identity"
+    },
+    "metadata_rows": 988,
+    "metadata_fields": [
+      "Age",
+      "Bone resorption",
+      "Bone resorption Age",
+      "File name",
+      "Functional tooth logarithm",
+      "Gender",
+      "Implant",
+      "Level",
+      "Number of missing teeth",
+      "Residual root"
+    ],
+    "level_distribution": {
+      "1": 170,
+      "2": 560,
+      "3": 258
+    },
+    "periodontal_clinical_fields_found": [],
+    "grouping": {
+      "status": "UNKNOWN",
+      "reason": "Metadata fields do not establish patient-level split independence for this audit."
+    },
+    "semantics": "Patient-level panoramic bone-resorption grading; not localized periodontal disease classification."
+  },
+  "clinical_variable_audit": {
+    "verified_periodontal_fields": [],
+    "requested_clinical_reference_fields": [
+      "bop",
+      "cal",
+      "mobility",
+      "pd",
+      "plaque index"
+    ],
+    "missing_clinical_reference_fields": [
+      "bop",
+      "cal",
+      "mobility",
+      "pd",
+      "plaque index"
+    ],
+    "cal_available": false,
+    "probing_depth_available": false,
+    "available_non_periodontal_brar_fields": [
+      "age",
+      "bone resorption",
+      "bone resorption age",
+      "file name",
+      "functional tooth logarithm",
+      "gender",
+      "implant",
+      "level",
+      "number of missing teeth",
+      "residual root"
+    ],
+    "paired_to_project_local_images": false,
+    "status": "BLOCKED",
+    "reason": "CAL and probing depth are not available as verified image-paired clinical reference standards; clinical diagnosis/staging cannot be validated from the images alone."
+  },
+  "validation_layers": [
+    {
+      "layer": "source_integrity",
+      "status": "SUPPORTED",
+      "checks": [
+        "file inventory",
+        "image decoding",
+        "dimensions",
+        "encoding/mode",
+        "exact byte duplicates"
+      ],
+      "evidence": {
+        "files": 650,
+        "decoded": 650,
+        "decode_failures": 0
+      }
+    },
+    {
+      "layer": "record_and_annotation_linkage",
+      "status": "PARTIAL",
+      "checks": [
+        "image-to-record pairing",
+        "missing records",
+        "malformed records",
+        "orphan records",
+        "annotation schema and IDs"
+      ],
+      "evidence": {
+        "missing": 650
+      }
+    },
+    {
+      "layer": "structural_annotation_validity",
+      "status": "PARTIAL",
+      "checks": [
+        "tooth masks/boxes",
+        "bone-line annotations",
+        "CEJ/apex landmarks",
+        "coordinate bounds",
+        "visual expert review of a sampled overlay set"
+      ],
+      "evidence": "Structural targets may be validated without CAL/PD, but they must not be renamed as disease labels."
+    },
+    {
+      "layer": "label_provenance_and_semantics",
+      "status": "BLOCKED",
+      "checks": [
+        "label source",
+        "annotator qualifications",
+        "labeling protocol",
+        "label-to-image linkage",
+        "definition compatibility across datasets"
+      ],
+      "evidence": "No verified expert disease-label provenance is established by this audit."
+    },
+    {
+      "layer": "clinical_reference_standard",
+      "status": "BLOCKED",
+      "checks": [
+        "CAL",
+        "probing depth",
+        "clinical diagnosis/stage/grade",
+        "site-to-image correspondence",
+        "blinded expert adjudication"
+      ],
+      "evidence": {
+        "cal_available": false,
+        "probing_depth_available": false,
+        "reason": "CAL and probing depth are not available as verified image-paired clinical reference standards; clinical diagnosis/staging cannot be validated from the images alone."
+      }
+    },
+    {
+      "layer": "split_and_leakage_control",
+      "status": "PARTIAL",
+      "checks": [
+        "patient/case grouping",
+        "exact duplicate overlap",
+        "near-duplicate review",
+        "preprocessing leakage",
+        "held-out test lock"
+      ],
+      "evidence": {
+        "manifests_found": [
+          "artifacts/denpar-leakage-remediation-v1/denpar_clean_train_manifest.json",
+          "artifacts/denpar-leakage-remediation-v1/denpar_clean_validation_manifest.json",
+          "artifacts/denpar-leakage-remediation-v1/denpar_clean_historical_test_manifest.json"
+        ],
+        "group_overlap_counts": {
+          "train_vs_validation": 0,
+          "test_vs_train": 0,
+          "test_vs_validation": 0
+        },
+        "pixel_hash_overlap_counts": {
+          "train_vs_validation": 0,
+          "test_vs_train": 0,
+          "test_vs_validation": 0
+        },
+        "status": "PARTIAL",
+        "grouping_basis": "reported by manifest; independent patient identity is not inferred"
+      }
+    },
+    {
+      "layer": "clinical_task_readiness",
+      "status": "BLOCKED",
+      "checks": [
+        "pre-specified target",
+        "reference standard",
+        "class balance",
+        "patient-independent holdout",
+        "expert adjudication"
+      ],
+      "evidence": "Clinical classification or staging cannot be validated from radiographs alone when CAL/PD and verified clinical labels are unavailable."
+    }
+  ]
+}

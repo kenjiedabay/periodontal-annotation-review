@@ -1,0 +1,466 @@
+{
+  "generated_at": "2026-10-16T03:21:08.882308+00:00",
+  "research_only": true,
+  "tasks": [
+    {
+      "task": "CNN classification",
+      "status": "evaluated",
+      "evidence": [
+        "models/brar_image/summary.json"
+      ],
+      "limitation": "BRAR is patient-level panoramic severity grading, not localized periodontal diagnosis."
+    },
+    {
+      "task": "Clinical-data integration",
+      "status": "evaluated",
+      "evidence": [
+        "models/brar_image/summary.json",
+        "models/brar_multimodal/summary.json"
+      ],
+      "limitation": "The multimodal comparison is limited to the documented BRAR metadata and identical frozen split."
+    },
+    {
+      "task": "U-Net structural localization",
+      "status": "evaluated",
+      "evidence": [
+        "models/bone_line_unet_baseline/test_report.json"
+      ],
+      "limitation": "Bone-line overlap is structural annotation agreement, not disease segmentation or clinical bone-loss measurement."
+    },
+    {
+      "task": "Grad-CAM",
+      "status": "available_qualitative",
+      "evidence": [
+        "models/brar_image/gradcam/manifest.json"
+      ],
+      "limitation": "Heatmaps are qualitative attention visualizations and are not validated lesion boundaries."
+    },
+    {
+      "task": "Leakage controls",
+      "status": "audited",
+      "evidence": [
+        "artifacts/denpar-leakage-remediation-v1/stage2b_gate.json"
+      ],
+      "limitation": "Public-dataset patient independence is not always verifiable when patient identifiers are unavailable."
+    },
+    {
+      "task": "Longitudinal progression prediction",
+      "status": "blocked",
+      "evidence": [],
+      "limitation": "No longitudinal pair manifest with same-case anatomy, timestamps, and held-out targets was verified by this audit."
+    }
+  ],
+  "longitudinal_data_audit": {
+    "candidate_tables": [
+      {
+        "file": ".runtime\\pytest-complete2\\test_explicit_resize_scales_bo0\\resized\\manifests\\structural_manifest.csv",
+        "time_fields": [],
+        "id_fields": [
+          "case_id"
+        ]
+      },
+      {
+        "file": ".runtime\\pytest-complete2\\test_preparation_excludes_unco0\\prepared\\manifests\\structural_manifest.csv",
+        "time_fields": [],
+        "id_fields": [
+          "case_id"
+        ]
+      },
+      {
+        "file": ".runtime\\pytest-full-frontend\\test_explicit_resize_scales_bo0\\resized\\manifests\\structural_manifest.csv",
+        "time_fields": [],
+        "id_fields": [
+          "case_id"
+        ]
+      },
+      {
+        "file": ".runtime\\pytest-full-frontend\\test_preparation_excludes_unco0\\prepared\\manifests\\structural_manifest.csv",
+        "time_fields": [],
+        "id_fields": [
+          "case_id"
+        ]
+      },
+      {
+        "file": ".runtime\\pytest-pilot-final\\test_explicit_resize_scales_bo0\\resized\\manifests\\structural_manifest.csv",
+        "time_fields": [],
+        "id_fields": [
+          "case_id"
+        ]
+      },
+      {
+        "file": ".runtime\\pytest-pilot-final\\test_preparation_excludes_unco0\\prepared\\manifests\\structural_manifest.csv",
+        "time_fields": [],
+        "id_fields": [
+          "case_id"
+        ]
+      },
+      {
+        "file": ".runtime\\pytest-remainder\\test_explicit_resize_scales_bo0\\resized\\manifests\\structural_manifest.csv",
+        "time_fields": [],
+        "id_fields": [
+          "case_id"
+        ]
+      },
+      {
+        "file": ".runtime\\pytest-remainder\\test_preparation_excludes_unco0\\prepared\\manifests\\structural_manifest.csv",
+        "time_fields": [],
+        "id_fields": [
+          "case_id"
+        ]
+      },
+      {
+        "file": ".runtime\\pytest-stage2c-ux\\test_explicit_resize_scales_bo0\\resized\\manifests\\structural_manifest.csv",
+        "time_fields": [],
+        "id_fields": [
+          "case_id"
+        ]
+      },
+      {
+        "file": ".runtime\\pytest-stage2c-ux\\test_preparation_excludes_unco0\\prepared\\manifests\\structural_manifest.csv",
+        "time_fields": [],
+        "id_fields": [
+          "case_id"
+        ]
+      },
+      {
+        "file": ".runtime\\pytest-ux\\test_explicit_resize_scales_bo0\\resized\\manifests\\structural_manifest.csv",
+        "time_fields": [],
+        "id_fields": [
+          "case_id"
+        ]
+      },
+      {
+        "file": ".runtime\\pytest-ux\\test_preparation_excludes_unco0\\prepared\\manifests\\structural_manifest.csv",
+        "time_fields": [],
+        "id_fields": [
+          "case_id"
+        ]
+      },
+      {
+        "file": "artifacts\\denpar-bone-line\\v2_v3_comparison\\dentist_review\\reviewer_bundle\\review_form.csv",
+        "time_fields": [],
+        "id_fields": [
+          "case_id"
+        ]
+      },
+      {
+        "file": "artifacts\\denpar-bone-line\\v2_v3_comparison_final\\dentist_review\\reviewer_bundle\\review_form.csv",
+        "time_fields": [],
+        "id_fields": [
+          "case_id"
+        ]
+      },
+      {
+        "file": "artifacts\\gingivitis-detection\\augmentation-v4-pilot15-20261013-01\\gpu_telemetry.csv",
+        "time_fields": [
+          "timestamp"
+        ],
+        "id_fields": []
+      },
+      {
+        "file": "artifacts\\gingivitis-detection\\combined-v3-pilot15-20261006-01\\gpu_telemetry.csv",
+        "time_fields": [
+          "timestamp"
+        ],
+        "id_fields": []
+      },
+      {
+        "file": "artifacts\\gingivitis-detection\\combined-v3-smoke-20261006-02\\gpu_telemetry.csv",
+        "time_fields": [
+          "timestamp"
+        ],
+        "id_fields": []
+      },
+      {
+        "file": "artifacts\\gingivitis-detection\\ordinal-v2-pilot-20260930-01\\gpu_telemetry.csv",
+        "time_fields": [
+          "timestamp"
+        ],
+        "id_fields": []
+      },
+      {
+        "file": "artifacts\\gingivitis-detection\\ordinal-v2-smoke-20260930-01\\gpu_telemetry.csv",
+        "time_fields": [
+          "timestamp"
+        ],
+        "id_fields": []
+      },
+      {
+        "file": "artifacts\\gingivitis-detection\\pilot-20260930-01\\gpu_telemetry.csv",
+        "time_fields": [
+          "timestamp"
+        ],
+        "id_fields": []
+      },
+      {
+        "file": "artifacts\\gingivitis-detection\\smoke-20260930-01\\gpu_telemetry.csv",
+        "time_fields": [
+          "timestamp"
+        ],
+        "id_fields": []
+      },
+      {
+        "file": "artifacts\\gingivitis-detection\\two-stage-v5-pilot-20261013-01\\gpu_telemetry.csv",
+        "time_fields": [
+          "timestamp"
+        ],
+        "id_fields": []
+      },
+      {
+        "file": "artifacts\\gingivitis-detection\\two-stage-v5-pilot-20261013-02\\gpu_telemetry.csv",
+        "time_fields": [
+          "timestamp"
+        ],
+        "id_fields": []
+      },
+      {
+        "file": "artifacts\\gingivitis-detection\\two-stage-v5-preparation-20261013-01\\low_grade_review_queue.csv",
+        "time_fields": [],
+        "id_fields": [
+          "review_case_id"
+        ]
+      },
+      {
+        "file": "artifacts\\gingivitis-detection\\two-stage-v5-smoke-20261013-01\\gpu_telemetry.csv",
+        "time_fields": [
+          "timestamp"
+        ],
+        "id_fields": []
+      },
+      {
+        "file": "artifacts\\gingivitis-detection\\two-stage-v5-smoke-20261013-02\\gpu_telemetry.csv",
+        "time_fields": [
+          "timestamp"
+        ],
+        "id_fields": []
+      },
+      {
+        "file": "artifacts\\gingivitis-detection\\two-stage-v5-smoke-20261013-03\\gpu_telemetry.csv",
+        "time_fields": [
+          "timestamp"
+        ],
+        "id_fields": []
+      },
+      {
+        "file": "artifacts\\gingivitis-detection\\augmentation-v4-pilot15-20261013-01\\validation_analysis_v1\\gpu_telemetry.csv",
+        "time_fields": [
+          "timestamp"
+        ],
+        "id_fields": []
+      },
+      {
+        "file": "artifacts\\gingivitis-detection\\combined-v3-pilot15-20261006-01\\validation_analysis_v1\\gpu_telemetry.csv",
+        "time_fields": [
+          "timestamp"
+        ],
+        "id_fields": []
+      },
+      {
+        "file": "artifacts\\gingivitis-detection\\pilot-20260930-01\\validation_analysis_v1\\gpu_telemetry.csv",
+        "time_fields": [
+          "timestamp"
+        ],
+        "id_fields": []
+      },
+      {
+        "file": "artifacts\\perio-kpt-landmarks\\gate2\\pilot_fold0\\gpu_telemetry.csv",
+        "time_fields": [
+          "timestamp"
+        ],
+        "id_fields": []
+      },
+      {
+        "file": "artifacts\\perio-kpt-landmarks\\gate2\\pilot_fold0_30epoch_resumable_v1\\gpu_telemetry.csv",
+        "time_fields": [
+          "timestamp"
+        ],
+        "id_fields": []
+      },
+      {
+        "file": "artifacts\\perio-kpt-landmarks\\gate2\\smoke_fold0\\evaluation_gpu_telemetry.csv",
+        "time_fields": [
+          "timestamp"
+        ],
+        "id_fields": []
+      },
+      {
+        "file": "artifacts\\perio-kpt-landmarks\\gate2\\smoke_fold0\\gpu_telemetry.csv",
+        "time_fields": [
+          "timestamp"
+        ],
+        "id_fields": []
+      },
+      {
+        "file": "artifacts\\perio-kpt-landmarks\\gate2\\tiny_overfit_fold0\\gpu_telemetry.csv",
+        "time_fields": [
+          "timestamp"
+        ],
+        "id_fields": []
+      },
+      {
+        "file": "artifacts\\perio-kpt-landmarks\\gate2\\measurement_readiness\\expert_review_package\\review_form.csv",
+        "time_fields": [],
+        "id_fields": [
+          "case_id"
+        ]
+      },
+      {
+        "file": "artifacts\\perio-kpt-landmarks\\gate2\\measurement_readiness\\expert_review_package\\reviewer_bundle\\review_form.csv",
+        "time_fields": [],
+        "id_fields": [
+          "case_id"
+        ]
+      },
+      {
+        "file": "artifacts\\perio-kpt-landmarks\\gate3\\v21_tiny_overfit_fold0\\gpu_telemetry.csv",
+        "time_fields": [
+          "timestamp"
+        ],
+        "id_fields": []
+      },
+      {
+        "file": "artifacts\\perio-kpt-landmarks\\gate3\\v2_fold0_low_resource_pilot_v1\\gpu_telemetry.csv",
+        "time_fields": [
+          "timestamp"
+        ],
+        "id_fields": []
+      },
+      {
+        "file": "artifacts\\perio-kpt-landmarks\\gate3\\v2_low_resource_smoke_fold0\\gpu_telemetry.csv",
+        "time_fields": [
+          "timestamp"
+        ],
+        "id_fields": []
+      },
+      {
+        "file": "artifacts\\perio-kpt-landmarks\\gate3\\v2_low_resource_smoke_fold0_retry1\\gpu_telemetry.csv",
+        "time_fields": [
+          "timestamp"
+        ],
+        "id_fields": []
+      },
+      {
+        "file": "artifacts\\perio-kpt-landmarks\\gate3\\v2_low_resource_smoke_fold0_retry2\\gpu_telemetry.csv",
+        "time_fields": [
+          "timestamp"
+        ],
+        "id_fields": []
+      },
+      {
+        "file": "artifacts\\perio-kpt-landmarks\\gate3\\v21_failure_analysis_v1\\expert_review_package\\reviewer_bundle\\review_form.csv",
+        "time_fields": [],
+        "id_fields": [
+          "case_id"
+        ]
+      },
+      {
+        "file": "artifacts\\perio-kpt-landmarks\\gate4\\rbl_regression_pilot_fold0_v1\\gpu_telemetry.csv",
+        "time_fields": [
+          "timestamp"
+        ],
+        "id_fields": []
+      },
+      {
+        "file": "artifacts\\perio-kpt-landmarks\\gate4\\rbl_regression_smoke_fold0_v1\\gpu_telemetry.csv",
+        "time_fields": [
+          "timestamp"
+        ],
+        "id_fields": []
+      },
+      {
+        "file": "artifacts\\perio-kpt-landmarks\\gate5\\auxiliary_tiny_overfit\\gpu_telemetry.csv",
+        "time_fields": [
+          "timestamp"
+        ],
+        "id_fields": []
+      },
+      {
+        "file": "artifacts\\perio-kpt-landmarks\\gate5\\auxiliary_tiny_overfit_geometry_target_v3\\gpu_telemetry.csv",
+        "time_fields": [
+          "timestamp"
+        ],
+        "id_fields": []
+      },
+      {
+        "file": "artifacts\\perio-kpt-landmarks\\gate5\\auxiliary_tiny_overfit_geometry_v2\\gpu_telemetry.csv",
+        "time_fields": [
+          "timestamp"
+        ],
+        "id_fields": []
+      },
+      {
+        "file": "artifacts\\perio-kpt-landmarks\\gate5\\pilot_fold0_geometry_target_v1\\gpu_telemetry.csv",
+        "time_fields": [
+          "timestamp"
+        ],
+        "id_fields": []
+      },
+      {
+        "file": "artifacts\\perio-kpt-landmarks\\gate5\\pilot_fold0_geometry_target_v2\\gpu_telemetry.csv",
+        "time_fields": [
+          "timestamp"
+        ],
+        "id_fields": []
+      },
+      {
+        "file": "artifacts\\perio-kpt-landmarks\\gate5\\pilot_fold0_geometry_target_v3\\gpu_telemetry.csv",
+        "time_fields": [
+          "timestamp"
+        ],
+        "id_fields": []
+      },
+      {
+        "file": "dataset\\structural_prepared\\manifests\\structural_manifest.csv",
+        "time_fields": [],
+        "id_fields": [
+          "case_id"
+        ]
+      },
+      {
+        "file": "datasets\\prepared\\project_dataset\\structural_prepared\\manifests\\structural_manifest.csv",
+        "time_fields": [],
+        "id_fields": [
+          "case_id"
+        ]
+      },
+      {
+        "file": "models\\bone_line_resnet18_unet_384_v3_pilot\\gpu_telemetry.csv",
+        "time_fields": [
+          "timestamp"
+        ],
+        "id_fields": []
+      },
+      {
+        "file": "models\\bone_line_resnet18_unet_384_v3_pilot_retry1\\gpu_telemetry.csv",
+        "time_fields": [
+          "timestamp"
+        ],
+        "id_fields": []
+      },
+      {
+        "file": "models\\bone_line_resnet18_unet_384_v3_pilot_retry2\\gpu_telemetry.csv",
+        "time_fields": [
+          "timestamp"
+        ],
+        "id_fields": []
+      },
+      {
+        "file": "models\\bone_line_resnet18_unet_384_v3_pilot_retry3\\gpu_telemetry.csv",
+        "time_fields": [
+          "timestamp"
+        ],
+        "id_fields": []
+      },
+      {
+        "file": "models\\bone_line_unet_256_v2_pilot\\gpu_telemetry.csv",
+        "time_fields": [
+          "timestamp"
+        ],
+        "id_fields": []
+      }
+    ],
+    "valid_pairs_verified": false,
+    "reason": "No longitudinal pair manifest with same-case anatomy, timestamps, and held-out targets was verified by this audit."
+  },
+  "interpretation": "This report inventories evidence in the repository; it does not establish clinical validity or model generalization."
+}

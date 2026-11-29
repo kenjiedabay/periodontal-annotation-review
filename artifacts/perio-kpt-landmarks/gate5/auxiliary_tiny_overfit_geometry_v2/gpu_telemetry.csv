@@ -1,0 +1,4 @@
+timestamp,temp_c,util_percent,memory_used_mib,memory_total_mib
+1792064235.270,47,0,140,6144
+1792064266.324,53,5,512,6144
+1792064270.686,53,38,512,6144

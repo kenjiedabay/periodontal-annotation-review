@@ -27,8 +27,20 @@ from app.pilot_surface_review import router as pilot_surface_router
 from app.ground_truth_pilot_api import router as ground_truth_pilot_router
 from app.perio_kpt_expert_review_api import router as perio_kpt_expert_review_router
 from app.perio_kpt_connected_inference import service as connected_perio_service
+from app.hybrid_boneline_inference import service as hybrid_boneline_service
+from app.gingivitis_detection.inference import service as gingivitis_service
+from app.brar_inference import service as brar_service
+from app.image_intake import INVALID_IMAGE_REASON, classify_dental_image
+from app.dataset_validation import router as dataset_validation_router
+from app.expert_correction import router as expert_correction_router
+from app.expert_validation import router as expert_validation_router
+from app.synthetic_progression import router as synthetic_progression_router
 
 app = FastAPI(title="PerioLab Research API", version="0.1.0")
+app.include_router(dataset_validation_router)
+app.include_router(expert_correction_router)
+app.include_router(expert_validation_router)
+app.include_router(synthetic_progression_router)
 app.include_router(spatial_annotation_router)
 app.include_router(review_foundation_router)
 app.include_router(association_review_router)
@@ -38,6 +50,35 @@ app.include_router(pilot_surface_router)
 app.include_router(ground_truth_pilot_router)
 app.include_router(perio_kpt_expert_review_router)
 app.add_middleware(CORSMiddleware, allow_origins=["*"], allow_methods=["*"], allow_headers=["*"])
+
+
+def _validate_supported_image(decoded: np.ndarray):
+    """Require both modality screening and dental-model evidence."""
+    intake = classify_dental_image(decoded)
+    if not intake.valid:
+        raise HTTPException(status_code=422, detail=INVALID_IMAGE_REASON)
+
+    if intake.modality == "panoramic":
+        confirmed = brar_service.is_available()
+    elif intake.modality == "periapical":
+        evidence = tooth_service.predict("intake-validation", decoded)
+        confident_teeth = [item for item in evidence.get("instances", []) if item.get("confidence", 0) >= 0.8]
+        confirmed = evidence.get("model_status") == "available" and len(confident_teeth) >= 2
+    else:
+        evidence = gingivitis_service.predict("intake-validation", decoded)
+        # Two-stage v5 reports a conservative combined region x grade score as
+        # ``confidence``. Intake routing only needs proof that a gingival region
+        # was detected; grade uncertainty must not make a valid photo fail.
+        region_threshold = float(evidence.get("confidence_threshold", 0.7))
+        confident_regions = [
+            item for item in evidence.get("detections", [])
+            if item.get("region_confidence", item.get("confidence", 0)) >= region_threshold
+        ]
+        confirmed = evidence.get("model_status") == "available" and len(confident_regions) >= 1
+
+    if not confirmed:
+        raise HTTPException(status_code=422, detail=INVALID_IMAGE_REASON)
+    return intake
 
 
 @app.post('/analysis/tooth-segmentation')
@@ -76,6 +117,19 @@ def perio_kpt_preview(image_id: str, file: UploadFile = File(...)) -> dict[str, 
     return connected_perio_service.predict(image_id, original)
 
 
+@app.post('/analysis/hybrid-boneline-preview')
+def hybrid_boneline_preview(image_id: str, file: UploadFile = File(...)) -> dict[str, Any]:
+    """Run DenPAR coarse bone-line output followed by Perio-KPT refinement."""
+    data = file.file.read(30 * 1024 * 1024 + 1)
+    if len(data) > 30 * 1024 * 1024:
+        raise HTTPException(status_code=413, detail='Image exceeds 30 MB')
+    assert_ai_access(image_id, data)
+    original = cv2.imdecode(np.frombuffer(data, np.uint8), cv2.IMREAD_UNCHANGED)
+    if original is None:
+        raise HTTPException(status_code=422, detail='Unsupported image')
+    return hybrid_boneline_service.predict(image_id, original)
+
+
 @app.post('/analysis/unified-model-review')
 def unified_model_review(image_id: str, file: UploadFile = File(...)) -> dict[str, Any]:
     """Run existing models without combining their datasets or checkpoints."""
@@ -98,6 +152,52 @@ def unified_model_review(image_id: str, file: UploadFile = File(...)) -> dict[st
         },
         'disclaimer': 'Experimental AI overlays for expert review only; not a diagnosis or treatment recommendation.',
     }
+
+
+@app.post('/analysis/gingivitis-preview')
+def gingivitis_preview(image_id: str, file: UploadFile = File(...)) -> dict[str, Any]:
+    """Run the isolated intraoral-photo gingivitis research model."""
+    data = file.file.read(30 * 1024 * 1024 + 1)
+    if len(data) > 30 * 1024 * 1024:
+        raise HTTPException(status_code=413, detail='Image exceeds 30 MB')
+    assert_ai_access(image_id, data)
+    original = cv2.imdecode(np.frombuffer(data, np.uint8), cv2.IMREAD_UNCHANGED)
+    if original is None:
+        raise HTTPException(status_code=422, detail='Unsupported image')
+    return gingivitis_service.predict(image_id, original)
+
+
+@app.post('/analysis/gingivitis-gradcam')
+def gingivitis_gradcam(
+    image_id: str,
+    detection_id: int,
+    file: UploadFile = File(...),
+) -> dict[str, Any]:
+    """Explain one selected two-stage MGI crop without treating it as a lesion map."""
+    data = file.file.read(30 * 1024 * 1024 + 1)
+    if len(data) > 30 * 1024 * 1024:
+        raise HTTPException(status_code=413, detail='Image exceeds 30 MB')
+    assert_ai_access(image_id, data)
+    original = cv2.imdecode(np.frombuffer(data, np.uint8), cv2.IMREAD_UNCHANGED)
+    if original is None:
+        raise HTTPException(status_code=422, detail='Unsupported image')
+    return gingivitis_service.gradcam(original, detection_id)
+
+
+@app.post('/analysis/brar-preview')
+def brar_preview(image_id: str, file: UploadFile = File(...)) -> dict[str, Any]:
+    """Run the frozen research-only BRAR model on a screened panoramic image."""
+    data = file.file.read(30 * 1024 * 1024 + 1)
+    if len(data) > 30 * 1024 * 1024:
+        raise HTTPException(status_code=413, detail='Image exceeds 30 MB')
+    assert_ai_access(image_id, data)
+    original = cv2.imdecode(np.frombuffer(data, np.uint8), cv2.IMREAD_UNCHANGED)
+    if original is None:
+        raise HTTPException(status_code=422, detail=INVALID_IMAGE_REASON)
+    intake = classify_dental_image(original)
+    if not intake.valid or intake.modality != "panoramic":
+        raise HTTPException(status_code=422, detail="This endpoint accepts a screened panoramic radiograph only.")
+    return brar_service.predict(image_id, original)
 
 cases: dict[str, dict[str, Any]] = {}
 DENPAR_VALIDATION_DIR = Path(os.getenv("DENPAR_VALIDATION_DIR", Path(__file__).resolve().parents[1] / "DenPAR Radiographs Dataset" / "Dataset" / "Validation"))
@@ -190,10 +290,23 @@ async def upload(image_id: str, file: UploadFile = File(...)) -> dict[str, Any]:
     original = await file.read()
     decoded = cv2.imdecode(np.frombuffer(original, np.uint8), cv2.IMREAD_UNCHANGED)
     if decoded is None:
-        return {"image_id": image_id, "accepted": False, "reason": "Unsupported image"}
+        raise HTTPException(status_code=422, detail=INVALID_IMAGE_REASON)
+    intake = _validate_supported_image(decoded)
     height, width = decoded.shape[:2]
     cases[image_id] = {"image_id": image_id, "filename": file.filename, "original_bytes": original, "width": width, "height": height, "created_at": now()}
-    return {"image_id": image_id, "filename": file.filename, "width": width, "height": height, "original_preserved": True}
+    return {"image_id": image_id, "filename": file.filename, "width": width, "height": height, "modality": intake.modality, "original_preserved": True}
+
+
+@app.post("/api/image-intake/validate")
+async def validate_image_intake(file: UploadFile = File(...)) -> dict[str, Any]:
+    data = await file.read(30 * 1024 * 1024 + 1)
+    if len(data) > 30 * 1024 * 1024:
+        raise HTTPException(status_code=413, detail="Image exceeds 30 MB")
+    decoded = cv2.imdecode(np.frombuffer(data, np.uint8), cv2.IMREAD_UNCHANGED)
+    if decoded is None:
+        raise HTTPException(status_code=422, detail=INVALID_IMAGE_REASON)
+    result = _validate_supported_image(decoded)
+    return result.as_dict()
 
 
 @app.post("/preprocess/{image_id}")

@@ -1,0 +1,20 @@
+{
+  "task": "direct_rbl_fold0_pilot",
+  "fold": 0,
+  "maximum_epochs": 10,
+  "seed": 42,
+  "image_size": 256,
+  "batch_size": 2,
+  "gradient_accumulation": 2,
+  "workers": 2,
+  "amp": true,
+  "augmentation": "none",
+  "allowed_classes": [
+    0,
+    1,
+    2
+  ],
+  "early_stopping_patience": 3,
+  "source_v1": "C:\\Users\\ADMIN\\Downloads\\periodontal-annotation-review\\artifacts\\perio-kpt-landmarks\\gate2\\pilot_fold0_30epoch_resumable_v1\\best.pt",
+  "manifest_sha256": "81cf56b4c9b1a7befb35cbaeeea6f78eab0c64e37ed8baced362be5e3a9f63d7"
+}

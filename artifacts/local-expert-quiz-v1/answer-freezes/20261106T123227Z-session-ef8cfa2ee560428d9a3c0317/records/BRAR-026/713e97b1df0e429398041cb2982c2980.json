@@ -1,0 +1,36 @@
+{
+  "parent_id": null,
+  "decision": "draft",
+  "revision_reason": "",
+  "assessment": {
+    "quality": "suitable",
+    "assessability": "assessable",
+    "uncertainty_reasons": [
+      "Not yet assessed"
+    ],
+    "comments": "",
+    "teeth": [],
+    "cej_rule_confirmed": false,
+    "quiz_answers": {
+      "bone_loss_percent": "0"
+    }
+  },
+  "schema_version": 2,
+  "record_id": "713e97b1df0e429398041cb2982c2980",
+  "study_id": "local-historical-pilot-v1",
+  "session_id": "session-ef8cfa2ee560428d9a3c0317",
+  "case_id": "BRAR-026",
+  "dataset_category": "brar",
+  "source_image_code": "BRAR-026",
+  "source_sha256": "9f3ff1fa31973e9e120e4e23a3de023fba0ee094edbe1e79533e4964771d2582",
+  "created_by": "remote-expert-01",
+  "expert_name": "Dr. Bong Apurado",
+  "identity_status": "VERIFIED",
+  "created_at": "2026-11-06T11:37:09.930259+00:00",
+  "version": 1,
+  "blind": true,
+  "historical_image_review": true,
+  "patient_independence": "UNVERIFIED",
+  "clinical_validation": false,
+  "brar_measurement_protocol": "For BRAR, scan the full panoramic image and identify one radiographically worst assessable tooth surface. Record the expert-measured bone loss at that site and calculate BRAR from that percentage and age. This is an image-level comparison only: the current BRAR model does not produce per-tooth landmarks. An optional second candidate site is an adjudication note only and is not a second measurement or scoring input."
+}

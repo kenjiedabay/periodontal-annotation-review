@@ -1,0 +1,42 @@
+[
+  {
+    "record_id": "Image177:object-2",
+    "dataset_index": 157,
+    "class_id": 2
+  },
+  {
+    "record_id": "Image209:object-2",
+    "dataset_index": 223,
+    "class_id": 0
+  },
+  {
+    "record_id": "Image128:object-2",
+    "dataset_index": 59,
+    "class_id": 1
+  },
+  {
+    "record_id": "Image93:object-1",
+    "dataset_index": 398,
+    "class_id": 2
+  },
+  {
+    "record_id": "Image141:object-3",
+    "dataset_index": 89,
+    "class_id": 0
+  },
+  {
+    "record_id": "Image159:object-2",
+    "dataset_index": 114,
+    "class_id": 1
+  },
+  {
+    "record_id": "Image148:object-4",
+    "dataset_index": 102,
+    "class_id": 1
+  },
+  {
+    "record_id": "Image103:object-1",
+    "dataset_index": 13,
+    "class_id": 0
+  }
+]

@@ -3,7 +3,7 @@
 The audit never writes below ``dataset_root`` or ``training_images_dir``.  All
 generated files are written to an explicitly separate report directory.
 """
-
+#audit_denpar_stage2a.py
 from __future__ import annotations
 
 import argparse

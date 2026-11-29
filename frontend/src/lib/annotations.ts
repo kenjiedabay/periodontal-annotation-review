@@ -24,6 +24,22 @@ export async function getUnifiedModelReview(imageId: string, file: File, signal?
   return response.json();
 }
 
+export async function getSyntheticProgression(payload: {
+  baseline_rbl_percent: number;
+  scenario: 'stable' | 'slow_change' | 'faster_change';
+  baseline_validation: 'reviewed_for_simulation';
+}): Promise<import('../types').SyntheticProgressionResponse> {
+  const response = await fetch(`${API_URL}/analysis/synthetic-progression`, {
+    method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(payload),
+  });
+  if (!response.ok) {
+    let detail = `Synthetic trajectory failed (${response.status}).`;
+    try { detail = (await response.json()).detail || detail; } catch { /* Keep fallback. */ }
+    throw new Error(detail);
+  }
+  return response.json();
+}
+
 export async function saveAnnotation(payload: AnnotationPayload): Promise<AnnotationPayload & { saved_at?: string }> {
   const response = await fetch(`${API_URL}/annotations`, {
     method: 'POST',

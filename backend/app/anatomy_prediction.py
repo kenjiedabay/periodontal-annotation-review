@@ -12,6 +12,7 @@ import numpy as np
 from PIL import Image
 import torch
 from torch import nn
+from app.perio_kpt_landmarks.model import PerioLandmarkNet
 
 ROOT = Path(__file__).resolve().parents[2]
 
@@ -50,12 +51,30 @@ def _peaks(probability: np.ndarray, threshold: float, limit: int) -> list[tuple[
     return sorted(result, key=lambda row: row[2], reverse=True)[:limit]
 
 
+def _thin_bone_line(mask: np.ndarray) -> np.ndarray:
+    """Convert a thresholded prediction region into a thin display centerline."""
+    binary = (mask > 0).astype(np.uint8)
+    count, labels, stats, _ = cv2.connectedComponentsWithStats(binary, 8)
+    cleaned = np.zeros_like(binary)
+    for label in range(1, count):
+        if stats[label, cv2.CC_STAT_AREA] >= 4:
+            cleaned[labels == label] = 1
+    skeleton = np.zeros_like(cleaned)
+    element = cv2.getStructuringElement(cv2.MORPH_CROSS, (3, 3))
+    working = cleaned
+    while cv2.countNonZero(working):
+        opened = cv2.morphologyEx(working, cv2.MORPH_OPEN, element)
+        skeleton = cv2.bitwise_or(skeleton, cv2.subtract(working, opened))
+        working = cv2.erode(working, element)
+    return skeleton
+
+
 class AnatomyPredictionService:
     def __init__(self):
         self.lock = threading.Lock()
         self.loaded = False
         self.error: str | None = None
-        self.bone: SmallUNet | None = None
+        self.bone: nn.Module | None = None
         self.landmarks: SmallUNet | None = None
         self.bone_config: dict[str, Any] = {}
         self.landmark_config: dict[str, Any] = {}
@@ -64,9 +83,9 @@ class AnatomyPredictionService:
         if self.loaded or self.error:
             return
         try:
-            bone_checkpoint = torch.load(ROOT / 'models/bone_line_unet_256/best.pt', map_location='cpu', weights_only=True)
+            bone_checkpoint = torch.load(ROOT / 'models/bone_line_resnet18_unet_384_v3_pilot_retry3/best.pt', map_location='cpu', weights_only=True)
             landmark_checkpoint = torch.load(ROOT / 'models/denpar_cej_apex_heatmap_balanced_256/best.pt', map_location='cpu', weights_only=True)
-            self.bone = SmallUNet(1).eval()
+            self.bone = (PerioLandmarkNet(1) if bone_checkpoint.get('architecture') == 'resnet18_unet' else SmallUNet(1)).eval()
             self.landmarks = SmallUNet(2).eval()
             self.bone.load_state_dict(bone_checkpoint['state_dict'], strict=True)
             self.landmarks.load_state_dict(landmark_checkpoint['state_dict'], strict=True)
@@ -85,13 +104,32 @@ class AnatomyPredictionService:
             height, width = gray.shape[:2]
 
             bone_size = int(self.bone_config['size'])
-            bone_input = cv2.resize(gray, (bone_size, bone_size), interpolation=cv2.INTER_LINEAR).astype(np.float32) / 255.0
+            if str(self.bone_config.get('preprocessing', '')).endswith('letterbox'):
+                bone_scale = min(bone_size / width, bone_size / height)
+                bone_width, bone_height = round(width * bone_scale), round(height * bone_scale)
+                bone_left, bone_top = (bone_size-bone_width)//2, (bone_size-bone_height)//2
+                bone_canvas = np.zeros((bone_size, bone_size), dtype=np.uint8)
+                bone_resized = cv2.resize(gray, (bone_width, bone_height), interpolation=cv2.INTER_LINEAR)
+                if self.bone_config.get('preprocessing') == 'clahe_letterbox':
+                    bone_resized = cv2.createCLAHE(2.0, (8, 8)).apply(bone_resized)
+                bone_canvas[bone_top:bone_top+bone_height, bone_left:bone_left+bone_width] = bone_resized
+                bone_input = bone_canvas.astype(np.float32) / 255.0
+            else:
+                bone_width = bone_height = bone_size; bone_left = bone_top = 0
+                bone_input = cv2.resize(gray, (bone_size, bone_size), interpolation=cv2.INTER_LINEAR).astype(np.float32) / 255.0
             with torch.no_grad():
-                bone_probability = self.bone(torch.from_numpy(bone_input[None, None])).sigmoid()[0, 0].numpy()
-            bone_mask = (bone_probability >= float(self.bone_config['threshold'])).astype(np.uint8) * 255
-            bone_mask = cv2.resize(bone_mask, (width, height), interpolation=cv2.INTER_NEAREST)
+                bone_tensor = torch.from_numpy(bone_input[None, None])
+                if self.bone_config.get('architecture') == 'resnet18_unet':
+                    bone_tensor = bone_tensor.repeat(1, 3, 1, 1)
+                bone_probability = self.bone(bone_tensor).sigmoid()[0, 0].numpy()
+            bone_mask = (bone_probability >= float(self.bone_config['threshold'])).astype(np.uint8)
+            bone_line = _thin_bone_line(bone_mask)
+            bone_line = bone_line[bone_top:bone_top+bone_height, bone_left:bone_left+bone_width]
+            bone_line = cv2.resize(bone_line, (width, height), interpolation=cv2.INTER_NEAREST)
+            # Keep the line visible after scaling without recreating a filled mask.
+            bone_line = cv2.dilate(bone_line, np.ones((3, 3), np.uint8), iterations=1)
             rgba = np.zeros((height, width, 4), dtype=np.uint8)
-            rgba[bone_mask > 0] = (255, 176, 32, 210)
+            rgba[bone_line > 0] = (255, 176, 32, 235)
             ok, encoded = cv2.imencode('.png', rgba)
             if not ok:
                 raise RuntimeError('Could not encode bone-line overlay')
@@ -116,9 +154,10 @@ class AnatomyPredictionService:
             return {
                 'model_status': 'available', 'image_id': image_id, 'width': width, 'height': height,
                 'bone_overlay_url': 'data:image/png;base64,' + base64.b64encode(encoded.tobytes()).decode('ascii'),
+                'bone_overlay_style': 'thin_centerline_from_thresholded_prediction',
                 'bone_threshold': float(self.bone_config['threshold']),
                 'landmark_threshold': threshold, 'points': dict(groups),
-                'model_versions': {'bone_level': f"bone_line_unet_256_epoch_{self.bone_config['epoch']}",
+                'model_versions': {'bone_level': f"bone_line_resnet18_unet_384_v3_epoch_{self.bone_config['epoch']}",
                                    'key_points': f"cej_apex_heatmap_256_epoch_{self.landmark_config['epoch']}"},
                 'scope': 'image-level predictions without confirmed tooth or surface correspondence',
             }

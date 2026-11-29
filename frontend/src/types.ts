@@ -32,11 +32,32 @@ export interface PerioKptPreviewResponse {
   detector_status: 'available' | 'unavailable';
   detector_version: string;
   landmark_model_version: string;
+  landmark_postprocess_version?: string;
+  landmark_confidence_thresholds?: Record<string,number>;
+  rbl_model_status: 'available' | 'unavailable';
+  rbl_model_version: string;
+  rbl_model_error?: string;
   model_error?: string;
   width: number;
   height: number;
   disclaimer: string;
   limitations: string[];
+  overall_rbl: {
+    status: 'acceptable'|'uncertain'|'not_assessable';
+    overall_rbl_percent: number|null;
+    category: string|null;
+    best_guess_category: string|null;
+    uncertainty_interval_percent?: [number,number];
+    included_surface_count: number;
+    possible_surface_count: number;
+    highest_surface?: {instance_id:number;surface:'mesial'|'distal';rbl_percent:number};
+    aggregation?: string;
+    scope?: string;
+    wording?: string;
+    recommendation?: string;
+    reason?: string;
+    clinical_periodontitis_stage:null;
+  };
   instances: Array<{
     instance_id: number;
     detector_confidence?: number;
@@ -44,8 +65,10 @@ export interface PerioKptPreviewResponse {
     expanded_bbox: [number, number, number, number] | null;
     root_class: 'unknown';
     error?: string;
-    landmarks: Array<{type:string;x:number;y:number;confidence:number;confidence_status:'acceptable'|'uncertain'}>;
+    landmarks: Array<{type:string;x?:number;y?:number;confidence:number;confidence_threshold?:number;confidence_status:'acceptable'|'uncertain';withheld_reason?:string|null}>;
     measurements: Record<'mesial'|'distal', {status:string;reason:string;preliminary_rbl_range_percent?:[number,number];surface_root_percent?:number;central_root_percent?:number}>;
+    direct_rbl: Record<'mesial'|'distal', {status:'acceptable'|'uncertain'|'unavailable';reason?:string;rbl_percent?:number;category?:string|null;best_guess_category?:string;uncertainty_interval_percent?:[number,number];root_class_range_percent?:[number,number];wording?:string;recommendation?:string;clinical_stage?:null;experimental?:boolean}>;
+    radiographic_periodontal_guess: {status:'experimental_guess'|'not_assessable';category:string|null;highest_estimated_surface?:'mesial'|'distal';highest_rbl_percent?:number;reliability?:'acceptable'|'uncertain';wording?:string;recommendation?:string;reason?:string;clinical_periodontitis_stage:null};
   }>;
 }
 
@@ -61,6 +84,65 @@ export interface UnifiedModelReviewResponse {
   connected_perio_kpt:PerioKptPreviewResponse; full_image_anatomy:FullImageAnatomyResponse;
   separation:{datasets_merged:false;checkpoints_modified:false;expert_annotations_are_model_outputs:false};
   disclaimer:string;
+}
+
+export interface SyntheticProgressionResponse {
+  status: 'SIMULATED';
+  model_status: 'SYNTHETIC_DEMONSTRATION_ONLY';
+  scenario: 'stable' | 'slow_change' | 'faster_change';
+  horizon_months: 60;
+  simulated_rbl_percent_at_horizon: number;
+  simulated_change_percentage_points: number;
+  clinical_progression_prediction: string;
+  disclaimer: string;
+  trajectory: Array<{ time_months: number; simulated_rbl_percent: number; status: string }>;
+}
+
+export interface GingivitisPreviewResponse {
+  image_id: string;
+  task: 'gingivitis_intraoral_photo_screening';
+  model_status: 'available' | 'unavailable';
+  model_error?: string;
+  model_version: string;
+  confidence_threshold: number;
+  width: number;
+  height: number;
+  expected_input: string;
+  device?: string;
+  model_variant?: string | null;
+  fallback_reason?: string | null;
+  grade_confidence_threshold?: number;
+  grade_threshold_status?: string;
+  detections: Array<{
+    detection_id: number;
+    bbox: [number, number, number, number];
+    class_id: number | null;
+    label: 'MGI0' | 'MGI1' | 'MGI2' | 'MGI3' | 'MGI4' | null;
+    category: string;
+    confidence: number;
+    grade_status?: 'available' | 'uncertain' | 'legacy_joint_score';
+    candidate_class_id?: number;
+    candidate_label?: 'MGI0' | 'MGI1' | 'MGI2' | 'MGI3' | 'MGI4';
+    region_confidence?: number;
+    grade_confidence?: number;
+    grade_probabilities?: Partial<Record<'MGI0'|'MGI1'|'MGI2'|'MGI3'|'MGI4',number>>;
+  }>;
+  summary?: { detection_count: number; graded_detection_count?: number; uncertain_grade_count?: number; highest_visible_mgi: string | null; highest_visible_category: string | null };
+  screening_wording?: string;
+  recommendation?: string;
+  limitations?: string[];
+}
+
+export interface GingivitisGradcamResponse {
+  status: 'available' | 'unavailable';
+  detection_id: number;
+  reason?: string;
+  overlay_url?: string;
+  scope?: string;
+  target_label?: 'MGI0'|'MGI1'|'MGI2'|'MGI3'|'MGI4';
+  region_confidence?: number;
+  grade_confidence?: number;
+  bbox?: [number,number,number,number];
 }
 
 export type LandmarkKey = 'cej' | 'bone' | 'apex';

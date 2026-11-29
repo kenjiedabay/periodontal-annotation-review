@@ -1,0 +1,33 @@
+{
+  "parent_id": null,
+  "decision": "submitted",
+  "revision_reason": "",
+  "assessment": {
+    "quality": "unusable",
+    "assessability": "not_assessable",
+    "uncertainty_reasons": [
+      "Technical dry run only; no clinical assessment was performed."
+    ],
+    "comments": "Synthetic pre-session technical dry run. Do not use as clinical data, reference labels, or timing evidence.",
+    "teeth": [],
+    "cej_rule_confirmed": false,
+    "quiz_answers": {}
+  },
+  "schema_version": 2,
+  "record_id": "347cdd4711974621b2cfb34e44f12082",
+  "study_id": "local-historical-pilot-v1",
+  "session_id": "session-04ce444a7317ca2ee783b430",
+  "case_id": "pilot-fb73439cbc8e79c78008",
+  "dataset_category": "perio_kpt",
+  "source_image_code": "Image84",
+  "source_sha256": "8ff6411c2328d70fbbb7c30d350954220869981cdda1a81f88ce790525fe2f8f",
+  "created_by": "technical-dry-run-20261104",
+  "expert_name": "Pre-session technical dry run 2026-11-04",
+  "identity_status": "SELF-REPORTED / UNVERIFIED",
+  "created_at": "2026-11-04T03:03:26.565243+00:00",
+  "version": 1,
+  "blind": true,
+  "historical_image_review": true,
+  "patient_independence": "UNVERIFIED",
+  "clinical_validation": false
+}

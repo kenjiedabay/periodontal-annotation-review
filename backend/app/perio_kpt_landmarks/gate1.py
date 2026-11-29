@@ -1,7 +1,7 @@
 """Gate 1: CPU-only Perio-KPT audit and deterministic preparation evidence."""
 
 from __future__ import annotations
-
+#perio_kpt_landmarks/gate1.py
 import argparse
 from collections import Counter
 from datetime import datetime, timezone

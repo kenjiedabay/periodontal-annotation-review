@@ -1,5 +1,5 @@
 """Frozen interpretation of the supplied Perio-KPT standard-box labels."""
-
+#schema.py
 from __future__ import annotations
 
 SCHEMA_VERSION = "perio-kpt-standard-box-v1"

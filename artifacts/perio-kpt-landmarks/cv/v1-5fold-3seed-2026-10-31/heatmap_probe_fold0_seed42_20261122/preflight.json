@@ -1,0 +1,111 @@
+{
+  "scope": "fold 0 seed 42; validation plus equal-size augmentation-off training sample; no training; no holdout",
+  "checkpoint": "C:\\Users\\ADMIN\\Downloads\\periodontal-annotation-review\\artifacts\\perio-kpt-landmarks\\cv\\v1-5fold-3seed-2026-10-31\\fold0_seed42\\best.pt",
+  "preflight": {
+    "label_audit": {
+      "train": {
+        "objects": 106,
+        "visible_key_landmarks": {
+          "CEJ-m": 104,
+          "CEJ-d": 106,
+          "BL-m": 106,
+          "BL-d": 105
+        },
+        "key_landmarks_outside_valid_content": []
+      },
+      "validation": {
+        "objects": 106,
+        "visible_key_landmarks": {
+          "CEJ-m": 105,
+          "CEJ-d": 106,
+          "BL-m": 106,
+          "BL-d": 105
+        },
+        "key_landmarks_outside_valid_content": []
+      }
+    },
+    "mean_shape_baseline": {
+      "definition": "per-landmark mean crop coordinate from sampled augmentation-off training objects",
+      "mean_points_xy": {
+        "CEJ-m": [
+          126.29082679748535,
+          116.33977666267982
+        ],
+        "CEJ-d": [
+          129.42531513717938,
+          114.24452742090764
+        ],
+        "BL-m": [
+          125.63948005100467,
+          122.25846094455359
+        ],
+        "BL-d": [
+          128.80562359037853,
+          121.13170491173153
+        ]
+      },
+      "validation_nme_root": {
+        "CEJ-m": {
+          "n": 104,
+          "mean": 0.3968094072907435,
+          "median": 0.415437611007238,
+          "p95": 0.6305206986177219
+        },
+        "CEJ-d": {
+          "n": 105,
+          "mean": 0.35439997342501417,
+          "median": 0.3517899330687806,
+          "p95": 0.5942911965817097
+        },
+        "BL-m": {
+          "n": 105,
+          "mean": 0.3025471088289464,
+          "median": 0.2882902781609478,
+          "p95": 0.4997878327156894
+        },
+        "BL-d": {
+          "n": 104,
+          "mean": 0.27881955347781057,
+          "median": 0.2604021954163048,
+          "p95": 0.46525372873423465
+        }
+      }
+    },
+    "predicted_vs_true_width_saved_validation": {
+      "CEJ": {
+        "n": 105,
+        "true_width_px": {
+          "n": 105,
+          "mean": 64.6185366184356,
+          "median": 55.58195338310189,
+          "p95": 101.85047375004842
+        },
+        "predicted_width_px": {
+          "n": 105,
+          "mean": 0.476750769865582,
+          "median": 0.0,
+          "p95": 1.0
+        },
+        "predicted_on_true_slope": -0.011470539759649444,
+        "pearson_r": -0.0845493010151201
+      },
+      "BL": {
+        "n": 105,
+        "true_width_px": {
+          "n": 105,
+          "mean": 63.77478663579716,
+          "median": 55.40602339318278,
+          "p95": 100.91914450607354
+        },
+        "predicted_width_px": {
+          "n": 105,
+          "mean": 1.3118346574452946,
+          "median": 0.0,
+          "p95": 1.0
+        },
+        "predicted_on_true_slope": 0.0012704684518465748,
+        "pearson_r": 0.0031939508200825428
+      }
+    }
+  }
+}

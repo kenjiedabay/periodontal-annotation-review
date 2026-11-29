@@ -1,0 +1,25 @@
+{
+  "scope": "Validation ground-truth MGI crops only; selective grade-confidence analysis",
+  "test_split_used": false,
+  "classifier_checkpoint": "classifier_best.pt",
+  "classifier_checkpoint_sha256": "7b40908271357986ca6b4d46c35c99613667de8358bf3e51aa3662f377f4572e",
+  "confidence_definition": "categorical softmax probability assigned to the dual-head classifier's decoded grade",
+  "validation_crops": 2160,
+  "selected_provisional_threshold": 0.5,
+  "selection_status": "provisional_validation_facing_not_clinically_calibrated",
+  "threshold_sweep": [
+    {"threshold": 0.0, "accepted": 2160, "coverage": 1.0, "accepted_accuracy": 0.449074, "accepted_within_one": 0.899074, "accepted_mae": 0.655093},
+    {"threshold": 0.3, "accepted": 1534, "coverage": 0.710185, "accepted_accuracy": 0.485007, "accepted_within_one": 0.914602, "accepted_mae": 0.601695},
+    {"threshold": 0.4, "accepted": 702, "coverage": 0.325, "accepted_accuracy": 0.548433, "accepted_within_one": 0.920228, "accepted_mae": 0.534188},
+    {"threshold": 0.5, "accepted": 289, "coverage": 0.133796, "accepted_accuracy": 0.629758, "accepted_within_one": 0.910035, "accepted_mae": 0.467128},
+    {"threshold": 0.6, "accepted": 179, "coverage": 0.08287, "accepted_accuracy": 0.631285, "accepted_within_one": 0.893855, "accepted_mae": 0.486034},
+    {"threshold": 0.7, "accepted": 130, "coverage": 0.060185, "accepted_accuracy": 0.7, "accepted_within_one": 0.930769, "accepted_mae": 0.376923},
+    {"threshold": 0.8, "accepted": 81, "coverage": 0.0375, "accepted_accuracy": 0.802469, "accepted_within_one": 0.938272, "accepted_mae": 0.271605}
+  ],
+  "limitations": [
+    "Coverage and accepted accuracy are measured on ground-truth Validation crops, not predicted detector crops.",
+    "The threshold was not evaluated on Test and is not clinically calibrated.",
+    "Abstention improves selective accuracy by withholding most grades; it does not improve the underlying classifier.",
+    "Patient independence is unverified."
+  ]
+}

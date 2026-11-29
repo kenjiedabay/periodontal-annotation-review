@@ -1,0 +1,158 @@
+{
+  "privacy_safe": true,
+  "records": [
+    {
+      "objective": "Project-local images",
+      "status": "SUPPORTED",
+      "evidence": {
+        "files": 650,
+        "extensions": {
+          ".png": 650
+        },
+        "decoded": 650,
+        "decode_failures": 0,
+        "failure_keys": [],
+        "dimensions": {
+          "1024x1024": 650
+        },
+        "modes": {
+          "L": 650
+        },
+        "exact_duplicate_groups": 5,
+        "exact_duplicate_file_count": 10,
+        "hash_method": "SHA-256 of original file bytes; duplicates do not establish patient identity",
+        "image_count": 650,
+        "annotation_files": 2,
+        "record_status_counts": {
+          "missing": 650
+        },
+        "malformed_annotation_count": 0,
+        "image_id_mismatch_count": 0,
+        "orphan_annotation_count": 2,
+        "disease_label_distribution": {},
+        "severity_distribution": {},
+        "expert_validated_count": 0,
+        "privacy_safe_failure_keys": [],
+        "semantics": "Project-local annotation schema; expert validation is counted only when explicitly true.",
+        "path": "datasets/prepared/project_dataset/processed"
+      }
+    },
+    {
+      "objective": "Expert-validated periodontal disease classification labels",
+      "status": "BLOCKED",
+      "evidence": {
+        "expert_validated_count": 0,
+        "disease_label_distribution": {}
+      }
+    },
+    {
+      "objective": "Expert-validated periodontal-region masks",
+      "status": "BLOCKED",
+      "evidence": "No explicit expert-reviewed periodontal lesion/region mask source verified."
+    },
+    {
+      "objective": "Tooth masks/localization annotations",
+      "status": "PARTIAL",
+      "evidence": {
+        "denpar_partition_images": 350,
+        "tooth_mask_component_files": 4401,
+        "semantic_boundary": "tooth structure, not disease localization"
+      }
+    },
+    {
+      "objective": "Bone-line/structural annotations",
+      "status": "PARTIAL",
+      "evidence": {
+        "component_files": 1003,
+        "semantic_boundary": "structural bone-line target, not periodontal lesion label"
+      }
+    },
+    {
+      "objective": "Landmark/CEJ/apex annotations",
+      "status": "PARTIAL",
+      "evidence": {
+        "component_files": 1000,
+        "semantic_boundary": "anatomical landmarks, not disease label"
+      }
+    },
+    {
+      "objective": "BRAR bone-resorption classification labels and metadata",
+      "status": "SUPPORTED",
+      "evidence": {
+        "metadata_rows": 988,
+        "level_distribution": {
+          "1": 170,
+          "2": 560,
+          "3": 258
+        },
+        "semantics": "Patient-level panoramic bone-resorption grading; not localized periodontal disease classification."
+      }
+    },
+    {
+      "objective": "Verified periodontal clinical variables paired with images",
+      "status": "BLOCKED",
+      "evidence": {
+        "verified_periodontal_fields": [],
+        "available_non_periodontal_brar_fields": [
+          "age",
+          "bone resorption",
+          "bone resorption age",
+          "file name",
+          "functional tooth logarithm",
+          "gender",
+          "implant",
+          "level",
+          "number of missing teeth",
+          "residual root"
+        ],
+        "paired_to_project_local_images": false,
+        "status": "BLOCKED",
+        "reason": "No documented periodontal clinical-variable table paired to the project-local radiographs and disease labels was found."
+      }
+    },
+    {
+      "objective": "Patient/case-level split independence",
+      "status": "PARTIAL",
+      "evidence": {
+        "manifests_found": [
+          "artifacts/denpar-leakage-remediation-v1/denpar_clean_train_manifest.json",
+          "artifacts/denpar-leakage-remediation-v1/denpar_clean_validation_manifest.json",
+          "artifacts/denpar-leakage-remediation-v1/denpar_clean_historical_test_manifest.json"
+        ],
+        "group_overlap_counts": {
+          "train_vs_validation": 0,
+          "test_vs_train": 0,
+          "test_vs_validation": 0
+        },
+        "pixel_hash_overlap_counts": {
+          "train_vs_validation": 0,
+          "test_vs_train": 0,
+          "test_vs_validation": 0
+        },
+        "status": "PARTIAL",
+        "grouping_basis": "reported by manifest; independent patient identity is not inferred"
+      }
+    },
+    {
+      "objective": "Valid longitudinal cases and time intervals",
+      "status": "BLOCKED",
+      "evidence": {
+        "candidate_manifest_count": 0,
+        "candidate_manifests": [],
+        "verified_eligible_pairs": 0,
+        "status": "BLOCKED",
+        "reason": "No manifest was verified with same-case identity, same-site correspondence, ordered visits, interval, and follow-up target."
+      }
+    },
+    {
+      "objective": "Valid progression target/outcome",
+      "status": "BLOCKED",
+      "evidence": "No verified follow-up outcome/target was found."
+    },
+    {
+      "objective": "Progression prediction may be trained and tested",
+      "status": "BLOCKED",
+      "evidence": "Training gate remains closed until longitudinal eligibility is established."
+    }
+  ]
+}

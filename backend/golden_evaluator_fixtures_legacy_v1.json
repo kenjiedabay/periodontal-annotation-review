@@ -1,0 +1,1064 @@
+{
+ "fixture_id": "perio-kpt-golden-evaluator-legacy-v1",
+ "fixture_version": "0.3.0-DRAFT",
+ "status": "DRAFT_PENDING_INDEPENDENT_REVIEW",
+ "specification": "legacy_evaluator_v1",
+ "purpose": "Pin the definitions that produced the historical CV artifacts so the 41.15 vs 41.29 reconciliation is a reproducibility check. This does not claim these definitions are clinically correct. Projected RBL, stricter gates and per-surface NME belong to a separate candidate_evaluator_v2 series, which is not comparable.",
+ "provenance_rules": [
+  "Expected values are hand-derived from the written definitions below, never produced by running the evaluator.",
+  "No evaluator hash appears here; record it in generated reports.",
+  "All coordinates are synthetic crop-space pixels. No patient data."
+ ],
+ "definitions_proposed_for_review": {
+  "rbl_numerator": "Euclidean distance CEJ to BL (not projection)",
+  "projection_gate_upper": 1.25,
+  "min_root_length_px": 5.0,
+  "nme_normalization": "Euclidean landmark error / mean of the available root lengths in the object; a root is available only if both its CEJ and RL are available",
+  "pck_thresholds": [
+   0.1,
+   0.2
+  ],
+  "status_vocabulary": [
+   "assessable",
+   "not_assessable (with a reason)"
+  ]
+ },
+ "tolerance_abs": {
+  "nme": 1e-09,
+  "rbl_pct": 0.0001
+ },
+ "source_of_definitions": [
+  "backend/app/perio_kpt_landmarks/geometry.py line 91",
+  "backend/train_perio_kpt_cv.py line 130 (duplicated implementation: both must agree)"
+ ],
+ "nme_cases": [
+  {
+   "id": "NME-L1",
+   "class_id": 1,
+   "description": "Unequal roots: discriminates per-surface vs object-mean normalization",
+   "gt": {
+    "CEJ-m": [
+     100,
+     50
+    ],
+    "BL-m": [
+     100,
+     100
+    ],
+    "RL-m": [
+     100,
+     150
+    ],
+    "CEJ-d": [
+     200,
+     50
+    ],
+    "BL-d": [
+     200,
+     75
+    ],
+    "RL-d": [
+     200,
+     100
+    ],
+    "RL-c": null
+   },
+   "pred": {
+    "CEJ-m": [
+     100,
+     50
+    ],
+    "BL-m": [
+     103,
+     104
+    ],
+    "RL-m": [
+     100,
+     150
+    ],
+    "CEJ-d": [
+     200,
+     50
+    ],
+    "BL-d": [
+     200,
+     75
+    ],
+    "RL-d": [
+     200,
+     100
+    ],
+    "RL-c": null
+   },
+   "expected": {
+    "root_lengths": {
+     "m": 100.0,
+     "d": 50.0
+    },
+    "mean_root_length": 75.0,
+    "nme_by_landmark": {
+     "BL-m": 0.066666666667
+    },
+    "pck_hit": {
+     "BL-m": {
+      "0.10": true,
+      "0.20": true
+     }
+    }
+   },
+   "derivation": "Mesial root 100, distal root 50, mean 75. BL-m offset (3,4) gives error 5. NME = 5/75 = 0.0667. Per-surface normalization would give 0.05 or 0.10."
+  },
+  {
+   "id": "NME-L2",
+   "class_id": 1,
+   "description": "Only one root available: mean uses that root alone",
+   "gt": {
+    "CEJ-m": [
+     100,
+     50
+    ],
+    "BL-m": [
+     100,
+     100
+    ],
+    "RL-m": [
+     100,
+     150
+    ],
+    "CEJ-d": [
+     200,
+     50
+    ],
+    "BL-d": [
+     200,
+     75
+    ],
+    "RL-d": null,
+    "RL-c": null
+   },
+   "pred": {
+    "CEJ-m": [
+     100,
+     50
+    ],
+    "BL-m": [
+     103,
+     104
+    ],
+    "RL-m": [
+     100,
+     150
+    ],
+    "CEJ-d": [
+     200,
+     50
+    ],
+    "BL-d": [
+     200,
+     75
+    ],
+    "RL-d": null,
+    "RL-c": null
+   },
+   "expected": {
+    "root_lengths": {
+     "m": 100.0
+    },
+    "mean_root_length": 100.0,
+    "nme_by_landmark": {
+     "BL-m": 0.05
+    },
+    "pck_hit": {
+     "BL-m": {
+      "0.10": true,
+      "0.20": true
+     }
+    }
+   },
+   "derivation": "RL-d unavailable, so the distal root is unavailable. Mean root = 100. Error 5 gives NME 0.05."
+  },
+  {
+   "id": "NME-L3",
+   "class_id": 1,
+   "description": "Hit at 0.20, miss at 0.10, away from boundaries",
+   "gt": {
+    "CEJ-m": [
+     100,
+     50
+    ],
+    "BL-m": [
+     100,
+     100
+    ],
+    "RL-m": [
+     100,
+     150
+    ],
+    "CEJ-d": [
+     200,
+     50
+    ],
+    "BL-d": [
+     200,
+     75
+    ],
+    "RL-d": [
+     200,
+     100
+    ],
+    "RL-c": null
+   },
+   "pred": {
+    "CEJ-m": [
+     100,
+     50
+    ],
+    "BL-m": [
+     100,
+     112
+    ],
+    "RL-m": [
+     100,
+     150
+    ],
+    "CEJ-d": [
+     200,
+     50
+    ],
+    "BL-d": [
+     200,
+     75
+    ],
+    "RL-d": [
+     200,
+     100
+    ],
+    "RL-c": null
+   },
+   "expected": {
+    "mean_root_length": 75.0,
+    "nme_by_landmark": {
+     "BL-m": 0.16
+    },
+    "pck_hit": {
+     "BL-m": {
+      "0.10": false,
+      "0.20": true
+     }
+    }
+   },
+   "derivation": "Error 12. NME = 12/75 = 0.16. Above 0.10, below 0.20."
+  },
+  {
+   "id": "NME-L4",
+   "class_id": 1,
+   "description": "NME exactly 0.10: PCK is inclusive (<=)",
+   "gt": {
+    "CEJ-m": [
+     100,
+     50
+    ],
+    "BL-m": [
+     100,
+     100
+    ],
+    "RL-m": [
+     100,
+     150
+    ],
+    "CEJ-d": [
+     200,
+     50
+    ],
+    "BL-d": [
+     200,
+     75
+    ],
+    "RL-d": [
+     200,
+     100
+    ],
+    "RL-c": null
+   },
+   "pred": {
+    "CEJ-m": [
+     100,
+     50
+    ],
+    "BL-m": [
+     104.5,
+     106
+    ],
+    "RL-m": [
+     100,
+     150
+    ],
+    "CEJ-d": [
+     200,
+     50
+    ],
+    "BL-d": [
+     200,
+     75
+    ],
+    "RL-d": [
+     200,
+     100
+    ],
+    "RL-c": null
+   },
+   "expected": {
+    "mean_root_length": 75.0,
+    "nme_by_landmark": {
+     "BL-m": 0.1
+    },
+    "pck_hit": {
+     "BL-m": {
+      "0.10": true,
+      "0.20": true
+     }
+    }
+   },
+   "derivation": "Offset (4.5,6): sqrt(20.25+36)=sqrt(56.25)=7.5 exactly. NME = 7.5/75 = 0.10. Inclusive, so a hit at 0.10. If this fails by one ulp (e.g. float32 coordinates), record it as a finding, not a fixture error."
+  },
+  {
+   "id": "NME-L5",
+   "class_id": 1,
+   "description": "NME exactly 0.20: PCK is inclusive (<=)",
+   "gt": {
+    "CEJ-m": [
+     100,
+     50
+    ],
+    "BL-m": [
+     100,
+     100
+    ],
+    "RL-m": [
+     100,
+     150
+    ],
+    "CEJ-d": [
+     200,
+     50
+    ],
+    "BL-d": [
+     200,
+     75
+    ],
+    "RL-d": [
+     200,
+     100
+    ],
+    "RL-c": null
+   },
+   "pred": {
+    "CEJ-m": [
+     100,
+     50
+    ],
+    "BL-m": [
+     109,
+     112
+    ],
+    "RL-m": [
+     100,
+     150
+    ],
+    "CEJ-d": [
+     200,
+     50
+    ],
+    "BL-d": [
+     200,
+     75
+    ],
+    "RL-d": [
+     200,
+     100
+    ],
+    "RL-c": null
+   },
+   "expected": {
+    "mean_root_length": 75.0,
+    "nme_by_landmark": {
+     "BL-m": 0.2
+    },
+    "pck_hit": {
+     "BL-m": {
+      "0.10": false,
+      "0.20": true
+     }
+    }
+   },
+   "derivation": "Offset (9,12) gives error 15 exactly. NME = 15/75 = 0.20. Miss at 0.10, inclusive hit at 0.20."
+  },
+  {
+   "id": "NME-C0-1",
+   "class_id": 0,
+   "description": "Class 0 uses the central root RL-c for both surfaces",
+   "gt": {
+    "CEJ-m": [
+     100,
+     50
+    ],
+    "BL-m": [
+     100,
+     100
+    ],
+    "RL-m": null,
+    "CEJ-d": [
+     130,
+     110
+    ],
+    "BL-d": [
+     115,
+     130
+    ],
+    "RL-d": null,
+    "RL-c": [
+     100,
+     150
+    ]
+   },
+   "pred": {
+    "CEJ-m": [
+     100,
+     50
+    ],
+    "BL-m": [
+     103,
+     104
+    ],
+    "RL-m": null,
+    "CEJ-d": [
+     130,
+     110
+    ],
+    "BL-d": [
+     115,
+     130
+    ],
+    "RL-d": null,
+    "RL-c": [
+     100,
+     150
+    ]
+   },
+   "expected": {
+    "root_lengths": {
+     "m": 100.0,
+     "d": 50.0
+    },
+    "mean_root_length": 75.0,
+    "nme_by_landmark": {
+     "BL-m": 0.066666666667
+    },
+    "pck_hit": {
+     "BL-m": {
+      "0.10": true,
+      "0.20": true
+     }
+    }
+   },
+   "derivation": "RL-c = (100,150). Mesial: |(100,50)-(100,150)| = 100. Distal: |(130,110)-(100,150)| = |(30,-40)| = 50. Mean 75. Error 5 gives 5/75 = 0.0667."
+  }
+ ],
+ "rbl_cases": [
+  {
+   "id": "RBL-L1",
+   "class_id": 1,
+   "description": "Vertical root, bone on axis",
+   "points": {
+    "CEJ-m": [
+     100,
+     50
+    ],
+    "BL-m": [
+     100,
+     80
+    ],
+    "RL-m": [
+     100,
+     150
+    ],
+    "CEJ-d": null,
+    "BL-d": null,
+    "RL-d": null,
+    "RL-c": null
+   },
+   "expected": {
+    "status": "assessable",
+    "rbl_pct": 30.0,
+    "reason": null
+   },
+   "derivation": "Euclid CEJ-BL = 30, L = 100. RBL 30%, p = 0.30."
+  },
+  {
+   "id": "RBL-L2",
+   "class_id": 1,
+   "description": "Oblique root, bone on axis",
+   "points": {
+    "CEJ-m": [
+     0,
+     0
+    ],
+    "BL-m": [
+     15,
+     20
+    ],
+    "RL-m": [
+     30,
+     40
+    ],
+    "CEJ-d": null,
+    "BL-d": null,
+    "RL-d": null,
+    "RL-c": null
+   },
+   "expected": {
+    "status": "assessable",
+    "rbl_pct": 50.0,
+    "reason": null
+   },
+   "derivation": "Euclid = 25, L = 50. RBL 50%."
+  },
+  {
+   "id": "RBL-L3",
+   "class_id": 1,
+   "description": "Off-axis bone: pins Euclidean (not projected) RBL",
+   "points": {
+    "CEJ-m": [
+     0,
+     0
+    ],
+    "BL-m": [
+     23,
+     4
+    ],
+    "RL-m": [
+     30,
+     40
+    ],
+    "CEJ-d": null,
+    "BL-d": null,
+    "RL-d": null,
+    "RL-c": null
+   },
+   "expected": {
+    "status": "assessable",
+    "rbl_pct": 46.69047,
+    "reason": null
+   },
+   "derivation": "Euclid = sqrt(545) = 23.34524, L = 50. RBL 46.690%. Projected RBL would be 34%."
+  },
+  {
+   "id": "RBL-L4",
+   "class_id": 1,
+   "description": "p = 1.10, between 1.0 and 1.25",
+   "points": {
+    "CEJ-m": [
+     100,
+     50
+    ],
+    "BL-m": [
+     100,
+     160
+    ],
+    "RL-m": [
+     100,
+     150
+    ],
+    "CEJ-d": null,
+    "BL-d": null,
+    "RL-d": null,
+    "RL-c": null
+   },
+   "expected": {
+    "status": "assessable",
+    "rbl_pct": 110.0,
+    "reason": null
+   },
+   "derivation": "p = 110/100 = 1.10 <= 1.25. RBL = 110%, not clipped."
+  },
+  {
+   "id": "RBL-L5",
+   "class_id": 1,
+   "description": "p = 1.30, beyond the 1.25 gate",
+   "points": {
+    "CEJ-m": [
+     100,
+     50
+    ],
+    "BL-m": [
+     100,
+     180
+    ],
+    "RL-m": [
+     100,
+     150
+    ],
+    "CEJ-d": null,
+    "BL-d": null,
+    "RL-d": null,
+    "RL-c": null
+   },
+   "expected": {
+    "status": "not_assessable",
+    "rbl_pct": null,
+    "reason": "implausible_bone_projection"
+   },
+   "derivation": "p = 1.30 > 1.25."
+  },
+  {
+   "id": "RBL-L6",
+   "class_id": 1,
+   "description": "Root length 2 px, below the 5 px minimum",
+   "points": {
+    "CEJ-m": [
+     100,
+     100
+    ],
+    "BL-m": [
+     100,
+     101
+    ],
+    "RL-m": [
+     100,
+     102
+    ],
+    "CEJ-d": null,
+    "BL-d": null,
+    "RL-d": null,
+    "RL-c": null
+   },
+   "expected": {
+    "status": "not_assessable",
+    "rbl_pct": null,
+    "reason": "invalid_root_length"
+   },
+   "derivation": "L = 2 < 5."
+  },
+  {
+   "id": "RBL-L7",
+   "class_id": 1,
+   "description": "Zero root length",
+   "points": {
+    "CEJ-m": [
+     100,
+     100
+    ],
+    "BL-m": [
+     100,
+     110
+    ],
+    "RL-m": [
+     100,
+     100
+    ],
+    "CEJ-d": null,
+    "BL-d": null,
+    "RL-d": null,
+    "RL-c": null
+   },
+   "expected": {
+    "status": "not_assessable",
+    "rbl_pct": null,
+    "reason": "invalid_root_length"
+   },
+   "derivation": "L = 0 < 5. No NaN, inf or division error in the output."
+  },
+  {
+   "id": "RBL-L8",
+   "class_id": 1,
+   "description": "Missing BL",
+   "points": {
+    "CEJ-m": [
+     100,
+     50
+    ],
+    "BL-m": null,
+    "RL-m": [
+     100,
+     150
+    ],
+    "CEJ-d": null,
+    "BL-d": null,
+    "RL-d": null,
+    "RL-c": null
+   },
+   "expected": {
+    "status": "not_assessable",
+    "rbl_pct": null,
+    "reason": "missing_landmarks"
+   },
+   "derivation": "A required landmark is unavailable."
+  },
+  {
+   "id": "RBL-L9",
+   "class_id": 1,
+   "description": "Bone coronal to CEJ: p < 0 rejected",
+   "points": {
+    "CEJ-m": [
+     100,
+     50
+    ],
+    "BL-m": [
+     100,
+     40
+    ],
+    "RL-m": [
+     100,
+     150
+    ],
+    "CEJ-d": null,
+    "BL-d": null,
+    "RL-d": null,
+    "RL-c": null
+   },
+   "expected": {
+    "status": "not_assessable",
+    "rbl_pct": null,
+    "reason": "implausible_bone_projection"
+   },
+   "derivation": "CEJ->BL = (0,-10), CEJ->RL = (0,100), L = 100. p = (-10*100)/10000 = -0.10 < 0, so rejected."
+  },
+  {
+   "id": "RBL-L10",
+   "class_id": 1,
+   "description": "Bone exactly at CEJ: p == 0 accepted",
+   "points": {
+    "CEJ-m": [
+     100,
+     50
+    ],
+    "BL-m": [
+     100,
+     50
+    ],
+    "RL-m": [
+     100,
+     150
+    ],
+    "CEJ-d": null,
+    "BL-d": null,
+    "RL-d": null,
+    "RL-c": null
+   },
+   "expected": {
+    "status": "assessable",
+    "rbl_pct": 0.0,
+    "reason": null
+   },
+   "derivation": "CEJ->BL = (0,0). p = 0, accepted. Euclid 0, RBL 0%."
+  },
+  {
+   "id": "RBL-L11",
+   "class_id": 1,
+   "description": "Upward root axis: image-y direction is not checked",
+   "points": {
+    "CEJ-m": [
+     100,
+     150
+    ],
+    "BL-m": [
+     100,
+     120
+    ],
+    "RL-m": [
+     100,
+     50
+    ],
+    "CEJ-d": null,
+    "BL-d": null,
+    "RL-d": null,
+    "RL-c": null
+   },
+   "expected": {
+    "status": "assessable",
+    "rbl_pct": 30.0,
+    "reason": null
+   },
+   "derivation": "CEJ->RL = (0,-100), L = 100. CEJ->BL = (0,-30). p = 3000/10000 = 0.30. Euclid 30, RBL 30%."
+  },
+  {
+   "id": "RBL-L12",
+   "class_id": 1,
+   "description": "p exactly 1.25 accepted",
+   "points": {
+    "CEJ-m": [
+     100,
+     50
+    ],
+    "BL-m": [
+     100,
+     175
+    ],
+    "RL-m": [
+     100,
+     150
+    ],
+    "CEJ-d": null,
+    "BL-d": null,
+    "RL-d": null,
+    "RL-c": null
+   },
+   "expected": {
+    "status": "assessable",
+    "rbl_pct": 125.0,
+    "reason": null
+   },
+   "derivation": "CEJ->BL = (0,125). p = 12500/10000 = 1.25 exactly, accepted (only > 1.25 is rejected). RBL = 125%."
+  },
+  {
+   "id": "RBL-L13",
+   "class_id": 1,
+   "description": "Root length exactly 5 px accepted",
+   "points": {
+    "CEJ-m": [
+     100,
+     100
+    ],
+    "BL-m": [
+     100,
+     102
+    ],
+    "RL-m": [
+     100,
+     105
+    ],
+    "CEJ-d": null,
+    "BL-d": null,
+    "RL-d": null,
+    "RL-c": null
+   },
+   "expected": {
+    "status": "assessable",
+    "rbl_pct": 40.0,
+    "reason": null
+   },
+   "derivation": "L = 5 exactly, accepted (only < 5 is rejected). p = 10/25 = 0.40. Euclid 2, RBL = 100*2/5 = 40%."
+  },
+  {
+   "id": "RBL-C0-1",
+   "class_id": 0,
+   "description": "Class 0 uses RL-c",
+   "points": {
+    "CEJ-m": [
+     100,
+     50
+    ],
+    "BL-m": [
+     100,
+     80
+    ],
+    "RL-m": null,
+    "CEJ-d": null,
+    "BL-d": null,
+    "RL-d": null,
+    "RL-c": [
+     100,
+     150
+    ]
+   },
+   "expected": {
+    "status": "assessable",
+    "rbl_pct": 30.0,
+    "reason": null
+   },
+   "derivation": "L = |CEJ-m - RL-c| = 100. Euclid 30. RBL 30%."
+  },
+  {
+   "id": "RBL-C0-2",
+   "class_id": 0,
+   "description": "Class 0 with RL-m but no RL-c: missing",
+   "points": {
+    "CEJ-m": [
+     100,
+     50
+    ],
+    "BL-m": [
+     100,
+     80
+    ],
+    "RL-m": [
+     100,
+     150
+    ],
+    "CEJ-d": null,
+    "BL-d": null,
+    "RL-d": null,
+    "RL-c": null
+   },
+   "expected": {
+    "status": "not_assessable",
+    "rbl_pct": null,
+    "reason": "missing_landmarks"
+   },
+   "derivation": "Class 0 requires RL-c. RL-m is not used, so the root landmark is missing."
+  },
+  {
+   "id": "RBL-C2-1",
+   "class_id": 2,
+   "description": "Class 2 uses RL-m like class 1",
+   "points": {
+    "CEJ-m": [
+     100,
+     50
+    ],
+    "BL-m": [
+     100,
+     80
+    ],
+    "RL-m": [
+     100,
+     150
+    ],
+    "CEJ-d": null,
+    "BL-d": null,
+    "RL-d": null,
+    "RL-c": null
+   },
+   "expected": {
+    "status": "assessable",
+    "rbl_pct": 30.0,
+    "reason": null
+   },
+   "derivation": "Same geometry as RBL-L1 under class 2."
+  }
+ ],
+ "unresolved_cases_not_frozen": {
+  "note": "Topic-only entries with no expected values. A test fails if one gains 'expected' without being moved to a frozen group.",
+  "cases": [
+   {
+    "id": "U3",
+    "topic": "Non-finite coordinates: reason non_finite_geometry exists, but which inputs trigger it (versus missing_landmarks) is unconfirmed. Also confirm precedence when several conditions apply."
+   },
+   {
+    "id": "U4",
+    "topic": "Object with no available landmarks, or no available roots (NME undefined)."
+   },
+   {
+    "id": "U8",
+    "topic": "Bias sign convention (pred - gt assumed), and coverage naming, in summarize_rows."
+   },
+   {
+    "id": "U9",
+    "topic": "Do geometry.py and train_perio_kpt_cv.py agree on every frozen case? Run both until one canonical module exists."
+   }
+  ]
+ },
+ "pending_clinical_review": "Whether Euclidean RBL, the 1.25 gate and the 5 px minimum are anatomically appropriate is NOT decided here. Reports from legacy_evaluator_v1 must label RBL as an engineering convention, not clinically validated.",
+ "adapter_contract": "evaluate_object(gt_points, pred_points, class_id) and summarize(rows) must be thin pass-throughs to ONE extracted canonical evaluator that also serves training, diagnostics and decoder ablation. Until extraction, run every case against both existing copies (geometry.py and train_perio_kpt_cv.py).",
+ "class_rules_confirmed": {
+  "0": "RL-c is the root landmark for both surfaces",
+  "1": "RL-m and RL-d",
+  "2": "RL-m and RL-d"
+ },
+ "definitions_confirmed_by_code": {
+  "lower_gate": "p < 0 rejected; p == 0 accepted",
+  "upper_gate": "p > 1.25 rejected; p == 1.25 accepted",
+  "min_root_length": "L < 5 rejected; L == 5 accepted",
+  "pck": "inclusive <= at 0.10 and 0.20",
+  "axis_direction": "image-y direction not checked",
+  "gt_denominator": "GT-unassessable surfaces excluded from the RBL denominator",
+  "no_assessable_predictions": "MAE, RMSE, bias are None; unassessable rate 1.0",
+  "reasons": [
+   "missing_landmarks",
+   "invalid_root_length",
+   "non_finite_geometry",
+   "implausible_bone_projection"
+  ]
+ },
+ "surface_summary_cases": [
+  {
+   "id": "SUM-L1",
+   "description": "GT-unassessable surfaces are excluded from the denominator; mixed predictions",
+   "rows": [
+    {
+     "gt_rbl_pct": 30.0,
+     "gt_status": "assessable",
+     "pred_rbl_pct": 40.0,
+     "pred_status": "assessable",
+     "pred_reason": null
+    },
+    {
+     "gt_rbl_pct": 50.0,
+     "gt_status": "assessable",
+     "pred_rbl_pct": 44.0,
+     "pred_status": "assessable",
+     "pred_reason": null
+    },
+    {
+     "gt_rbl_pct": 20.0,
+     "gt_status": "assessable",
+     "pred_rbl_pct": null,
+     "pred_status": "not_assessable",
+     "pred_reason": "implausible_bone_projection"
+    },
+    {
+     "gt_rbl_pct": null,
+     "gt_status": "not_assessable",
+     "pred_rbl_pct": 40.0,
+     "pred_status": "assessable",
+     "pred_reason": null
+    },
+    {
+     "gt_rbl_pct": null,
+     "gt_status": "not_assessable",
+     "pred_rbl_pct": null,
+     "pred_status": "not_assessable",
+     "pred_reason": "invalid_root_length"
+    },
+    {
+     "gt_rbl_pct": 40.0,
+     "gt_status": "assessable",
+     "pred_rbl_pct": 40.0,
+     "pred_status": "assessable",
+     "pred_reason": null
+    }
+   ],
+   "expected": {
+    "n_gt_assessable": 4,
+    "n_pred_assessable": 3,
+    "mae_pp": 5.333333333,
+    "rmse_pp": 6.733003292,
+    "unassessable_rate": 0.25
+   },
+   "derivation": "Rows 4 and 5 have unassessable GT and are excluded entirely (row 4's valid prediction does not enter MAE). GT-assessable rows: 1, 2, 3, 6, so n = 4. Prediction assessable on rows 1, 2, 6, so 3. Errors 10, 6, 0 in magnitude. MAE = 16/3. RMSE = sqrt(136/3) = 6.7330. unassessable_rate = 1/4. Bias is deliberately not asserted: its sign convention is unresolved (U8)."
+  },
+  {
+   "id": "SUM-L2",
+   "description": "No assessable predictions",
+   "rows": [
+    {
+     "gt_rbl_pct": 30.0,
+     "gt_status": "assessable",
+     "pred_rbl_pct": null,
+     "pred_status": "not_assessable",
+     "pred_reason": "missing_landmarks"
+    },
+    {
+     "gt_rbl_pct": 45.0,
+     "gt_status": "assessable",
+     "pred_rbl_pct": null,
+     "pred_status": "not_assessable",
+     "pred_reason": "invalid_root_length"
+    }
+   ],
+   "expected": {
+    "n_gt_assessable": 2,
+    "n_pred_assessable": 0,
+    "mae_pp": null,
+    "rmse_pp": null,
+    "bias_pp": null,
+    "unassessable_rate": 1.0
+   },
+   "derivation": "No assessable predictions, so MAE, RMSE and bias are None (not NaN, not 0). unassessable_rate = 2/2 = 1.0."
+  }
+ ],
+ "inferred_confirm_in_code": {
+  "rbl_denominator": "Root length L = |CEJ - RL|. Inferred from the reviewer's RBL-03 value of 46.69, which equals 100*sqrt(545)/50.",
+  "projection_ratio": "p = ((BL-CEJ).(RL-CEJ)) / L^2. Assessable only if p is within the gate; the lower bound is unconfirmed."
+ }
+}

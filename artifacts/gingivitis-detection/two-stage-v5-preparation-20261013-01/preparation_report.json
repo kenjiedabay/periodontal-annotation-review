@@ -1,0 +1,25 @@
+{
+  "task": "MGI0_MGI1_annotation_review_preparation",
+  "source_labels_modified": false,
+  "seed": 42,
+  "queue_size": 100,
+  "per_class_per_split_requested": 25,
+  "region_counts": {
+    "Training": {
+      "MGI0": 232,
+      "MGI1": 1201,
+      "MGI2": 2112,
+      "MGI3": 3254,
+      "MGI4": 1685
+    },
+    "Validation": {
+      "MGI0": 29,
+      "MGI1": 304,
+      "MGI2": 770,
+      "MGI3": 747,
+      "MGI4": 310
+    }
+  },
+  "purpose": "Expert adjudication of low-grade box placement and MGI0/MGI1 definitions before label correction or expansion.",
+  "expansion_status": "not_started; requires new expert-annotated images or adjudicated corrections"
+}

@@ -1,0 +1,212 @@
+{
+  "arch": "v1",
+  "n_runs": 1,
+  "smoke": false,
+  "config": {
+    "manifest": "C:\\Users\\ADMIN\\Downloads\\periodontal-annotation-review\\artifacts\\perio-kpt-landmarks\\gate1\\five_fold_manifest.json",
+    "project_root": null,
+    "output": "..\\artifacts\\perio-kpt-landmarks\\cv\\v1-256-fp32-batch2-fold0-development-control-rerun-2026-11-05",
+    "arch": "v1",
+    "image_size": 256,
+    "folds": [
+      0
+    ],
+    "seeds": [
+      42
+    ],
+    "epochs": 30,
+    "patience": 6,
+    "min_delta": 0.0001,
+    "batch": 2,
+    "accum": 2,
+    "lr": 0.0003,
+    "weight_decay": 0.0001,
+    "workers": 2,
+    "select": "nme_root",
+    "geometry": false,
+    "box_jitter_train": 0.08,
+    "box_jitter_eval": 0.1,
+    "imagenet_normalize": false,
+    "amp": false,
+    "bootstrap": 1000,
+    "cooldown": 0.05,
+    "thermal": true,
+    "thermal_pause_c": 75,
+    "thermal_resume_c": 68,
+    "thermal_stop_c": 80,
+    "allow_cpu": false,
+    "skip_hash_check": false,
+    "smoke": false,
+    "final_holdout": false
+  },
+  "manifest_sha256": "81cf56b4c9b1a7befb35cbaeeea6f78eab0c64e37ed8baced362be5e3a9f63d7",
+  "validation": {
+    "aggregate": {
+      "nme_root": {
+        "mean": 0.2331049906846151,
+        "sd": 0.0,
+        "n": 1
+      },
+      "pck_root_0.10": {
+        "mean": 0.5121602288984263,
+        "sd": 0.0,
+        "n": 1
+      },
+      "pck_root_0.20": {
+        "mean": 0.5722460658082976,
+        "sd": 0.0,
+        "n": 1
+      },
+      "rbl_mae_pp": {
+        "mean": 19.036155784688216,
+        "sd": 0.0,
+        "n": 1
+      },
+      "rbl_bias_pp": {
+        "mean": 15.337393082324352,
+        "sd": 0.0,
+        "n": 1
+      },
+      "unassessable_rate": {
+        "mean": 0.033816425120772944,
+        "sd": 0.0,
+        "n": 1
+      },
+      "band_accuracy_all": {
+        "mean": 0.43478260869565216,
+        "sd": 0.0,
+        "n": 1
+      },
+      "band_macro_f1": {
+        "mean": 0.4325028873123247,
+        "sd": 0.0,
+        "n": 1
+      },
+      "band_qwk": {
+        "mean": 0.24848215607877977,
+        "sd": 0.0,
+        "n": 1
+      },
+      "class_accuracy": {
+        "mean": 1.0,
+        "sd": 0.0,
+        "n": 1
+      }
+    }
+  },
+  "validation_excluding_leaky": {
+    "aggregate": {
+      "nme_root": {
+        "mean": 0.2331049906846151,
+        "sd": 0.0,
+        "n": 1
+      },
+      "pck_root_0.10": {
+        "mean": 0.5121602288984263,
+        "sd": 0.0,
+        "n": 1
+      },
+      "pck_root_0.20": {
+        "mean": 0.5722460658082976,
+        "sd": 0.0,
+        "n": 1
+      },
+      "rbl_mae_pp": {
+        "mean": 19.036155784688216,
+        "sd": 0.0,
+        "n": 1
+      },
+      "rbl_bias_pp": {
+        "mean": 15.337393082324352,
+        "sd": 0.0,
+        "n": 1
+      },
+      "unassessable_rate": {
+        "mean": 0.033816425120772944,
+        "sd": 0.0,
+        "n": 1
+      },
+      "band_accuracy_all": {
+        "mean": 0.43478260869565216,
+        "sd": 0.0,
+        "n": 1
+      },
+      "band_macro_f1": {
+        "mean": 0.4325028873123247,
+        "sd": 0.0,
+        "n": 1
+      },
+      "band_qwk": {
+        "mean": 0.24848215607877977,
+        "sd": 0.0,
+        "n": 1
+      },
+      "class_accuracy": {
+        "mean": 1.0,
+        "sd": 0.0,
+        "n": 1
+      }
+    }
+  },
+  "condition_b_proxy": {
+    "aggregate": {
+      "nme_root": {
+        "mean": 0.2417150747363248,
+        "sd": 0.0,
+        "n": 1
+      },
+      "pck_root_0.10": {
+        "mean": 0.492040520984081,
+        "sd": 0.0,
+        "n": 1
+      },
+      "pck_root_0.20": {
+        "mean": 0.5557163531114327,
+        "sd": 0.0,
+        "n": 1
+      },
+      "rbl_mae_pp": {
+        "mean": 18.626900792094784,
+        "sd": 0.0,
+        "n": 1
+      },
+      "rbl_bias_pp": {
+        "mean": 15.265918658825603,
+        "sd": 0.0,
+        "n": 1
+      },
+      "unassessable_rate": {
+        "mean": 0.009900990099009901,
+        "sd": 0.0,
+        "n": 1
+      },
+      "band_accuracy_all": {
+        "mean": 0.5,
+        "sd": 0.0,
+        "n": 1
+      },
+      "band_macro_f1": {
+        "mean": 0.48803866687756026,
+        "sd": 0.0,
+        "n": 1
+      },
+      "band_qwk": {
+        "mean": 0.3339354256039738,
+        "sd": 0.0,
+        "n": 1
+      },
+      "class_accuracy": {
+        "mean": 1.0,
+        "sd": 0.0,
+        "n": 1
+      }
+    }
+  },
+  "runs": [
+    {
+      "fold": 0,
+      "seed": 42,
+      "best_epoch": 29
+    }
+  ]
+}

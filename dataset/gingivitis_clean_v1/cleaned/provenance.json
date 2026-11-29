@@ -1,0 +1,9 @@
+{
+  "schema_version": "gingivitis-clean-v1",
+  "original_archive": "A DENTAL INTRAORAL IMAGE DATASET OF GINGIVITIS FOR IMAGE CAPTIONING/A DENTAL INTRAORAL IMAGE DATASET OF GINGIVITIS FOR IMAGE CAPTIONING/Dataset.rar",
+  "original_archive_sha256": "16669f74665ff0deca6ddd25feb0d233e52fdc2313265465bf91731af1e8956b",
+  "cleaning_script": "scripts/clean_gingivitis_dataset.py",
+  "cleaning_script_sha256": "d954957d35c6ba6fda5bc1a4f84430618e1f06166b90714d899c46aa800888f2",
+  "audit_report_sha256": "447181dcd491bef0f2ebc54b93adf32a60b24ee54f491cc42e48a0772ed3555f",
+  "source_archive_modified": false
+}

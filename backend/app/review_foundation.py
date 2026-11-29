@@ -130,6 +130,9 @@ def _can_view_ai(image_id: str) -> bool:
 
 def assert_ai_access(image_id: str, image_bytes: bytes | None = None) -> None:
     """Protect registered evaluation images on the legacy inference route too."""
+    if image_bytes is not None:
+        from app.expert_validation_store import assert_legacy_ai_access
+        assert_legacy_ai_access(image_bytes)
     with LOCK:
         source = next((r for r in _records(image_id) if r['record_type'] == 'source_record'), None)
         if source and not _can_view_ai(image_id):
@@ -388,6 +391,8 @@ def create_prediction(image_id: str, created_by: str = Form('system')) -> dict[s
     with LOCK:
         source = _source(image_id)
         path = (ROOT if source['stored_copy'] else PROJECT_ROOT) / source['source_image_ref']
+        from app.expert_validation_store import assert_legacy_ai_access
+        assert_legacy_ai_access(path.read_bytes())
         original = cv2.imread(str(path), cv2.IMREAD_UNCHANGED)
         if original is None:
             raise HTTPException(422, 'Source image unavailable')

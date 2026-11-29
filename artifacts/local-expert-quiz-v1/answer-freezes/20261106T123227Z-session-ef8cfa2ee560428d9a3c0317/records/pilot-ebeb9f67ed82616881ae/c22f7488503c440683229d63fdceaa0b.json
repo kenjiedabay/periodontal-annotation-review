@@ -1,0 +1,294 @@
+{
+  "parent_id": null,
+  "decision": "draft",
+  "revision_reason": "",
+  "assessment": {
+    "quality": "suitable",
+    "assessability": "assessable",
+    "uncertainty_reasons": [
+      "Not yet assessed"
+    ],
+    "comments": "",
+    "teeth": [
+      {
+        "tooth_key": "tooth-29b51290",
+        "fdi": "31",
+        "tooth_type": "unknown",
+        "root_information": "",
+        "annotation_provenance": "expert_created",
+        "roots": [
+          {
+            "root_id": "root-1",
+            "apex": {
+              "state": "uncertain",
+              "point": null,
+              "reason": "Not yet assessed"
+            }
+          }
+        ],
+        "surfaces": [
+          {
+            "surface": "mesial",
+            "finding": "indeterminate",
+            "pattern": "indeterminate",
+            "severity": "uncertain",
+            "annotation_provenance": "expert_created",
+            "rbl_percent": null,
+            "cej": {
+              "state": "uncertain",
+              "point": null,
+              "reason": "Not yet assessed"
+            },
+            "crest": {
+              "state": "uncertain",
+              "point": null,
+              "reason": "Not yet assessed"
+            },
+            "root_id": "root-1",
+            "uncertainty_reasons": [
+              "Not yet assessed"
+            ],
+            "notes": ""
+          },
+          {
+            "surface": "distal",
+            "finding": "indeterminate",
+            "pattern": "indeterminate",
+            "severity": "uncertain",
+            "annotation_provenance": "expert_created",
+            "rbl_percent": null,
+            "cej": {
+              "state": "uncertain",
+              "point": null,
+              "reason": "Not yet assessed"
+            },
+            "crest": {
+              "state": "uncertain",
+              "point": null,
+              "reason": "Not yet assessed"
+            },
+            "root_id": "root-1",
+            "uncertainty_reasons": [
+              "Not yet assessed"
+            ],
+            "notes": ""
+          }
+        ],
+        "mask_polygon": []
+      },
+      {
+        "tooth_key": "tooth-e170a0f8",
+        "fdi": "32",
+        "tooth_type": "unknown",
+        "root_information": "",
+        "annotation_provenance": "expert_created",
+        "roots": [
+          {
+            "root_id": "root-1",
+            "apex": {
+              "state": "uncertain",
+              "point": null,
+              "reason": "Not yet assessed"
+            }
+          }
+        ],
+        "surfaces": [
+          {
+            "surface": "mesial",
+            "finding": "indeterminate",
+            "pattern": "indeterminate",
+            "severity": "uncertain",
+            "annotation_provenance": "expert_created",
+            "rbl_percent": null,
+            "cej": {
+              "state": "uncertain",
+              "point": null,
+              "reason": "Not yet assessed"
+            },
+            "crest": {
+              "state": "uncertain",
+              "point": null,
+              "reason": "Not yet assessed"
+            },
+            "root_id": "root-1",
+            "uncertainty_reasons": [
+              "Not yet assessed"
+            ],
+            "notes": ""
+          },
+          {
+            "surface": "distal",
+            "finding": "indeterminate",
+            "pattern": "indeterminate",
+            "severity": "uncertain",
+            "annotation_provenance": "expert_created",
+            "rbl_percent": null,
+            "cej": {
+              "state": "uncertain",
+              "point": null,
+              "reason": "Not yet assessed"
+            },
+            "crest": {
+              "state": "uncertain",
+              "point": null,
+              "reason": "Not yet assessed"
+            },
+            "root_id": "root-1",
+            "uncertainty_reasons": [
+              "Not yet assessed"
+            ],
+            "notes": ""
+          }
+        ],
+        "mask_polygon": []
+      },
+      {
+        "tooth_key": "tooth-2e213ad1",
+        "fdi": "41",
+        "tooth_type": "unknown",
+        "root_information": "",
+        "annotation_provenance": "expert_created",
+        "roots": [
+          {
+            "root_id": "root-1",
+            "apex": {
+              "state": "uncertain",
+              "point": null,
+              "reason": "Not yet assessed"
+            }
+          }
+        ],
+        "surfaces": [
+          {
+            "surface": "mesial",
+            "finding": "indeterminate",
+            "pattern": "indeterminate",
+            "severity": "uncertain",
+            "annotation_provenance": "expert_created",
+            "rbl_percent": null,
+            "cej": {
+              "state": "uncertain",
+              "point": null,
+              "reason": "Not yet assessed"
+            },
+            "crest": {
+              "state": "uncertain",
+              "point": null,
+              "reason": "Not yet assessed"
+            },
+            "root_id": "root-1",
+            "uncertainty_reasons": [
+              "Not yet assessed"
+            ],
+            "notes": ""
+          },
+          {
+            "surface": "distal",
+            "finding": "indeterminate",
+            "pattern": "indeterminate",
+            "severity": "uncertain",
+            "annotation_provenance": "expert_created",
+            "rbl_percent": null,
+            "cej": {
+              "state": "uncertain",
+              "point": null,
+              "reason": "Not yet assessed"
+            },
+            "crest": {
+              "state": "uncertain",
+              "point": null,
+              "reason": "Not yet assessed"
+            },
+            "root_id": "root-1",
+            "uncertainty_reasons": [
+              "Not yet assessed"
+            ],
+            "notes": ""
+          }
+        ],
+        "mask_polygon": []
+      },
+      {
+        "tooth_key": "tooth-b3e107e4",
+        "fdi": "42",
+        "tooth_type": "unknown",
+        "root_information": "",
+        "annotation_provenance": "expert_created",
+        "roots": [
+          {
+            "root_id": "root-1",
+            "apex": {
+              "state": "uncertain",
+              "point": null,
+              "reason": "Not yet assessed"
+            }
+          }
+        ],
+        "surfaces": [
+          {
+            "surface": "mesial",
+            "finding": "present",
+            "pattern": "indeterminate",
+            "severity": "indeterminate",
+            "annotation_provenance": "expert_created",
+            "rbl_percent": null,
+            "cej": {
+              "state": "uncertain",
+              "point": null,
+              "reason": "Not yet assessed"
+            },
+            "crest": {
+              "state": "uncertain",
+              "point": null,
+              "reason": "Not yet assessed"
+            },
+            "root_id": "root-1",
+            "uncertainty_reasons": [],
+            "notes": ""
+          },
+          {
+            "surface": "distal",
+            "finding": "present",
+            "pattern": "indeterminate",
+            "severity": "indeterminate",
+            "annotation_provenance": "expert_created",
+            "rbl_percent": null,
+            "cej": {
+              "state": "uncertain",
+              "point": null,
+              "reason": "Not yet assessed"
+            },
+            "crest": {
+              "state": "uncertain",
+              "point": null,
+              "reason": "Not yet assessed"
+            },
+            "root_id": "root-1",
+            "uncertainty_reasons": [],
+            "notes": ""
+          }
+        ],
+        "mask_polygon": []
+      }
+    ],
+    "cej_rule_confirmed": false,
+    "quiz_answers": {}
+  },
+  "schema_version": 2,
+  "record_id": "c22f7488503c440683229d63fdceaa0b",
+  "study_id": "local-historical-pilot-v1",
+  "session_id": "session-ef8cfa2ee560428d9a3c0317",
+  "case_id": "pilot-ebeb9f67ed82616881ae",
+  "dataset_category": "perio_kpt",
+  "source_image_code": "Image75",
+  "source_sha256": "e360f02f0d80a356d0abc95bbe13df093925ff897bbdf580c36dfa742fcea9d2",
+  "created_by": "remote-expert-01",
+  "expert_name": "Dr. Bong Apurado",
+  "identity_status": "VERIFIED",
+  "created_at": "2026-11-06T11:12:05.602434+00:00",
+  "version": 1,
+  "blind": true,
+  "historical_image_review": true,
+  "patient_independence": "UNVERIFIED",
+  "clinical_validation": false
+}

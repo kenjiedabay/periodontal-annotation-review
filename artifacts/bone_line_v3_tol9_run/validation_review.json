@@ -1,0 +1,50 @@
+{
+  "reviewed_at": "2026-10-30T09:10:18.871847+08:00",
+  "v3_report": "models\\bone_line_resnet18_unet_384_v3_tol9\\pilot_report.json",
+  "v2_report": "models\\bone_line_unet_256_v2_pilot\\pilot_report.json",
+  "report_sha256": {
+    "models\\bone_line_resnet18_unet_384_v3_tol9\\pilot_report.json": "7c2d4a9db51c03e0c0c1288be9882fbec50b96b197cd08a99c7f86888e5cea31",
+    "models\\bone_line_unet_256_v2_pilot\\pilot_report.json": "980639865806305a479d0457d10d63b15c98f6403b6d69a0e4045b3b1ee709d6"
+  },
+  "epochs_completed": 4,
+  "stop_reason": "two consecutive epochs without improved Validation F1",
+  "best_f1_epoch": {
+    "epoch": 2,
+    "loss": 0.9969471767544746,
+    "threshold": 0.65,
+    "precision": 0.8339868699515091,
+    "recall": 0.8366884037425574,
+    "f1": 0.8353354526150226,
+    "pred_to_gt_mean_px": 17.299009638977118,
+    "gt_to_pred_mean_px": 10.44522503790022,
+    "gt_to_pred_p95_px": 66.32868652343754,
+    "pred_to_gt_normalized": 0.031854809957115024,
+    "gt_to_pred_normalized": 0.019234087123225933
+  },
+  "v2_best_validation_f1": 0.6828568114,
+  "f1_difference": 0.15247864121502264,
+  "raw_promote": true,
+  "corrected_normalized_gate": 0.03314563036811941,
+  "corrected_promote_preserving_cross_epoch_min_rule": true,
+  "best_f1_epoch_also_passes_corrected_distance_gate": true,
+  "minimum_distance_epoch": 4,
+  "v2_normalized_distance": "NOT AVAILABLE in saved report",
+  "comparability_limitations": [
+    "v2 grid [0.5,0.6,0.7,0.75,0.8,0.85,0.9]; v3 grid [0.35,0.4,0.45,0.5,0.55,0.6,0.65,0.7]; both Validation selected",
+    "Historical v2 report lists 628 Training and 147 Validation images; current shared records loader admits 639 Training and 147 Validation. Training-set identity is not established; counts alone do not establish Validation-set identity either. No splits were changed in this session.",
+    "No direct v2 distance improvement claim can be made from its saved report."
+  ],
+  "thermal": {
+    "five_second_samples": 258,
+    "max_sampled_c": 68,
+    "training_monitor_max_c": 67,
+    "busy_samples_util_over_50_percent": 11,
+    "busy_active_reasons": [
+      "0x0000000000000000"
+    ],
+    "samples_72_to_74_c": 0,
+    "threshold_change_justified": false
+  },
+  "test_used": false,
+  "deployed": false
+}

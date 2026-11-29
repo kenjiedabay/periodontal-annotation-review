@@ -1,0 +1,25 @@
+{
+  "command": "backend/.venv/Scripts/python.exe -u train_bone_lines_v3.py --epochs 5 --output ../models/bone_line_resnet18_unet_384_v3_tol9",
+  "working_directory": "backend",
+  "seed": 42,
+  "requested_epochs": 5,
+  "early_stopping_unchanged": true,
+  "thermal_limits_c": {
+    "pause": 72,
+    "resume": 65,
+    "abort": 78
+  },
+  "tolerance": {
+    "kernel": 19,
+    "stride": 1,
+    "padding": 9
+  },
+  "source_sha256": {
+    "backend/train_bone_lines.py": "4ccbe75187cf26d49eb7c5c8188eb044eb5eaa9d57847498777c104b515213df",
+    "backend/train_bone_lines_v3.py": "00fa8b87d2ab4f8470aa5b7e7823d592daa1e937f80e09f9cd7c84ce1e4e0e10",
+    "backend/app/perio_kpt_landmarks/model.py": "f76ec10c3e69c15b99eff83198292b18d88013864a36789bcf2fbf8f659b41ff",
+    "backend/app/perio_kpt_landmarks/thermal.py": "9346991c5abc90598af7d2fff3e728f6941c67bc0efbdfbedff06e0c73ddd527",
+    "models/bone_line_unet_256_v2_pilot/pilot_report.json": "980639865806305a479d0457d10d63b15c98f6403b6d69a0e4045b3b1ee709d6"
+  },
+  "test_used": false
+}

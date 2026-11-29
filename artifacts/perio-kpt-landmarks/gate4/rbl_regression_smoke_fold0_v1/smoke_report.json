@@ -1,0 +1,58 @@
+{
+  "status": "completed",
+  "interpretation": "research-only radiographic bone-loss percentage; not CAL, PD, diagnosis, or severity",
+  "initialization": {
+    "source_epoch": 12,
+    "encoder_tensors_loaded": 120
+  },
+  "train_loss": 0.00950426613180576,
+  "validation_loss": 0.004794071647580186,
+  "train_metrics": {
+    "mesial": {
+      "count": 389,
+      "mae_percentage_points": 10.58002758026123,
+      "rmse_percentage_points": 13.781068801879883,
+      "bias_percentage_points": 1.2742712497711182
+    },
+    "distal": {
+      "count": 394,
+      "mae_percentage_points": 10.77911376953125,
+      "rmse_percentage_points": 13.966712951660156,
+      "bias_percentage_points": 1.1427576541900635
+    }
+  },
+  "validation_metrics": {
+    "mesial": {
+      "count": 104,
+      "mae_percentage_points": 6.502542972564697,
+      "rmse_percentage_points": 8.475808143615723,
+      "bias_percentage_points": -1.21707284450531
+    },
+    "distal": {
+      "count": 103,
+      "mae_percentage_points": 9.00643253326416,
+      "rmse_percentage_points": 10.712189674377441,
+      "bias_percentage_points": 1.9652165174484253
+    }
+  },
+  "thermal": {
+    "maximum_temperature_c": 55,
+    "events": []
+  },
+  "memory": {
+    "nvidia_smi_max_used_mib": 1339,
+    "torch_peak_allocated_mib": 255.07763671875,
+    "torch_peak_reserved_mib": 276.0
+  },
+  "runtime_seconds": 69.23875769999722,
+  "checkpoint": {
+    "path": "C:\\Users\\ADMIN\\Downloads\\periodontal-annotation-review\\artifacts\\perio-kpt-landmarks\\gate4\\rbl_regression_smoke_fold0_v1\\best.pt",
+    "sha256": "b862a02118149d95c0804a9fa15c028d5312a4a2720f716db7589db0969bcf96",
+    "sidecar": "C:\\Users\\ADMIN\\Downloads\\periodontal-annotation-review\\artifacts\\perio-kpt-landmarks\\gate4\\rbl_regression_smoke_fold0_v1\\best.pt.sha256"
+  },
+  "checkpoint_reload": {
+    "success": true,
+    "maximum_absolute_difference": 0.0,
+    "sha256": "b862a02118149d95c0804a9fa15c028d5312a4a2720f716db7589db0969bcf96"
+  }
+}

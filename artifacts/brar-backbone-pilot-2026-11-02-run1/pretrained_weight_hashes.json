@@ -1,0 +1,14 @@
+[
+    {
+        "Hash":  "A639EC97D7C33B07AE66F0B5FB7D0192F95A3B11B7576C66C0126C2A727C4395",
+        "Path":  "C:\\Users\\ADMIN\\Downloads\\periodontal-annotation-review\\artifacts\\brar-backbone-weights\\hub\\checkpoints\\densenet121-a639ec97.pth"
+    },
+    {
+        "Hash":  "7F5810BC96DEF8F7552D5B7E68D53C4786F81167D28291B21C0D90E1FCA14934",
+        "Path":  "C:\\Users\\ADMIN\\Downloads\\periodontal-annotation-review\\artifacts\\brar-backbone-weights\\hub\\checkpoints\\efficientnet_b0_rwightman-7f5810bc.pth"
+    },
+    {
+        "Hash":  "F37072FD47E89C5E827621C5BAFFA7500819F7896BBACEC160B1A16C560E07EC",
+        "Path":  "C:\\Users\\ADMIN\\Downloads\\periodontal-annotation-review\\artifacts\\brar-backbone-weights\\hub\\checkpoints\\resnet18-f37072fd.pth"
+    }
+]

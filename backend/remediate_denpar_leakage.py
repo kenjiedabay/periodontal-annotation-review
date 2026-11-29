@@ -1,5 +1,5 @@
 """Build derived DenPAR leakage-remediation manifests without altering sources."""
-
+#remediate_denpar_leakage.py
 from __future__ import annotations
 
 import argparse

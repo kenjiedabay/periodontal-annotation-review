@@ -1,0 +1,171 @@
+{
+  "schema_version": 1,
+  "purpose": "local_expert_quiz_assignment",
+  "radiographic_core": {
+    "source_manifest": "artifacts/historical-expert-pilot-v1/manifest.json",
+    "source_manifest_sha256": "5b7e09d4957780af634db47544f82df4e7e3fc6e2ff78d3b6ce67cdeda5f90a8",
+    "perio_kpt_cases": 18,
+    "denpar_cases": 12,
+    "selection_criteria": "All verified Perio-KPT holdout images; first 12 verified DenPAR historical Testing images ordered by SHA256(pilot-v1 + stable source ID). No model-performance selection; not representative or category-stratified."
+  },
+  "brar": {
+    "source_public_manifest_sha256": "0c11ff6a00de251804fd34dbce0ce8188d946cf2cd6dba9fad95f8ed0e2f953c",
+    "source_private_manifest_sha256": "fba442095943dd933bb329832c2ef47c20c1b87aa9ad4bd078901e2ef370307e",
+    "seed": 20261104,
+    "cases_per_published_level": 5,
+    "selection_criteria": "Seeded random sample of five blinded cases per published BRAR level from the prepared 45-case pilot manifest.",
+    "selected": [
+      {
+        "pilot_case_id": "BRAR-030",
+        "published_level": 1
+      },
+      {
+        "pilot_case_id": "BRAR-028",
+        "published_level": 1
+      },
+      {
+        "pilot_case_id": "BRAR-004",
+        "published_level": 1
+      },
+      {
+        "pilot_case_id": "BRAR-015",
+        "published_level": 1
+      },
+      {
+        "pilot_case_id": "BRAR-040",
+        "published_level": 1
+      },
+      {
+        "pilot_case_id": "BRAR-026",
+        "published_level": 2
+      },
+      {
+        "pilot_case_id": "BRAR-031",
+        "published_level": 2
+      },
+      {
+        "pilot_case_id": "BRAR-006",
+        "published_level": 2
+      },
+      {
+        "pilot_case_id": "BRAR-013",
+        "published_level": 2
+      },
+      {
+        "pilot_case_id": "BRAR-024",
+        "published_level": 2
+      },
+      {
+        "pilot_case_id": "BRAR-005",
+        "published_level": 3
+      },
+      {
+        "pilot_case_id": "BRAR-036",
+        "published_level": 3
+      },
+      {
+        "pilot_case_id": "BRAR-027",
+        "published_level": 3
+      },
+      {
+        "pilot_case_id": "BRAR-035",
+        "published_level": 3
+      },
+      {
+        "pilot_case_id": "BRAR-038",
+        "published_level": 3
+      }
+    ]
+  },
+  "gingivitis_mgi": {
+    "source_manifest_sha256": "eca26af6d4857a13cb7fa22ea09cbab0aae72be57f58419b6a14ce1eb2d5f0e8",
+    "frozen_split": "Test",
+    "cases_per_highest_grade_target": 4,
+    "highest_grade_definition": "The maximum MGI0-MGI4 region grade present in the image.",
+    "availability_by_highest_grade": {
+      "MGI0": 0,
+      "MGI1": 3,
+      "MGI2": 25,
+      "MGI3": 84,
+      "MGI4": 62
+    },
+    "selection_criteria": "Up to four Test images per exact highest visible MGI grade, ordered by frozen record ID. Shortfalls remain explicit and are not filled from another grade or split.",
+    "selected": [
+      {
+        "record_id": "Test:00929",
+        "image_id": "00929",
+        "highest_visible_mgi": "MGI1"
+      },
+      {
+        "record_id": "Test:00933",
+        "image_id": "00933",
+        "highest_visible_mgi": "MGI1"
+      },
+      {
+        "record_id": "Test:01096",
+        "image_id": "01096",
+        "highest_visible_mgi": "MGI1"
+      },
+      {
+        "record_id": "Test:00935",
+        "image_id": "00935",
+        "highest_visible_mgi": "MGI2"
+      },
+      {
+        "record_id": "Test:00939",
+        "image_id": "00939",
+        "highest_visible_mgi": "MGI2"
+      },
+      {
+        "record_id": "Test:01242",
+        "image_id": "01242",
+        "highest_visible_mgi": "MGI2"
+      },
+      {
+        "record_id": "Test:01252",
+        "image_id": "01252",
+        "highest_visible_mgi": "MGI2"
+      },
+      {
+        "record_id": "Test:00930",
+        "image_id": "00930",
+        "highest_visible_mgi": "MGI3"
+      },
+      {
+        "record_id": "Test:00932",
+        "image_id": "00932",
+        "highest_visible_mgi": "MGI3"
+      },
+      {
+        "record_id": "Test:00936",
+        "image_id": "00936",
+        "highest_visible_mgi": "MGI3"
+      },
+      {
+        "record_id": "Test:00937",
+        "image_id": "00937",
+        "highest_visible_mgi": "MGI3"
+      },
+      {
+        "record_id": "Test:00931",
+        "image_id": "00931",
+        "highest_visible_mgi": "MGI4"
+      },
+      {
+        "record_id": "Test:00934",
+        "image_id": "00934",
+        "highest_visible_mgi": "MGI4"
+      },
+      {
+        "record_id": "Test:00940",
+        "image_id": "00940",
+        "highest_visible_mgi": "MGI4"
+      },
+      {
+        "record_id": "Test:00941",
+        "image_id": "00941",
+        "highest_visible_mgi": "MGI4"
+      }
+    ]
+  }
+}

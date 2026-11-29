@@ -1,0 +1,253 @@
+{
+  "status": "completed",
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 0.1112492099693678,
+      "validation_loss": 0.06970822466192422
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.05640441692859224,
+      "validation_loss": 0.04564021472577696
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.042394465576965835,
+      "validation_loss": 0.0384288288101002
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.03558703298562939,
+      "validation_loss": 0.032471490265042695
+    },
+    {
+      "epoch": 5,
+      "train_loss": 0.031230261585521467,
+      "validation_loss": 0.030315872350776638
+    },
+    {
+      "epoch": 6,
+      "train_loss": 0.0284058157426929,
+      "validation_loss": 0.029020983380851923
+    },
+    {
+      "epoch": 7,
+      "train_loss": 0.025789721769470614,
+      "validation_loss": 0.02673378876513905
+    },
+    {
+      "epoch": 8,
+      "train_loss": 0.024033722729937545,
+      "validation_loss": 0.027883870665121963
+    },
+    {
+      "epoch": 9,
+      "train_loss": 0.02210198799419461,
+      "validation_loss": 0.02574272474481
+    },
+    {
+      "epoch": 10,
+      "train_loss": 0.019936938308975072,
+      "validation_loss": 0.026194350655983994
+    }
+  ],
+  "best_epoch": 9,
+  "best_validation_loss": 0.02574272474481,
+  "metrics": {
+    "overall": {
+      "count": 703,
+      "mean_pixel_error": 41.29390431697808,
+      "normalized_mean_error": 0.1140593740789205,
+      "pck_0.02": 0.36415362731152207,
+      "pck_0.05": 0.42532005689900426,
+      "pck_0.10": 0.48933143669985774
+    },
+    "per_landmark": {
+      "CEJ-m": {
+        "count": 105,
+        "mean_pixel_error": 34.883796833372806,
+        "normalized_mean_error": 0.09635378630629579,
+        "pck_0.02": 0.4095238095238095,
+        "pck_0.05": 0.44761904761904764,
+        "pck_0.10": 0.5047619047619047
+      },
+      "BL-m": {
+        "count": 106,
+        "mean_pixel_error": 36.29407510889061,
+        "normalized_mean_error": 0.10024916650933761,
+        "pck_0.02": 0.3867924528301887,
+        "pck_0.05": 0.42452830188679247,
+        "pck_0.10": 0.4811320754716981
+      },
+      "RL-m": {
+        "count": 42,
+        "mean_pixel_error": 90.7414135665448,
+        "normalized_mean_error": 0.2506401127631125,
+        "pck_0.02": 0.047619047619047616,
+        "pck_0.05": 0.047619047619047616,
+        "pck_0.10": 0.047619047619047616
+      },
+      "CEJ-d": {
+        "count": 106,
+        "mean_pixel_error": 34.85361373604475,
+        "normalized_mean_error": 0.09627041649067906,
+        "pck_0.02": 0.4339622641509434,
+        "pck_0.05": 0.4811320754716981,
+        "pck_0.10": 0.5377358490566038
+      },
+      "BL-d": {
+        "count": 105,
+        "mean_pixel_error": 34.396695392816866,
+        "normalized_mean_error": 0.0950083459479253,
+        "pck_0.02": 0.42857142857142855,
+        "pck_0.05": 0.4666666666666667,
+        "pck_0.10": 0.5047619047619047
+      },
+      "RL-d": {
+        "count": 43,
+        "mean_pixel_error": 70.8741331912433,
+        "normalized_mean_error": 0.19576398511815118,
+        "pck_0.02": 0.11627906976744186,
+        "pck_0.05": 0.16279069767441862,
+        "pck_0.10": 0.18604651162790697
+      },
+      "RL-c": {
+        "count": 70,
+        "mean_pixel_error": 65.29043337074734,
+        "normalized_mean_error": 0.18034104759009328,
+        "pck_0.02": 0.2714285714285714,
+        "pck_0.05": 0.38571428571428573,
+        "pck_0.10": 0.44285714285714284
+      },
+      "FA": {
+        "count": 42,
+        "mean_pixel_error": 15.061756884041412,
+        "normalized_mean_error": 0.04160261886440955,
+        "pck_0.02": 0.5476190476190477,
+        "pck_0.05": 0.7380952380952381,
+        "pck_0.10": 0.8571428571428571
+      },
+      "FBL-m": {
+        "count": 42,
+        "mean_pixel_error": 15.906390584330492,
+        "normalized_mean_error": 0.04393561189992946,
+        "pck_0.02": 0.5238095238095238,
+        "pck_0.05": 0.6904761904761905,
+        "pck_0.10": 0.8809523809523809
+      },
+      "FBL-d": {
+        "count": 42,
+        "mean_pixel_error": 35.32829540191079,
+        "normalized_mean_error": 0.09758155174395566,
+        "pck_0.02": 0.23809523809523808,
+        "pck_0.05": 0.2619047619047619,
+        "pck_0.10": 0.38095238095238093
+      },
+      "ARR": {
+        "count": 0,
+        "mean_pixel_error": null,
+        "normalized_mean_error": null,
+        "pck_0.02": null,
+        "pck_0.05": null,
+        "pck_0.10": null
+      }
+    },
+    "by_tooth_class": {
+      "single_root": {
+        "count": 318,
+        "mean_pixel_error": 35.28627758145022,
+        "normalized_mean_error": 0.09746549281513398,
+        "pck_0.02": 0.389937106918239,
+        "pck_0.05": 0.44654088050314467,
+        "pck_0.10": 0.4968553459119497
+      },
+      "double_root": {
+        "count": 306,
+        "mean_pixel_error": 46.52157856209238,
+        "normalized_mean_error": 0.12849892059671184,
+        "pck_0.02": 0.38235294117647056,
+        "pck_0.05": 0.4411764705882353,
+        "pck_0.10": 0.4934640522875817
+      },
+      "triple_root": {
+        "count": 79,
+        "mean_pixel_error": 45.227537011824715,
+        "normalized_mean_error": 0.12492460202119847,
+        "pck_0.02": 0.189873417721519,
+        "pck_0.05": 0.27848101265822783,
+        "pck_0.10": 0.4430379746835443
+      }
+    },
+    "rbl": {
+      "mesial": {
+        "ground_truth_assessable_count": 104,
+        "ground_truth_invalid_count": 2,
+        "paired_assessable_count": 90,
+        "prediction_invalid_count": 14,
+        "mae_percentage_points": 49.83080979760665,
+        "rmse_percentage_points": 77.22906930274517
+      },
+      "distal": {
+        "ground_truth_assessable_count": 103,
+        "ground_truth_invalid_count": 3,
+        "paired_assessable_count": 93,
+        "prediction_invalid_count": 10,
+        "mae_percentage_points": 38.07162510507022,
+        "rmse_percentage_points": 54.64932995140683
+      }
+    },
+    "overlays": [
+      "C:\\Users\\ADMIN\\Downloads\\periodontal-annotation-review\\artifacts\\perio-kpt-landmarks\\gate5\\pilot_fold0_geometry_target_v3\\overlays\\01_Image104_object-1.png",
+      "C:\\Users\\ADMIN\\Downloads\\periodontal-annotation-review\\artifacts\\perio-kpt-landmarks\\gate5\\pilot_fold0_geometry_target_v3\\overlays\\02_Image104_object-2.png",
+      "C:\\Users\\ADMIN\\Downloads\\periodontal-annotation-review\\artifacts\\perio-kpt-landmarks\\gate5\\pilot_fold0_geometry_target_v3\\overlays\\03_Image104_object-3.png",
+      "C:\\Users\\ADMIN\\Downloads\\periodontal-annotation-review\\artifacts\\perio-kpt-landmarks\\gate5\\pilot_fold0_geometry_target_v3\\overlays\\04_Image104_object-4.png",
+      "C:\\Users\\ADMIN\\Downloads\\periodontal-annotation-review\\artifacts\\perio-kpt-landmarks\\gate5\\pilot_fold0_geometry_target_v3\\overlays\\05_Image106_object-1.png",
+      "C:\\Users\\ADMIN\\Downloads\\periodontal-annotation-review\\artifacts\\perio-kpt-landmarks\\gate5\\pilot_fold0_geometry_target_v3\\overlays\\06_Image106_object-2.png",
+      "C:\\Users\\ADMIN\\Downloads\\periodontal-annotation-review\\artifacts\\perio-kpt-landmarks\\gate5\\pilot_fold0_geometry_target_v3\\overlays\\07_Image106_object-3.png",
+      "C:\\Users\\ADMIN\\Downloads\\periodontal-annotation-review\\artifacts\\perio-kpt-landmarks\\gate5\\pilot_fold0_geometry_target_v3\\overlays\\08_Image11_object-1.png"
+    ],
+    "condition": "A: ground-truth expanded box to landmark model"
+  },
+  "thermal": {
+    "maximum_temperature_c": 69,
+    "events": []
+  },
+  "memory": {
+    "nvidia_smi_max_used_mib": 854,
+    "torch_peak_allocated_mib": 575.94775390625,
+    "torch_peak_reserved_mib": 618.0
+  },
+  "runtime_seconds": 205.4206988000078,
+  "checkpoint": "C:\\Users\\ADMIN\\Downloads\\periodontal-annotation-review\\artifacts\\perio-kpt-landmarks\\gate5\\pilot_fold0_geometry_target_v3\\best.pt",
+  "checkpoint_reload": {
+    "success": true,
+    "maximum_absolute_difference": 0.0,
+    "epoch": 9,
+    "verified_sha256": "0eac7f3d74e9119f66592fe912397448a77de4b324e3b4960ef1c89a706cc13b",
+    "optimizer_state_restored": true,
+    "generator_state_restored": true
+  },
+  "config": {
+    "fold": 0,
+    "maximum_epochs": 10,
+    "seed": 42,
+    "image_size": 256,
+    "batch_size": 4,
+    "workers": 2,
+    "amp": true,
+    "augmentation": "none",
+    "target_guided_geometry": true,
+    "allowed_classes": [
+      0,
+      1,
+      2
+    ],
+    "train_records": 411,
+    "validation_records": 106,
+    "encoder_weights": "C:\\Users\\ADMIN\\Downloads\\periodontal-annotation-review\\.torch-cache\\hub\\checkpoints\\resnet18-f37072fd.pth",
+    "manifest_sha256": "81cf56b4c9b1a7befb35cbaeeea6f78eab0c64e37ed8baced362be5e3a9f63d7",
+    "early_stopping_patience": 3
+  },
+  "latest_checkpoint": "C:\\Users\\ADMIN\\Downloads\\periodontal-annotation-review\\artifacts\\perio-kpt-landmarks\\gate5\\pilot_fold0_geometry_target_v3\\latest.pt"
+}

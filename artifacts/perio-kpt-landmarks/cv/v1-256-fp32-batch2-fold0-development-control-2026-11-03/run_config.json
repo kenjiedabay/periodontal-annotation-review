@@ -1,0 +1,26 @@
+{
+  "arch": "v1",
+  "image_size": 256,
+  "folds": [
+    0
+  ],
+  "seeds": [
+    42
+  ],
+  "epochs": 30,
+  "patience": 6,
+  "min_delta": 0.0001,
+  "batch": 2,
+  "accum": 2,
+  "lr": 0.0003,
+  "weight_decay": 0.0001,
+  "select": "nme_root",
+  "geometry": false,
+  "box_jitter_train": 0.08,
+  "box_jitter_eval": 0.1,
+  "imagenet_normalize": false,
+  "amp": false,
+  "skip_hash_check": false,
+  "smoke": false,
+  "manifest_file_sha256": "c4586352afbc42d067d979ddf13560aa89d8c9b3a2ef7f0f7a2462abd66802ba"
+}

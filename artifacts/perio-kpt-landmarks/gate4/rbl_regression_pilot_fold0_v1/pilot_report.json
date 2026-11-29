@@ -1,0 +1,122 @@
+{
+  "status": "completed",
+  "best_epoch": 5,
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 0.00950426613180576,
+      "validation_loss": 0.004794071647580186
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.006216847762330978,
+      "validation_loss": 0.0032797299727977624
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.005337553045217081,
+      "validation_loss": 0.004108826706695529
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.004044569256188217,
+      "validation_loss": 0.0031511396129026937
+    },
+    {
+      "epoch": 5,
+      "train_loss": 0.0036377399828956343,
+      "validation_loss": 0.0028906095210673674
+    },
+    {
+      "epoch": 6,
+      "train_loss": 0.0031815750032532803,
+      "validation_loss": 0.0034835909771675877
+    },
+    {
+      "epoch": 7,
+      "train_loss": 0.0032869068575396825,
+      "validation_loss": 0.003664475600707415
+    },
+    {
+      "epoch": 8,
+      "train_loss": 0.0025214638434352186,
+      "validation_loss": 0.0030259221058035763
+    }
+  ],
+  "train": {
+    "mesial": {
+      "count": 389,
+      "mae_percentage_points": 4.6336863004149995,
+      "rmse_percentage_points": 6.056802526557043,
+      "calibrated_p90_error_radius": 8.986796760559082,
+      "acceptable_count": 22,
+      "acceptable_coverage": 0.056555269922879174,
+      "category_accuracy_when_acceptable": 0.9545454545454546
+    },
+    "distal": {
+      "count": 394,
+      "mae_percentage_points": 5.135519356897035,
+      "rmse_percentage_points": 6.605316452729059,
+      "calibrated_p90_error_radius": 13.38868064880371,
+      "acceptable_count": 14,
+      "acceptable_coverage": 0.03553299492385787,
+      "category_accuracy_when_acceptable": 1.0
+    },
+    "overall": {
+      "count": 783,
+      "mae_percentage_points": 4.886205105336995,
+      "rmse_percentage_points": 6.338746452234322
+    }
+  },
+  "validation": {
+    "mesial": {
+      "count": 104,
+      "mae_percentage_points": 5.287406770082621,
+      "rmse_percentage_points": 6.7684429958863435,
+      "calibrated_p90_error_radius": 8.986796760559082,
+      "acceptable_count": 1,
+      "acceptable_coverage": 0.009615384615384616,
+      "category_accuracy_when_acceptable": 1.0
+    },
+    "distal": {
+      "count": 103,
+      "mae_percentage_points": 6.676535185100962,
+      "rmse_percentage_points": 8.402968264300181,
+      "calibrated_p90_error_radius": 13.38868064880371,
+      "acceptable_count": 1,
+      "acceptable_coverage": 0.009708737864077669,
+      "category_accuracy_when_acceptable": 1.0
+    },
+    "overall": {
+      "count": 207,
+      "mae_percentage_points": 5.978615594946819,
+      "rmse_percentage_points": 7.6256769821422505
+    }
+  },
+  "calibration": {
+    "method": "fold-0 validation absolute residual 90th percentile",
+    "error_radius_percentage_points": {
+      "mesial": 8.986796760559082,
+      "distal": 13.38868064880371
+    },
+    "rule": "uncertain when prediction +/- calibrated radius crosses 15% or 33%; no clinical stage assigned"
+  },
+  "initialization": {
+    "source_epoch": 12,
+    "encoder_tensors_loaded": 120
+  },
+  "thermal": {
+    "maximum_temperature_c": 56,
+    "events": []
+  },
+  "memory": {
+    "max_used_mib": 1339,
+    "torch_peak_reserved_mib": 276.0
+  },
+  "runtime_seconds": 302.41345400000137,
+  "checkpoint_reload": {
+    "success": true,
+    "sha256": "11363014ca826de6bb0ac2053c37c5f0c474a8bebe89675eac393a63186aeb8a"
+  },
+  "release_gate": "dentist review and connected predicted-crop evaluation required before frontend use"
+}

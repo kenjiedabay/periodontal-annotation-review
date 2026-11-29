@@ -1,0 +1,36 @@
+{
+  "task": "image_level_cej_and_apex_point_localization",
+  "train_images": 649,
+  "validation_images": 150,
+  "test_used": false,
+  "device": "cuda",
+  "radius_pixels_at_model_size": 8,
+  "history": [
+    {
+      "epoch": 1,
+      "loss": 1.2312536020220424,
+      "threshold": 0.6,
+      "validation": {
+        "cej": {
+          "tp": 5,
+          "predicted": 1800,
+          "reference": 919,
+          "precision": 0.002777777777777778,
+          "recall": 0.00544069640914037,
+          "f1": 0.003677822728944465
+        },
+        "apex": {
+          "tp": 52,
+          "predicted": 1464,
+          "reference": 661,
+          "precision": 0.03551912568306011,
+          "recall": 0.07866868381240545,
+          "f1": 0.04894117647058824
+        },
+        "macro_f1": 0.02630949959976635
+      }
+    }
+  ],
+  "best_validation_macro_f1": 0.02630949959976635,
+  "limitation": "Points are not linked to tooth instances or bone lines; this is not a bone-loss measurement."
+}

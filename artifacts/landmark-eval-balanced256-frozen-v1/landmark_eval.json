@@ -1,0 +1,258 @@
+{
+  "config": {
+    "dataset_root": "datasets\\sources\\denpar\\Dataset",
+    "split": "Validation",
+    "train_image_dir": "dataset\\raw",
+    "ids_json": "artifacts\\bone_line_record_ids.json",
+    "no_ids": false,
+    "out_dir": "artifacts\\landmark-eval-balanced256-frozen-v1",
+    "backend_dir": "backend",
+    "landmark_checkpoint": "models\\denpar_cej_apex_heatmap_balanced_256\\best.pt",
+    "points_json": null,
+    "boneline_checkpoint": "models\\bone_line_resnet18_unet_384_v3_tol9\\best.pt",
+    "oracle": false,
+    "decode": "integer",
+    "threshold": null,
+    "boneline_threshold": null,
+    "max_cej_peaks": 12,
+    "max_apex_peaks": 10,
+    "min_iou": 0.5,
+    "cej_tol": 8.0,
+    "apex_tol": 15.0,
+    "pred_cej_tol_frac": 0.1,
+    "pred_apex_tol_frac": 0.15,
+    "x_pad": 0.15,
+    "max_ratio": 1.0,
+    "stop_mae": 15.0,
+    "boot": 1000,
+    "seed": 42,
+    "overlay_dir": "artifacts\\landmark-eval-balanced256-frozen-v1\\overlays",
+    "overlay_count": 8
+  },
+  "predictor": {
+    "landmark_checkpoint": {
+      "path": "models\\denpar_cej_apex_heatmap_balanced_256\\best.pt",
+      "size": 256,
+      "threshold": 0.7,
+      "epoch": 11
+    },
+    "boneline_checkpoint": {
+      "path": "models\\bone_line_resnet18_unet_384_v3_tol9\\best.pt",
+      "architecture": "resnet18_unet",
+      "size": 384,
+      "preprocessing": "clahe_letterbox",
+      "threshold": 0.65,
+      "epoch": 2
+    }
+  },
+  "frozen_id_filter_used": true,
+  "n_ids_considered": 147,
+  "counts": {
+    "radiographs": 147,
+    "teeth": 643,
+    "matched_teeth": 643,
+    "gt_complete_teeth": 312,
+    "pred_landmarks_incomplete_for_tooth": 108,
+    "gt_incomplete_landmarks": 329,
+    "pred_no_bone_pixels_in_window": 3,
+    "gt_degenerate_or_implausible": 1,
+    "gt_no_bone_line_near_tooth": 1
+  },
+  "median_tooth_length_px": 607.3442462372227,
+  "landmark_point_metrics": {
+    "cej": {
+      "gt_points_in_matched_teeth": 899,
+      "pred_points_total": 1639,
+      "gt_points_unassigned_to_any_tooth": 1,
+      "pred_points_unassigned": 68,
+      "gt_points_with_a_pred_in_same_tooth": 805,
+      "mean_err_tooth_lengths": 0.11928555967246296,
+      "median_err_tooth_lengths": 0.06557712084825172,
+      "p90_err_tooth_lengths": 0.30166697959511973,
+      "median_err_px": 40.356712886954,
+      "within_0.05_tooth_length": {
+        "tp": 313,
+        "precision": 0.19097010372178158,
+        "recall": 0.3481646273637375,
+        "f1": 0.24665090622537433
+      },
+      "within_0.10_tooth_length": {
+        "tp": 524,
+        "precision": 0.31970713849908483,
+        "recall": 0.5828698553948832,
+        "f1": 0.4129235618597321
+      }
+    },
+    "apex": {
+      "gt_points_in_matched_teeth": 640,
+      "pred_points_total": 1446,
+      "gt_points_unassigned_to_any_tooth": 7,
+      "pred_points_unassigned": 409,
+      "gt_points_with_a_pred_in_same_tooth": 454,
+      "mean_err_tooth_lengths": 0.20374112855162224,
+      "median_err_tooth_lengths": 0.1237674831144663,
+      "p90_err_tooth_lengths": 0.4808479681700037,
+      "median_err_px": 76.80391817443935,
+      "within_0.05_tooth_length": {
+        "tp": 70,
+        "precision": 0.048409405255878286,
+        "recall": 0.109375,
+        "f1": 0.06711409395973154
+      },
+      "within_0.10_tooth_length": {
+        "tp": 187,
+        "precision": 0.12932226832641772,
+        "recall": 0.2921875,
+        "f1": 0.17929050814956857
+      }
+    }
+  },
+  "bone_loss_error": {
+    "gt_complete_sites": 624,
+    "gt_pct_distribution": {
+      "mean": 21.30698463431095,
+      "sd": 18.275230363115654,
+      "share_stage_I": 0.5144230769230769,
+      "share_stage_II": 0.266025641025641,
+      "share_stage_III": 0.21955128205128205
+    },
+    "constant_mean_predictor_mae": 14.345595098605045,
+    "constant_median_predictor_mae": 13.375322366596066,
+    "scenarios_own_coverage": {
+      "S1 predicted CEJ+apex, annotated crest": {
+        "n_sites": 408,
+        "coverage_of_gt_complete_sites": 0.6538461538461539,
+        "mae_points": 20.773721246149506,
+        "mae_ci95_image_cluster_bootstrap": [
+          18.25069717242613,
+          23.37828219785021
+        ],
+        "median_abs_error": 11.764413323935685,
+        "rmse": 29.887619622317462,
+        "bias_mean_signed": 15.03381853293656,
+        "within_5_points": 0.23284313725490197,
+        "within_10_points": 0.4485294117647059,
+        "within_15_points": 0.5465686274509803,
+        "stage_accuracy": 0.4852941176470588,
+        "stage_qwk": 0.3241836251774727,
+        "stop_rule_mae": 15.0,
+        "point_estimate_meets_stop_rule": false,
+        "upper_ci_meets_stop_rule": false
+      },
+      "S2 annotated CEJ+apex, predicted bone line": {
+        "n_sites": 618,
+        "coverage_of_gt_complete_sites": 0.9903846153846154,
+        "mae_points": 6.1192898052547875,
+        "mae_ci95_image_cluster_bootstrap": [
+          5.295853698848619,
+          6.99000690775254
+        ],
+        "median_abs_error": 3.3749984131774373,
+        "rmse": 11.078486506330034,
+        "bias_mean_signed": -3.575988353122468,
+        "within_5_points": 0.7200647249190939,
+        "within_10_points": 0.8673139158576052,
+        "within_15_points": 0.912621359223301,
+        "stage_accuracy": 0.8155339805825242,
+        "stage_qwk": 0.7674039318019295,
+        "stop_rule_mae": 15.0,
+        "point_estimate_meets_stop_rule": true,
+        "upper_ci_meets_stop_rule": true
+      },
+      "S3 everything predicted": {
+        "n_sites": 404,
+        "coverage_of_gt_complete_sites": 0.6474358974358975,
+        "mae_points": 19.85213943748813,
+        "mae_ci95_image_cluster_bootstrap": [
+          17.59176658369028,
+          22.347884527957266
+        ],
+        "median_abs_error": 11.744973447650011,
+        "rmse": 29.03384740537269,
+        "bias_mean_signed": 10.311350233086461,
+        "within_5_points": 0.2599009900990099,
+        "within_10_points": 0.45792079207920794,
+        "within_15_points": 0.5792079207920792,
+        "stage_accuracy": 0.49504950495049505,
+        "stage_qwk": 0.2873443718203277,
+        "stop_rule_mae": 15.0,
+        "point_estimate_meets_stop_rule": false,
+        "upper_ci_meets_stop_rule": false
+      }
+    },
+    "scenarios_common_sites": {
+      "S1 predicted CEJ+apex, annotated crest": {
+        "n_sites": 404,
+        "coverage_of_gt_complete_sites": 0.6474358974358975,
+        "mae_points": 20.56367073758698,
+        "mae_ci95_image_cluster_bootstrap": [
+          18.05981596218003,
+          23.110644844974047
+        ],
+        "median_abs_error": 11.707325828087086,
+        "rmse": 29.623779486272966,
+        "bias_mean_signed": 14.774999435874378,
+        "within_5_points": 0.23267326732673269,
+        "within_10_points": 0.4504950495049505,
+        "within_15_points": 0.5495049504950495,
+        "stage_accuracy": 0.48514851485148514,
+        "stage_qwk": 0.3231109603862863,
+        "stop_rule_mae": 15.0,
+        "point_estimate_meets_stop_rule": false,
+        "upper_ci_meets_stop_rule": false
+      },
+      "S2 annotated CEJ+apex, predicted bone line": {
+        "n_sites": 404,
+        "coverage_of_gt_complete_sites": 0.6474358974358975,
+        "mae_points": 6.0920532532303815,
+        "mae_ci95_image_cluster_bootstrap": [
+          5.156712794828891,
+          7.129449916385827
+        ],
+        "median_abs_error": 3.4256159076207933,
+        "rmse": 11.197322089013081,
+        "bias_mean_signed": -3.7368546324902727,
+        "within_5_points": 0.7400990099009901,
+        "within_10_points": 0.8688118811881188,
+        "within_15_points": 0.9108910891089109,
+        "stage_accuracy": 0.8316831683168316,
+        "stage_qwk": 0.7772006698017667,
+        "stop_rule_mae": 15.0,
+        "point_estimate_meets_stop_rule": true,
+        "upper_ci_meets_stop_rule": true
+      },
+      "S3 everything predicted": {
+        "n_sites": 404,
+        "coverage_of_gt_complete_sites": 0.6474358974358975,
+        "mae_points": 19.85213943748813,
+        "mae_ci95_image_cluster_bootstrap": [
+          17.40263010710163,
+          22.202705135933535
+        ],
+        "median_abs_error": 11.744973447650011,
+        "rmse": 29.03384740537269,
+        "bias_mean_signed": 10.311350233086461,
+        "within_5_points": 0.2599009900990099,
+        "within_10_points": 0.45792079207920794,
+        "within_15_points": 0.5792079207920792,
+        "stage_accuracy": 0.49504950495049505,
+        "stage_qwk": 0.2873443718203277,
+        "stop_rule_mae": 15.0,
+        "point_estimate_meets_stop_rule": false,
+        "upper_ci_meets_stop_rule": false
+      }
+    },
+    "s1_raw_over_100_count": 28,
+    "s2_raw_over_100_count": 2,
+    "s3_raw_over_100_count": 25,
+    "common_site_count": 404
+  },
+  "notes": [
+    "Tooth masks/boxes are ground truth (oracle teeth); tooth segmentation error is not included.",
+    "Reference percentages are annotation-derived geometry, not clinical truth or expert ratings.",
+    "Predicted percentages are clipped to [0,100]; *_raw_over_100_count reports how many exceeded 100.",
+    "Read MAE together with coverage; own-coverage rows can differ in which teeth they include. Use the common-sites rows to compare scenarios.",
+    "Predicted bone-line crest = nearest predicted-mask pixel; thick masks bias the crest slightly toward the CEJ.",
+    "stop_rule_mae is provisional and must be agreed in advance, not chosen after seeing results."
+  ]
+}

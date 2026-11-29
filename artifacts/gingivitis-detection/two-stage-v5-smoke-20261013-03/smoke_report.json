@@ -1,0 +1,31 @@
+{
+  "status": "passed",
+  "experiment": "gingivitis_two_stage_v5_smoke",
+  "seed": 42,
+  "source_labels_modified": false,
+  "detector_classes": [
+    "background",
+    "gingival_region"
+  ],
+  "classifier_classes": [
+    "MGI0",
+    "MGI1",
+    "MGI2",
+    "MGI3",
+    "MGI4"
+  ],
+  "classifier_loss": 1.8182511925697327,
+  "detector_samples": 4,
+  "classifier_crops": 10,
+  "epochs": 1,
+  "split_manifest_sha256": "eca26af6d4857a13cb7fa22ea09cbab0aae72be57f58419b6a14ce1eb2d5f0e8",
+  "test_split_used": false,
+  "detector_loss": 1.5490511655807495,
+  "tiny_classifier_accuracy": 0.2,
+  "checkpoint_reload": true,
+  "checkpoint_sha256": "92b22698506bb881a2a749979af57bd3ebe003bcc45b98045368a08905542cd5",
+  "max_temperature_c": 43,
+  "max_vram_mib": 1100,
+  "thermal_events": [],
+  "runtime_seconds": 30.65518349999911
+}
