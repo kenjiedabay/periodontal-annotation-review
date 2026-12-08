@@ -1,0 +1,282 @@
+{
+  "status": "SYNTHETIC_EDUCATION_ONLY",
+  "task": "paired synthetic appearance editing, not prognosis or treatment-response prediction",
+  "scenarios": {
+    "1": "worsening_inflammation",
+    "0": "lower_inflammation_reference"
+  },
+  "source": "datasets/sources/gingivitis_longitudinal_synthetic",
+  "source_pairs_sha256": "c25a9925eb03abe4a99b40e505dde102cd9f99b2bde936fb873868e6b72c4b32",
+  "image_size": [
+    256,
+    160
+  ],
+  "seed": 42,
+  "counts": {
+    "source_pairs": 1000,
+    "training_pairs": 730,
+    "validation_pairs": 146,
+    "heldout_pairs_untouched": 124
+  },
+  "limitations": [
+    "All source images depict gingivitis; severity labels are relative redness tertiles.",
+    "The lower-inflammation direction reverses a synthetic edit and is not evidence of patient recovery.",
+    "Generated outputs require expert visual review before any patient-facing use."
+  ],
+  "device": "cuda",
+  "best_validation_l1": 0.006398347482833688,
+  "epochs_completed": 50,
+  "history": [
+    {
+      "epoch": 1,
+      "training_l1": 0.010020271854551687,
+      "validation_l1": 0.007955057558403712
+    },
+    {
+      "epoch": 2,
+      "training_l1": 0.007537492614698737,
+      "validation_l1": 0.007951891626397225
+    },
+    {
+      "epoch": 3,
+      "training_l1": 0.007512674539362731,
+      "validation_l1": 0.007877840258215116
+    },
+    {
+      "epoch": 4,
+      "training_l1": 0.007477494163362131,
+      "validation_l1": 0.007841103466134093
+    },
+    {
+      "epoch": 5,
+      "training_l1": 0.007467553341021276,
+      "validation_l1": 0.00782964919527916
+    },
+    {
+      "epoch": 6,
+      "training_l1": 0.007450870993508868,
+      "validation_l1": 0.007803076383185713
+    },
+    {
+      "epoch": 7,
+      "training_l1": 0.00736080972120574,
+      "validation_l1": 0.007670424953443274
+    },
+    {
+      "epoch": 8,
+      "training_l1": 0.007124986186980793,
+      "validation_l1": 0.007351582990661604
+    },
+    {
+      "epoch": 9,
+      "training_l1": 0.006921515141754118,
+      "validation_l1": 0.007194416048047749
+    },
+    {
+      "epoch": 10,
+      "training_l1": 0.006810333833659757,
+      "validation_l1": 0.007103761050799122
+    },
+    {
+      "epoch": 11,
+      "training_l1": 0.00670314839058747,
+      "validation_l1": 0.007060667273660773
+    },
+    {
+      "epoch": 12,
+      "training_l1": 0.006629553142526786,
+      "validation_l1": 0.007043993554703177
+    },
+    {
+      "epoch": 13,
+      "training_l1": 0.0065842678323898415,
+      "validation_l1": 0.007083039516455507
+    },
+    {
+      "epoch": 14,
+      "training_l1": 0.006547629450486131,
+      "validation_l1": 0.007128343544049894
+    },
+    {
+      "epoch": 15,
+      "training_l1": 0.006505235696645224,
+      "validation_l1": 0.006922207187572026
+    },
+    {
+      "epoch": 16,
+      "training_l1": 0.00646127164619018,
+      "validation_l1": 0.006877894393385273
+    },
+    {
+      "epoch": 17,
+      "training_l1": 0.006425643593634236,
+      "validation_l1": 0.006969449903867016
+    },
+    {
+      "epoch": 18,
+      "training_l1": 0.0064002178175604505,
+      "validation_l1": 0.006846377954363278
+    },
+    {
+      "epoch": 19,
+      "training_l1": 0.006348121163677679,
+      "validation_l1": 0.006836716272787416
+    },
+    {
+      "epoch": 20,
+      "training_l1": 0.006329876648849004,
+      "validation_l1": 0.00685278088806971
+    },
+    {
+      "epoch": 21,
+      "training_l1": 0.006323130616331345,
+      "validation_l1": 0.0067958362434552685
+    },
+    {
+      "epoch": 22,
+      "training_l1": 0.006271624114772637,
+      "validation_l1": 0.006729583394581869
+    },
+    {
+      "epoch": 23,
+      "training_l1": 0.006255265603428834,
+      "validation_l1": 0.006743205396552064
+    },
+    {
+      "epoch": 24,
+      "training_l1": 0.006231446580782737,
+      "validation_l1": 0.0067200864490853055
+    },
+    {
+      "epoch": 25,
+      "training_l1": 0.006205027948503625,
+      "validation_l1": 0.006696793389374807
+    },
+    {
+      "epoch": 26,
+      "training_l1": 0.006177863893290497,
+      "validation_l1": 0.006641813820083392
+    },
+    {
+      "epoch": 27,
+      "training_l1": 0.006164985109273702,
+      "validation_l1": 0.0066667480011508885
+    },
+    {
+      "epoch": 28,
+      "training_l1": 0.00617641319890749,
+      "validation_l1": 0.006743372752241892
+    },
+    {
+      "epoch": 29,
+      "training_l1": 0.0061430770227660055,
+      "validation_l1": 0.00661067949038118
+    },
+    {
+      "epoch": 30,
+      "training_l1": 0.006091561146743901,
+      "validation_l1": 0.006575443306470026
+    },
+    {
+      "epoch": 31,
+      "training_l1": 0.006080378899478341,
+      "validation_l1": 0.006567026280104842
+    },
+    {
+      "epoch": 32,
+      "training_l1": 0.006054991701847478,
+      "validation_l1": 0.006604435305072836
+    },
+    {
+      "epoch": 33,
+      "training_l1": 0.006051273187239693,
+      "validation_l1": 0.006581833904192328
+    },
+    {
+      "epoch": 34,
+      "training_l1": 0.006042955456020897,
+      "validation_l1": 0.0066326722842917595
+    },
+    {
+      "epoch": 35,
+      "training_l1": 0.006033342354611991,
+      "validation_l1": 0.0066982878533672525
+    },
+    {
+      "epoch": 36,
+      "training_l1": 0.006004731322651448,
+      "validation_l1": 0.006533114285501716
+    },
+    {
+      "epoch": 37,
+      "training_l1": 0.006003327652403753,
+      "validation_l1": 0.006577409239120135
+    },
+    {
+      "epoch": 38,
+      "training_l1": 0.006005321528558453,
+      "validation_l1": 0.0066286660764859695
+    },
+    {
+      "epoch": 39,
+      "training_l1": 0.005956796402341291,
+      "validation_l1": 0.006507876882814382
+    },
+    {
+      "epoch": 40,
+      "training_l1": 0.0059304865294021285,
+      "validation_l1": 0.006575004457066593
+    },
+    {
+      "epoch": 41,
+      "training_l1": 0.005952751098124132,
+      "validation_l1": 0.006577134874041222
+    },
+    {
+      "epoch": 42,
+      "training_l1": 0.005884478048561779,
+      "validation_l1": 0.006469002658645856
+    },
+    {
+      "epoch": 43,
+      "training_l1": 0.005888390782199902,
+      "validation_l1": 0.006487676841483269
+    },
+    {
+      "epoch": 44,
+      "training_l1": 0.005867518723164111,
+      "validation_l1": 0.006449227899176889
+    },
+    {
+      "epoch": 45,
+      "training_l1": 0.0058369064805646464,
+      "validation_l1": 0.006407298535516817
+    },
+    {
+      "epoch": 46,
+      "training_l1": 0.00583020369968798,
+      "validation_l1": 0.0064547882300533665
+    },
+    {
+      "epoch": 47,
+      "training_l1": 0.005809531249871401,
+      "validation_l1": 0.006443163466780153
+    },
+    {
+      "epoch": 48,
+      "training_l1": 0.005782950925959708,
+      "validation_l1": 0.006398347482833688
+    },
+    {
+      "epoch": 49,
+      "training_l1": 0.005793795677233641,
+      "validation_l1": 0.006459775621488214
+    },
+    {
+      "epoch": 50,
+      "training_l1": 0.005768036377960689,
+      "validation_l1": 0.006523945138334684
+    }
+  ],
+  "heldout_evaluated": false
+}

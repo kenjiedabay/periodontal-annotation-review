@@ -1,0 +1,56 @@
+{
+  "status": "completed",
+  "evaluation_split": "Validation",
+  "test_split_used": false,
+  "source_labels_modified": false,
+  "images_exported": false,
+  "matching": {
+    "minimum_iou": 0.5,
+    "method": "descending_iou_one_to_one"
+  },
+  "detector_threshold": 0.8,
+  "matched_regions": 2121,
+  "ground_truth_regions": 2160,
+  "predicted_regions": 2145,
+  "matched_localization_coverage": 0.9819444444444444,
+  "truth_class_counts": [
+    29,
+    300,
+    755,
+    732,
+    305
+  ],
+  "decoder_metrics": {
+    "categorical_argmax": {
+      "macro_f1": 0.34572347857495667,
+      "mgi0_recall": 0.3103448275862069,
+      "mae": 0.7298444130127298,
+      "quadratic_weighted_kappa": 0.44187708697882444,
+      "exact_accuracy": 0.45025931164545024
+    },
+    "ordinal_only_round": {
+      "macro_f1": 0.3363732858945213,
+      "mgi0_recall": 0.0,
+      "mae": 0.6487505893446488,
+      "quadratic_weighted_kappa": 0.43114661068201976,
+      "exact_accuracy": 0.4526166902404526
+    },
+    "current_fused_round": {
+      "macro_f1": 0.345499816668486,
+      "mgi0_recall": 0.0,
+      "mae": 0.636963696369637,
+      "quadratic_weighted_kappa": 0.44174749318459217,
+      "exact_accuracy": 0.46204620462046203
+    }
+  },
+  "recommended_by_validation_macro_f1": "categorical_argmax",
+  "manifest_sha256": "eca26af6d4857a13cb7fa22ea09cbab0aae72be57f58419b6a14ce1eb2d5f0e8",
+  "detector_checkpoint": "C:\\Users\\ADMIN\\Downloads\\periodontal-annotation-review\\backend\\artifacts\\gingivitis-detection\\candidate-region-recall-retrain-rerun\\detector_best.pt",
+  "detector_sha256": "23622a1c8f7ef9be93da1589980d7155e8fdc7bb32ad9906853206682963bccd",
+  "classifier_checkpoint": "C:\\Users\\ADMIN\\Downloads\\periodontal-annotation-review\\backend\\artifacts\\gingivitis-detection\\candidate-region-recall-retrain-rerun\\classifier_best.pt",
+  "classifier_sha256": "a067935b58c9f2e00dd20cc96b0cfb6fdbec455d20f4a84aa181710a2f2e3eb7",
+  "notes": [
+    "Decoder comparison only; no checkpoint was retrained or changed.",
+    "QWK supplements, not replaces, macro-F1 and per-class recall under imbalance."
+  ]
+}

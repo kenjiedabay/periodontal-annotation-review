@@ -1,0 +1,23 @@
+{
+  "status": "completed",
+  "evaluation_split": "Validation",
+  "test_split_used": false,
+  "source_labels_modified": false,
+  "matched_mgi0_detector_mgi2plus_cases": 19,
+  "detector_threshold": 0.8,
+  "minimum_iou": 0.5,
+  "detector_crop_distribution": {
+    "MGI2": 10,
+    "MGI3": 9
+  },
+  "annotation_crop_distribution": {
+    "MGI0": 2,
+    "MGI1": 3,
+    "MGI2": 7,
+    "MGI3": 7
+  },
+  "annotation_crop_mgi0_or_mgi1_count": 5,
+  "annotation_crop_lower_than_detector_count": 7,
+  "manifest_sha256": "eca26af6d4857a13cb7fa22ea09cbab0aae72be57f58419b6a14ce1eb2d5f0e8",
+  "interpretation_boundary": "A grade drop on annotation crops supports crop-context sensitivity but does not establish an annotation error or clinical label."
+}

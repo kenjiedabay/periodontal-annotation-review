@@ -2,6 +2,7 @@ import { useCallback, useEffect, useState } from 'react';
 import ThesisNavigation from './components/ThesisNavigation';
 import ExpertAnnotationPanel from './components/ExpertAnnotationPanel';
 import SimpleValidation from './features/expert-validation/SimpleValidation';
+import ExpertEvaluationWorkspace from './features/expert-validation/ExpertEvaluationWorkspace';
 import DatasetValidationQueue from './components/DatasetValidationQueue';
 import ExpertCorrectionWorkspace from './components/ExpertCorrectionWorkspace';
 import ExpertValidationPanel from './components/ExpertValidationPanel';
@@ -67,6 +68,7 @@ function readImage(file: File, source: LoadedImage['source'], modality?: Support
 
 export default function AnnotationApp() {
   const [expertStudyMode, setExpertStudyMode] = useState(() => !new URLSearchParams(window.location.search).get('pilot') || new URLSearchParams(window.location.search).get('pilot') === 'expert-validation');
+  const [modelExpertEvaluationMode, setModelExpertEvaluationMode] = useState(() => new URLSearchParams(window.location.search).get('pilot') === 'model-expert-evaluation');
   const [datasetQueueMode, setDatasetQueueMode] = useState(() => ['dataset-validation', 'expert-correction'].includes(new URLSearchParams(window.location.search).get('pilot') || ''));
   const [datasetInventoryMode, setDatasetInventoryMode] = useState(() => new URLSearchParams(window.location.search).get('pilot') === 'dataset-inventory');
   const [groundTruthPilotMode, setGroundTruthPilotMode] = useState(() => new URLSearchParams(window.location.search).get('pilot') === 'ground-truth-v1');
@@ -102,6 +104,7 @@ export default function AnnotationApp() {
   useEffect(() => { fetch(`${API}/api/stage2c/queue`).then(response => response.ok ? response.json() : Promise.reject(new Error('Case library unavailable'))).then(data => setCaseLibrary(data.entries || [])).catch(() => setCaseLibrary([])); }, []);
 
   if (expertStudyMode) return <><ThesisNavigation active="evaluation" /><SimpleValidation onExit={() => { window.history.replaceState(null, '', '?pilot=upload-testing'); setExpertStudyMode(false); }} /></>;
+  if (modelExpertEvaluationMode) return <><ThesisNavigation active="evaluation" /><ExpertEvaluationWorkspace onExit={() => { window.history.replaceState(null, '', '?pilot=upload-testing'); setModelExpertEvaluationMode(false); }} /></>;
   if (groundTruthPilotMode) return <><ThesisNavigation active="dataset" /><GroundTruthPilotPanel onExit={() => { window.history.replaceState(null, '', window.location.pathname); setGroundTruthPilotMode(false); }} /></>;
   if (datasetInventoryMode) return <><ThesisNavigation active="dataset" /><DatasetValidationQueue onExit={() => { window.history.replaceState(null, '', '?pilot=dataset-validation'); setDatasetInventoryMode(false); setDatasetQueueMode(true); }} /></>;
   if (datasetQueueMode) return <><ThesisNavigation active="dataset" /><ExpertCorrectionWorkspace onExit={() => { window.history.replaceState(null, '', window.location.pathname); setDatasetQueueMode(false); }} onInventory={() => { window.history.replaceState(null, '', '?pilot=dataset-inventory'); setDatasetQueueMode(false); setDatasetInventoryMode(true); }} /></>;

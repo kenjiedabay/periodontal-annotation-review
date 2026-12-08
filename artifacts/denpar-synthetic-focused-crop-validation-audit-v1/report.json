@@ -1,0 +1,39 @@
+{
+  "scope": "Validation only; Testing images and rows were not loaded.",
+  "status": "SYNTHETIC_DEMONSTRATION_ONLY",
+  "overall": {
+    "n": 157,
+    "mae_pixels": 20.6467,
+    "mean_signed_error_pixels": 5.7167
+  },
+  "by_transition": {
+    "mild -> moderate": {
+      "n": 98,
+      "mae_pixels": 21.4159,
+      "mean_signed_error_pixels": 10.8352
+    },
+    "moderate -> severe": {
+      "n": 59,
+      "mae_pixels": 19.3691,
+      "mean_signed_error_pixels": -2.7852
+    }
+  },
+  "by_delta_bin": {
+    "large_>=150": {
+      "n": 32,
+      "mae_pixels": 22.3922,
+      "mean_signed_error_pixels": -17.4147
+    },
+    "medium_100_149": {
+      "n": 70,
+      "mae_pixels": 17.6049,
+      "mean_signed_error_pixels": 3.0088
+    },
+    "small_<100": {
+      "n": 55,
+      "mae_pixels": 23.5026,
+      "mean_signed_error_pixels": 22.6213
+    }
+  },
+  "crop_localization": "Crop centers identify the strongest paired-image difference region. This verifies synthetic change focus only, not anatomical or clinical correctness."
+}

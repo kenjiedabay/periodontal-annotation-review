@@ -23,7 +23,7 @@ export default function PerioKptPreviewPanel({imageId,imageFile,imageSrc,onBack}
  if(error)return <div className="save-error" role="alert">{error}</div>;
  if(!result)return <div role="status">Running Mask R-CNN and Perio-KPT inference…</div>;
  if(result.model_status==='unavailable')return <div className="save-error">Preview unavailable. {result.model_error}</div>;
- if(review)return <PipelineReport review={review} imageName={imageFile.name} imageSrc={imageSrc} onBack={onBack} clinicalOutputOnly/>;
+ if(review)return <PipelineReport review={review} imageName={imageFile.name} imageSrc={imageSrc} imageFile={imageFile} onBack={onBack} clinicalOutputOnly/>;
  const guess=tooth?.radiographic_periodontal_guess,overall=result.overall_rbl;
  const assessable=result.instances.filter(item=>item.radiographic_periodontal_guess?.category);
  const highest=assessable.reduce<Instance|undefined>((current,item)=>(item.radiographic_periodontal_guess.highest_rbl_percent??-1)>(current?.radiographic_periodontal_guess.highest_rbl_percent??-1)?item:current,undefined);

@@ -40,6 +40,35 @@ export async function getSyntheticProgression(payload: {
   return response.json();
 }
 
+export async function getSyntheticFollowup(file: File, scenario: 'stable' | 'slow_change' | 'faster_change'): Promise<{image_data_url:string; disclaimer:string}> {
+  const body = new FormData();
+  body.append('file', file);
+  body.append('scenario', scenario === 'faster_change' ? 'moderate_to_severe' : 'mild_to_moderate');
+  body.append('change_amount', scenario === 'faster_change' ? '160' : scenario === 'slow_change' ? '90' : '40');
+  const response = await fetch(`${API_URL}/analysis/synthetic-followup`, {method:'POST', body});
+  if (!response.ok) throw new Error(`Synthetic follow-up projection failed (${response.status}).`);
+  return response.json();
+}
+
+export async function getGingivitisEducationScenarios(): Promise<import('../types').GingivitisEducationScenariosResponse> {
+  const response = await fetch(`${API_URL}/analysis/gingivitis-education-scenarios`);
+  if (!response.ok) throw new Error(`Gingivitis education examples unavailable (${response.status}).`);
+  return response.json();
+}
+
+export async function getGingivitisSyntheticScenario(file: File, scenario: 'lower_inflammation_reference' | 'worsening_inflammation'): Promise<import('../types').GingivitisSyntheticScenarioResponse> {
+  const body = new FormData();
+  body.append('file', file);
+  body.append('scenario', scenario);
+  const response = await fetch(`${API_URL}/analysis/gingivitis-synthetic-scenario`, { method: 'POST', body });
+  if (!response.ok) {
+    let detail = `Synthetic gingivitis illustration unavailable (${response.status}).`;
+    try { detail = (await response.json()).detail || detail; } catch { /* Keep fallback. */ }
+    throw new Error(detail);
+  }
+  return response.json();
+}
+
 export async function saveAnnotation(payload: AnnotationPayload): Promise<AnnotationPayload & { saved_at?: string }> {
   const response = await fetch(`${API_URL}/annotations`, {
     method: 'POST',

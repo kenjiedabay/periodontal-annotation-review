@@ -1,0 +1,51 @@
+{
+  "model_version": "denpar-synthetic-paired-change-siamese-cnn-v1",
+  "model_status": "SYNTHETIC_DEMONSTRATION_ONLY",
+  "created_utc": "2026-12-05T12:29:38.509339+00:00",
+  "source_dataset_status": "SYNTHETIC_PSEUDO_LONGITUDINAL_NOT_CLINICALLY_VALIDATED",
+  "source_pairs_csv_sha256": "46f3c5fa33fb0b30e1c68cd7e05de6bc0d9de6f25118f70255c15ed5f7a96b42",
+  "task": "paired image regression of generated bone-level drop",
+  "input": "baseline image + synthetic follow-up image; not a baseline-only forecast",
+  "target": "simulated abs_delta_px",
+  "architecture": "three-channel paired-change CNN (baseline, follow-up, signed difference)",
+  "configuration": {
+    "epochs": 2,
+    "batch_size": 32,
+    "size": 64,
+    "seed": 42,
+    "learning_rate": 0.001,
+    "device": "cpu"
+  },
+  "partitioning": {
+    "training_pairs": 636,
+    "validation_pairs": 157,
+    "testing_pairs_untouched": 202,
+    "grouping_key": "baseline_id"
+  },
+  "selection": {
+    "best_validation_epoch": 2,
+    "selected_validation_metrics": {
+      "mae_pixels": 29.7363,
+      "rmse_pixels": 38.7182
+    },
+    "ridge_baseline_mae_pixels": 27.4628,
+    "precommitted_improvement_threshold": "at least 10 percent (MAE <= 24.7165 pixels)",
+    "threshold_met": false,
+    "decision": "RETAIN_RIDGE_BASELINE"
+  },
+  "epoch_history": [
+    {
+      "epoch": 1,
+      "train_smooth_l1": 0.389375,
+      "mae_pixels": 29.9843,
+      "rmse_pixels": 39.2177
+    },
+    {
+      "epoch": 2,
+      "train_smooth_l1": 0.335556,
+      "mae_pixels": 29.7363,
+      "rmse_pixels": 38.7182
+    }
+  ],
+  "interpretation": "This measures only recovery of procedural synthetic edits. It is not clinical progression, prognosis, treatment response, diagnosis, or validation."
+}

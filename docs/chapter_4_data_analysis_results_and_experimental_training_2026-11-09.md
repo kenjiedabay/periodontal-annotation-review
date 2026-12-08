@@ -2,7 +2,7 @@
 
 # DATA ANALYSIS, EXPERIMENTAL TRAINING, AND RESULTS
 
-**Evidence cut-off:** 9 November 2026
+**Evidence cut-off:** 2 December 2026. Results added after 9 November are explicitly identified as Validation-only development evidence.
 
 ## 4.1 Introduction
 
@@ -225,6 +225,8 @@ The balanced two-stage ResNet detector localized most Validation regions, with 0
 
 The EfficientNet-B0 crop classifier reached crop macro-F1 0.3391 but connected macro-F1 only 0.2365 and matched grade MAE 0.9119. It failed the promotion rule and was not selected. The result does not establish that EfficientNet is generally inferior; it shows only that it did not improve under this pilot protocol.
 
+A later effective-loss classifier comparison was audited on the same frozen Validation manifest. It produced 958 correctly graded matched regions and 1,161 matched grade errors, with 41 unmatched reference regions and 25 unmatched predictions; matched grade MAE was 0.6673. This candidate was evaluated on Validation only, did not use Test labels, and was retained as exploratory error evidence rather than a replacement for the selected reported model. The result confirms that grade assignment, rather than basic region localization, remains the principal limitation.
+
 ![Figure 4.6. Gingivitis region and grade comparison](../artifacts/gingivitis-detection/augmentation-v4-pilot15-20261013-01/validation_analysis_v1/overlays/typical_00779_f1_0.417.jpg)
 
 *Predicted and reference boxes are often spatially close while their MGI labels differ. This representative earlier-pilot overlay is consistent with the later finding that grading was more difficult than localization.*
@@ -243,13 +245,29 @@ The frozen ResNet-18 holdout macro-F1 of 0.5817 and QWK of 0.5112 were compatibl
 
 *The attention map is broad and includes posterior and restorative regions. The nine Grad-CAM exports were preselected correct Validation cases and were not assessed by a dental expert; they are qualitative explanations rather than lesion-localization evidence.*
 
+### 4.4.6 Consolidated training results
+
+Table 4.6 summarizes the principal completed training outcomes. The metrics are task-specific and must not be compared as though they measure the same problem. In particular, structural segmentation, landmark localization, MGI grading, and panoramic severity classification use different image types, labels, units of analysis, and evaluation criteria.
+
+| Model family | Principal completed result | Interpretation for this study |
+| --- | --- | --- |
+| DenPAR Mask R-CNN tooth-instance segmentation | Validation Dice 0.9448; IoU 0.8974 | Strong structural tooth-instance segmentation result; it does not diagnose periodontal disease. |
+| DenPAR ResNet-18 U-Net bone-line model | Validation precision 0.8521; recall 0.8706; F1 0.8472 | The strongest current bone-line localization result; expert review is still required for anatomical correspondence. |
+| DenPAR CEJ/apex heatmap retrain | CEJ F1 0.5772; apex F1 0.3880; S3 MAE 14.72 percentage points | Exploratory landmark localization; insufficient for autonomous bone-loss measurement. |
+| Perio-KPT v1 landmark model | Five-fold, three-seed Validation RBL MAE 20.91 +/- 1.94 percentage points; band macro-F1 0.4152 | Did not beat the approximately 8.9-point constant-median baseline; protected holdout was not evaluated. |
+| Gingivitis two-stage ResNet | Validation region coverage 0.9773; connected macro-F1 0.3026; matched grade MAE 0.6627 | Region localization was strong, but ordinal MGI grading remained the main bottleneck. |
+| Gingivitis later effective-loss audit | Validation matched grade MAE 0.6673; 958 correct matched grades and 1,161 matched grade errors | Exploratory Validation-only candidate; it did not establish an improvement over the selected model. |
+| BRAR ordinal ResNet-18 | Development macro-F1 0.5897; historically re-exposed holdout macro-F1 0.5817; QWK 0.5112 | Moderate whole-image ordinal classification evidence, not tooth-level localization or clinical diagnosis. |
+
+Across the completed experiments, dense structural labels produced the strongest results. Performance decreased as the task required more uncertain correspondence, such as converting multiple predicted landmarks into a ratio or separating visually adjacent MGI grades. The findings therefore support an expert-supervised research workflow for locating, measuring, reviewing, and prioritizing image findings. They do not support autonomous periodontal diagnosis, staging, grading, prognosis, treatment recommendation, or future progression prediction.
+
 ## 4.5 Comparative Analysis of the Experiments
 
 The results show that task performance depended strongly on the type and quality of annotation. Tooth masks provided dense, directly linked supervision and produced high segmentation Dice. Bone-line masks also supported useful structural localization, although expert anatomical review remained necessary. Landmark-to-measurement pipelines were less reliable because small CEJ and bone-level errors were amplified when converted to RBL ratios. In DenPAR, the absence of explicit point-to-tooth correspondence further limited measurement validity.
 
 The gingivitis experiment showed a different pattern: region localization was high, but ordinal grade classification remained weak because the classes were imbalanced and visually adjacent. BRAR achieved moderate image-level severity classification, but its target and metadata contained proxy signals and did not provide lesion-level supervision.
 
-**Table 4.6. Evidence-supported interpretation by model family**
+**Table 4.7. Evidence-supported interpretation by model family**
 
 | Model family | Supported interpretation | Unsupported interpretation |
 | --- | --- | --- |
@@ -274,9 +292,9 @@ No model family produced evidence of longitudinal progression because the requir
 
 ## 4.7 Evidence Provenance
 
-Table 4.7 identifies the principal local evidence used to prepare this chapter. The experimental artifacts, rather than file modification time or model-directory naming, are the authority for the reported results.
+Table 4.8 identifies the principal local evidence used to prepare this chapter. The experimental artifacts, rather than file modification time or model-directory naming, are the authority for the reported results.
 
-**Table 4.7. Principal evidence sources**
+**Table 4.8. Principal evidence sources**
 
 | Evidence area | Primary local source |
 | --- | --- |

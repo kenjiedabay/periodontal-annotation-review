@@ -1,0 +1,9 @@
+{
+  "source_files": 765,
+  "exact_duplicate_hashes": 53,
+  "cross_label_duplicate_hashes": 5,
+  "same_label_duplicate_copies_excluded": 55,
+  "cross_label_files_excluded": 13,
+  "retained_unique_files": 697,
+  "policy": "retain one deterministic path per same-label hash; exclude every cross-label duplicate hash"
+}

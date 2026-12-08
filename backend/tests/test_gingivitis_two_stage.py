@@ -12,7 +12,7 @@ from app.gingivitis_detection.two_stage import (
     ordinal_targets,
 )
 from app.gingivitis_detection.two_stage_smoke import fixed_crop_indices
-from app.gingivitis_detection.two_stage_pilot import classification_metrics
+from app.gingivitis_detection.two_stage_pilot import classification_metrics, parser
 from app.gingivitis_detection.inference import _crop_regions, _grade_fields
 from app.gingivitis_detection.connected_error_audit import greedy_iou_matches
 
@@ -102,11 +102,53 @@ def test_crop_cache_matches_uncached_crop(tmp_path):
     assert direct_metadata == cached_metadata
 
 
+def test_context_cache_supports_paired_control_and_reproducible_box_jitter(tmp_path):
+    root = tmp_path / "Dataset"
+    image_dir = root / "Training" / "Images"
+    label_dir = root / "Training" / "Labels"
+    image_dir.mkdir(parents=True); label_dir.mkdir(parents=True)
+    Image.new("RGB", (160, 120), color=(140, 70, 90)).save(image_dir / "sample.jpg")
+    (label_dir / "sample.txt").write_text("2 0.5 0.5 0.4 0.3\n", encoding="utf-8")
+    cache = tmp_path / "context.npy"
+    control = MGIRegionCropDataset(root, "Training", size=32, augment=True, cache_path=cache,
+                                   context_padding=0.30, context_size=64, box_jitter=False, jitter_seed=42)
+    control.build_cache(progress_every=0)
+    image, _, _ = control[0]
+    assert image.shape == (3, 32, 32)
+    jitter_a = MGIRegionCropDataset(root, "Training", size=32, augment=True, cache_path=cache,
+                                    context_padding=0.30, context_size=64, box_jitter=True,
+                                    jitter_center_fraction=0.10, jitter_scale_fraction=0.10, jitter_seed=77)
+    jitter_b = MGIRegionCropDataset(root, "Training", size=32, augment=True, cache_path=cache,
+                                    context_padding=0.30, context_size=64, box_jitter=True,
+                                    jitter_center_fraction=0.10, jitter_scale_fraction=0.10, jitter_seed=77)
+    # Disable the shared color/flip stream so this isolates the dedicated jitter generator.
+    jitter_a.augment = jitter_b.augment = False
+    jitter_a.box_jitter = jitter_b.box_jitter = True
+    first_a, _, _ = jitter_a[0]; first_b, _, _ = jitter_b[0]
+    assert torch.equal(first_a, first_b)
+
+
 def test_two_stage_classification_metrics_are_perfect_for_exact_predictions():
     metrics = classification_metrics([0, 1, 2, 3, 4], [0, 1, 2, 3, 4])
     assert metrics["accuracy"] == 1.0
     assert metrics["macro_f1"] == 1.0
     assert metrics["mean_absolute_grade_error"] == 0.0
+
+
+def test_two_stage_parser_accepts_classifier_warm_start_checkpoint():
+    args = parser().parse_args([
+        "--output", "candidate",
+        "--classifier-initial-checkpoint", "previous/classifier_best.pt",
+    ])
+    assert str(args.classifier_initial_checkpoint) == "previous\\classifier_best.pt"
+
+
+def test_two_stage_parser_accepts_trained_epoch_only_selection():
+    args = parser().parse_args([
+        "--output", "candidate",
+        "--classifier-select-trained-epochs-only",
+    ])
+    assert args.classifier_select_trained_epochs_only is True
 
 
 def test_inference_crop_geometry_matches_connected_evaluation_padding():

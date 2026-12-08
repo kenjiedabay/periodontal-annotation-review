@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "title": "Periodontal model expert evaluation v1",
+  "purpose": "independent_final",
+  "model": "maskrcnn_perio_kpt",
+  "reviewers": [
+    "REPLACE_WITH_VERIFIED_REVIEWER_1",
+    "REPLACE_WITH_VERIFIED_REVIEWER_2"
+  ],
+  "adjudicators": [
+    "REPLACE_WITH_VERIFIED_ADJUDICATOR"
+  ],
+  "protocol": {
+    "require_adjudication_before_scoring": true,
+    "version": "expert-evaluation-v1",
+    "instructions": "Review each assigned original radiograph independently. Do not view model output or another reviewer record. Record only visible, assessable findings; mark uncertain or not assessable findings with a reason. Place CEJ, crest, and selected root-apex landmarks only when visible.",
+    "severity_categories": [],
+    "severity_definition": "",
+    "approved_by": "REPLACE_WITH_QUALIFIED_APPROVER",
+    "approval_reference": "REPLACE_WITH_PROTOCOL_OR_ETHICS_REFERENCE",
+    "positive_class": "present",
+    "reference_reviewer": "REPLACE_WITH_VERIFIED_REVIEWER_1"
+  },
+  "case_requirements": {
+    "split": "independent_holdout",
+    "never_used_for_development": true,
+    "patient_group_required_for_cluster_ci": true,
+    "original_deidentified_image_only": true,
+    "provenance_audit_required": true
+  },
+  "primary_metrics": [
+    "mask_dice_iou",
+    "landmark_mean_pixel_error",
+    "landmark_derived_rbl_mae_rmse_signed_bias",
+    "inter_expert_agreement",
+    "ai_vs_adjudicated_reference_agreement"
+  ],
+  "unsupported_metrics": {
+    "progression_accuracy": "NOT_AVAILABLE",
+    "diagnosis_stage_grade": "NOT_AVAILABLE"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "status": "SYNTHETIC_EDUCATION_ONLY",
+  "task": "paired synthetic appearance editing, not prognosis or treatment-response prediction",
+  "scenarios": {
+    "1": "worsening_inflammation",
+    "0": "lower_inflammation_reference"
+  },
+  "source": "datasets/sources/gingivitis_longitudinal_synthetic",
+  "source_pairs_sha256": "c25a9925eb03abe4a99b40e505dde102cd9f99b2bde936fb873868e6b72c4b32",
+  "image_size": [
+    256,
+    160
+  ],
+  "seed": 42,
+  "counts": {
+    "source_pairs": 1000,
+    "training_pairs": 730,
+    "validation_pairs": 146,
+    "heldout_pairs_untouched": 124
+  },
+  "limitations": [
+    "All source images depict gingivitis; severity labels are relative redness tertiles.",
+    "The lower-inflammation direction reverses a synthetic edit and is not evidence of patient recovery.",
+    "Generated outputs require expert visual review before any patient-facing use."
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "architecture": "yolo11n.pt",
+  "task": "class-agnostic gingival-region localization",
+  "dataset": "C:\\Users\\ADMIN\\Downloads\\periodontal-annotation-review\\datasets\\prepared\\project_dataset\\gingivitis_clean_v1\\cleaned\\Dataset",
+  "split_manifest": "C:\\Users\\ADMIN\\Downloads\\periodontal-annotation-review\\artifacts\\gingivitis-image-level-split-v2\\split_manifest.csv",
+  "split_manifest_sha256": "eca26af6d4857a13cb7fa22ea09cbab0aae72be57f58419b6a14ce1eb2d5f0e8",
+  "derived_dataset": "C:\\Users\\ADMIN\\Downloads\\periodontal-annotation-review\\artifacts\\gingivitis-detection\\candidate-yolo-region-v2\\derived_yolo_dataset",
+  "source_label_mapping": "source classes 2..6 -> YOLO class 0; source classes <2 omitted",
+  "training_counts": {
+    "Training": {
+      "images": 707,
+      "regions": 8484
+    },
+    "Validation": {
+      "images": 180,
+      "regions": 2160
+    }
+  },
+  "test_split_used": false,
+  "source_labels_modified": false,
+  "epochs": 50,
+  "patience": 5,
+  "imgsz": 640,
+  "batch": 8,
+  "seed": 42
+}

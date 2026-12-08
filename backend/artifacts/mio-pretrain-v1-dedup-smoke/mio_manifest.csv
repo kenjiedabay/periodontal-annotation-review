@@ -1,0 +1,698 @@
+path,label,sha256,split
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\GINGIVITIS\GINGIVITIS\166 - G.JPG,gingivitis,00980af23c202af8035c79cd445b2362e904cc43db8f870ab4ad57f54476fa27,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\GINGIVITIS\GINGIVITIS\436 - G.JPG,gingivitis,02dc8f4d63fae8fba4c02dd33de9ee39df28fd443dfba26c09064130655fe953,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\GINGIVITIS\GINGIVITIS\154 - G.JPG,gingivitis,03164ad7ffb72aed57244943be7ff33f415fa1eed011fcfd108c696ffbf68b1a,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\GINGIVITIS\GINGIVITIS\290 - G.JPG,gingivitis,04284780841b76daa4b2b994248e62d8e59c50fa65f029d74f42e25849e76843,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\GINGIVITIS\GINGIVITIS\540.jpg,gingivitis,045ea6f7b0211c01894101e9e01d71f7dea434c74f352c6c302ddbce9fa74cdf,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\GINGIVITIS\GINGIVITIS\237 - G.JPG,gingivitis,04925db5e6752099eeb5cd6a1327778dd5a0690f84b019afa4f6f87f7f2e1724,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\GINGIVITIS\GINGIVITIS\222 - G.JPG,gingivitis,07036085d13e8bc441c2fb1ab0d5ad07c551ded9f567e449c4479f2ab0756ec0,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\GINGIVITIS\GINGIVITIS\475 - G.JPG,gingivitis,099eb4964d75d4a007d09edf6e9cf2872b0179eaa5c0f9e76d07b81d0587db93,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\GINGIVITIS\GINGIVITIS\205 - G.JPG,gingivitis,0aaed32a35da533e2048322b8b5782391fd5d855ad5478221ae9766b461ad60e,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\GINGIVITIS\GINGIVITIS\276 - G.JPG,gingivitis,0b5abb1586c71d0911deaa4dcbc43c6e75c6f7703c1fdae04f82dbe5dbe766f4,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\GINGIVITIS\GINGIVITIS\386 - G.JPG,gingivitis,0bf809cc0d41902c66eb1520af22d37cc860b4ca6bfe9258a0bd968cee6c7045,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\GINGIVITIS\GINGIVITIS\365 - G.JPG,gingivitis,0d33754cd8182b6bb4e5c7caef1415d0c190de913436778ff61861b812cef0e3,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\GINGIVITIS\GINGIVITIS\261 - G.JPG,gingivitis,0d707d645640d971559fd04362708c222ab739521ce66b730b266b648ca26f6a,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\GINGIVITIS\GINGIVITIS\216 - G.JPG,gingivitis,0ec5916c95967cfc5a0d9e9665043b79bd6e25524f138abac0e1d0a26b84728e,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\GINGIVITIS\GINGIVITIS\062 - G.JPG,gingivitis,0f732f5b46b1b8ad7cbcd141f25f336ef5d679afbfd48f4e09c05e8bf824be58,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\GINGIVITIS\GINGIVITIS\350 - G.JPG,gingivitis,1121251d118bb0f24e8f89a7bbfe2deb9a98b0ed43315c92cd9730b185b7ae60,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\GINGIVITIS\GINGIVITIS\470 - G.JPG,gingivitis,1329c141a9fb543c3decf4da442c7dcfc9b892f9d2c251f06bcbdb205e21e063,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\GINGIVITIS\GINGIVITIS\315 - G.JPG,gingivitis,142a345721c53b5da5e36b5b50badda173bd87400bf267f0e26a4bb91e34bc7c,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\GINGIVITIS\GINGIVITIS\196 - G.JPG,gingivitis,147639cac4d6ce8bd7a6da7ddcc0192eb8f509d048628e2d4ecd0f4f369ecc6b,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\GINGIVITIS\GINGIVITIS\241 - G.JPG,gingivitis,14c7ac98cb9ffb291b81e096a3abb25b17b4a1a9255dee999eb95b87efed6623,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\GINGIVITIS\GINGIVITIS\306 - G.JPG,gingivitis,14f80112155f43c70120447c74bb7cac1a96e5068927aab56b9782b27cccb6d9,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\GINGIVITIS\GINGIVITIS\467 - G.JPG,gingivitis,174071df13c158daca7e40b9278b23b9e6147806976a7b6fd036d9556e475ef2,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\GINGIVITIS\GINGIVITIS\150 - G.JPG,gingivitis,17ea65f211b8bf1c06544dc0dba708d345eebb204d09cfddc0ae3e1c143802b5,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\GINGIVITIS\GINGIVITIS\808.jpg,gingivitis,184a97a52746b6f3f5cf8bb597bedaae82ad61122d7a270ad154b92dbc8c2143,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\GINGIVITIS\GINGIVITIS\112 - G.JPG,gingivitis,18ef43e6ccd190a23e70154e0a66a29e2af9193b979af3bf4986d367950f9511,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\GINGIVITIS\GINGIVITIS\451 - G.JPG,gingivitis,1a0baca9ee771267950964446f02a70bd45cab437a86f39e242d628adb68707c,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\GINGIVITIS\GINGIVITIS\104 - G.JPG,gingivitis,1aba9f18b2df93a2f67875c01114fba003a05689ca1dbeb3a48517384fa0d62d,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\GINGIVITIS\GINGIVITIS\197 - G.JPG,gingivitis,1b782cf4d4503182ae24f3f79b43ce8fffc3b504ec925d26c7d377edeeacfb6c,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\GINGIVITIS\GINGIVITIS\376 - G.JPG,gingivitis,1cd4b5815807e3ebc83eaf83aed837b87d5820b408681e82d71180f035b70edd,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\GINGIVITIS\GINGIVITIS\391 - G.JPG,gingivitis,1d78f9e67e84b159cc41f8ebfe7d7aaa1edbcec79868b287dac7ee06cc23106e,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\GINGIVITIS\GINGIVITIS\136 - G.JPG,gingivitis,21f487c325ca54b4725fdf0ed198aacbe759c4340cbd9beaa8ef291c0d2b4bf1,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\GINGIVITIS\GINGIVITIS\187 - G.JPG,gingivitis,244788569aec8caf5de03b2700eb54ff1135754cc3d1e62ef9720de665461594,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\GINGIVITIS\GINGIVITIS\278 - G.JPG,gingivitis,24a3b480310c8c9197f1bdd4f5a635dafeff1aafeb2d021a6f529451242fc392,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\GINGIVITIS\GINGIVITIS\463 - G.JPG,gingivitis,2562cfdd740e3a033bc004d311d8fe3fc1da4291a76f422aec3a3fe5440ee3cd,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\GINGIVITIS\GINGIVITIS\178 - G.JPG,gingivitis,26eb11fa5afd39acd42c62fcbaf2a06ee7af130001b807a7a62f9f727e9d5449,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\GINGIVITIS\GINGIVITIS\551.jpg,gingivitis,275ef052e95017d0653460ec0b42af78d63076383db011c2128379157f8f8a11,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\GINGIVITIS\GINGIVITIS\427 - G.JPG,gingivitis,27f886ee5fe68a6ce36c9b73bfd4883825cf9191f6555ad121542170e29ef2a5,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\GINGIVITIS\GINGIVITIS\565.jpg,gingivitis,285284c43a9c4c163690e49d01fb7ec8890852f618d2ce435e57c38e339f08d8,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\GINGIVITIS\GINGIVITIS\005 - G.JPG,gingivitis,28eb74fd86fd2643de6fa505289736fc961b04e48f19e64e0d1cb5b6916c17f9,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\GINGIVITIS\GINGIVITIS\056 - G.JPG,gingivitis,2991944c8d733e2cb1a48f710dceffc36b4e3de7528fc0a811180160d89f65a0,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\GINGIVITIS\GINGIVITIS\111 - G.JPG,gingivitis,29df57fdfad2f12677134b4857f3f3b73d793cb35b69717b154e0056ffecdd9f,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\GINGIVITIS\GINGIVITIS\354 - G.JPG,gingivitis,2b0598a91077bbe74c1123da653fb3dcabe8b95f56821d7ced0da682d9b0d0ff,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\GINGIVITIS\GINGIVITIS\085 - G.JPG,gingivitis,2b500cd5ce3c56d5e61b3c8eb27c4d10ac668e49b05bd79008319ae64bb23a5b,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\GINGIVITIS\GINGIVITIS\801.jpg,gingivitis,2c807276dd1ae3bf6f8a3c2857c99ed7a87e96ae377e32c04a63e930d4beedf6,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\GINGIVITIS\GINGIVITIS\357 - G.JPG,gingivitis,2cb6991633edfe81a227e3807552ec5b7e6b5c970efc10da38a42901f7bdb591,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\GINGIVITIS\GINGIVITIS\292 - G.JPG,gingivitis,2ed7d6f130e48c111f3e0e2dbe726aa3390e5666aa1aa654bcad63786d2d9e91,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\GINGIVITIS\GINGIVITIS\163 - G.JPG,gingivitis,2f20d60a1c3624cae8320e00d0012080df74a429783302717002af34a6df9be7,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\GINGIVITIS\GINGIVITIS\484 - G.JPG,gingivitis,2f7c017b9e5c57b653e8bb71c818f1dc941bcbd149cbf3c4c6fcfc4cd9e30aa9,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\GINGIVITIS\GINGIVITIS\363 - G.JPG,gingivitis,3017470996047cdd63caacd3f9db25eeccc1aad0529eee15e30391e701c520a3,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\GINGIVITIS\GINGIVITIS\246 - G.JPG,gingivitis,3045384cb99d5f68316eb46a6607282a640a1fa4f5ff8c381df07c6bd83414d8,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\GINGIVITIS\GINGIVITIS\065 - G.JPG,gingivitis,3263b044b48ba10fc68b188a0ddc248feb44a9e1b03f3b5856e26e36a229603f,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\GINGIVITIS\GINGIVITIS\402 - G.JPG,gingivitis,32a40e5d57dde4ef0fcd0b704364a10ec5291603da6c589b9d33949358509fcb,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\GINGIVITIS\GINGIVITIS\461 - G.JPG,gingivitis,338a1502e34bc4a8b4a895670d1ba055bad23b4203e4cfa1c5dd4861484febf6,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\GINGIVITIS\GINGIVITIS\447 - G.JPG,gingivitis,33b9c49edbb097ee4d0c9252eae9160fe74130674900d51fcfc68184b72b3433,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\GINGIVITIS\GINGIVITIS\212 - G.JPG,gingivitis,34983680273174beb35cd4f23549323b3c019dd9634203618e0611cc6661550f,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\GINGIVITIS\GINGIVITIS\250 - G.JPG,gingivitis,354fd97fb6f0eb5bbcd3cbdcc1a3415155a3e18929f13074f8fc008d68ec378e,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\GINGIVITIS\GINGIVITIS\200 - G.JPG,gingivitis,3630444b112d21a0e4415cb79eb19a1aead75750ace7940d5c0b67f622680c49,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\GINGIVITIS\GINGIVITIS\423 - G.JPG,gingivitis,367db69e1f1742f214e4e9e1f82ba86c585bfbb883f4503a8c76de1f14492f24,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\GINGIVITIS\GINGIVITIS\366 - G.JPG,gingivitis,3739b8374fc239da5ba3fd37af3ce24c00978b423990f5857ca7e5129fdccd75,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\GINGIVITIS\GINGIVITIS\303 - G.JPG,gingivitis,376a1dfd3ec3bed8d3a3d723f9583784a1db5331430bca12607f6d849c1c795d,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\GINGIVITIS\GINGIVITIS\805.JPG,gingivitis,38a07f333c3042e3a56de8909622c798a19d7b43ef734c202a39058f308512b3,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\GINGIVITIS\GINGIVITIS\098 - G.JPG,gingivitis,38e631a66980340d547c4aec285a268234a09ebdafb15be2f7fcc03704351045,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\GINGIVITIS\GINGIVITIS\377 - G.JPG,gingivitis,393cf70d4ab8a8fd75dcc692a2179dd4d7d7f31ac92b1073e695981c8ef5c1dc,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\GINGIVITIS\GINGIVITIS\476 - G.JPG,gingivitis,3a17e9e92f31c1fd84d5b40ccca0c8ced1c3dcafb1ac72f01066f3878eef4cd4,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\GINGIVITIS\GINGIVITIS\016 - G.JPG,gingivitis,3d8dfe4b0b24aa4f0cecda982d7d13b940d46a7801f198fd850c1c83c9aa4d00,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\GINGIVITIS\GINGIVITIS\462 - G.JPG,gingivitis,402fb386aa00ccd2f277f235712aab6b805720b4814ff00142cc0d86072623b6,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\GINGIVITIS\GINGIVITIS\804.jpg,gingivitis,427aa48c4777d5c2313af28e812e448bdce6387da8292e8f60236794d2602c0a,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\GINGIVITIS\GINGIVITIS\362 - G.JPG,gingivitis,4671ce71a6d97e1ea0b87d652032a5d41e78d3962924a3fa717241666d301edf,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\GINGIVITIS\GINGIVITIS\170 - G.JPG,gingivitis,46a2a3c22d983293c22866174b0e03c76213b5efa52050c92244012ccc93a690,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\GINGIVITIS\GINGIVITIS\455 - G.JPG,gingivitis,47064c8794cc0cc631b7b776cda015425ea0ce11b9cc55e737343eeedd001a97,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\GINGIVITIS\GINGIVITIS\324 - G.JPG,gingivitis,47393c0825b8348da8d87af154cc040e191d6338f76cc5ee1b82529f43425945,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\GINGIVITIS\GINGIVITIS\327 - G.JPG,gingivitis,47fb766108374a867c8aaf804662c95c1f9199fcb9fe9af4381eda4d2d9192d6,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\GINGIVITIS\GINGIVITIS\137 - G.JPG,gingivitis,487a6216167e0d97adbc0c233a951f055d894835b19dc31f36b2fe907ed86ca3,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\GINGIVITIS\GINGIVITIS\498 - G.JPG,gingivitis,49af999b48ae2e085dbf6347a99626801aae17d4e67c2301e5f48f9f593a5b78,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\GINGIVITIS\GINGIVITIS\359 - G.JPG,gingivitis,4bd331c79dbfa324381ef5055a516f8f7b4d45256977dff9bdfac3b81fb3e6c5,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\GINGIVITIS\GINGIVITIS\186 - G.JPG,gingivitis,4f4d51f882a24937d54268d036564f2d6bb067816ee37a1b684d3a7165f0d275,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\GINGIVITIS\GINGIVITIS\076 - G.JPG,gingivitis,5073c779f6580189eee16578c2a08c11eeedb29ee066e255829622842b87ba04,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\GINGIVITIS\GINGIVITIS\483 - G.JPG,gingivitis,54647cb870ee7ebd69bcdbc9cebf23aefa473529547ccf631bccd930fd092472,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\GINGIVITIS\GINGIVITIS\344 - G.JPG,gingivitis,55d8b15c66b658ed543a8d57a00b9325738528cd4cc5e43b35c36afe6b210304,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\GINGIVITIS\GINGIVITIS\253 - G.JPG,gingivitis,5685e78d1aab6c6aa6c2080e786e7aa3ec68411324e15f9fe930ba093e7bf461,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\GINGIVITIS\GINGIVITIS\119 - G.JPG,gingivitis,56bd70b7ffb86ebb66c4cfb1605d4b14d1f3dcd48901ce335016c16b45c9680f,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\GINGIVITIS\GINGIVITIS\131 - G.JPG,gingivitis,57ea9c87706b7cd293352194d82cd45b29ef939783bb4bf9090842187467295f,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\GINGIVITIS\GINGIVITIS\328 - G.JPG,gingivitis,57f358ab9e4de8550d5f55f6563d843b25d84b2d8117d11213eb8820c23eefb0,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\GINGIVITIS\GINGIVITIS\086 - G.JPG,gingivitis,582845c94dd5a2f27b73914d0d91e2a3c45490cd11ab062c514b26e67c4e1c0b,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\GINGIVITIS\GINGIVITIS\307 - G.JPG,gingivitis,58ac2c67dfb35ca29f0927995a557d0605a63f3d47286df249f4e4cf3eb94860,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\GINGIVITIS\GINGIVITIS\345 - G.JPG,gingivitis,595357c944dfde5df3a5777a357457a061d0f7f449c47b554bf4f486943914e4,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\GINGIVITIS\GINGIVITIS\176 - G.JPG,gingivitis,59eec8fdf33c215b951fc90f21c25666300ee2fa6bb5fe99ce3cb3d3885a1638,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\GINGIVITIS\GINGIVITIS\380 - G.JPG,gingivitis,5b1a8f28116f137819df6b3ee8249ff4c47bb4a772d0bda755f7f71cde2804d0,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\GINGIVITIS\GINGIVITIS\043 - G.JPG,gingivitis,5d1b9b57ca8edd154610c55cadc05b971d9ffcc9e15daa656e437dffbe6c378d,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\GINGIVITIS\GINGIVITIS\477 - G.JPG,gingivitis,5d2468f792b1938db71763b46945827e81d85554f9f98bb58498a19a3eafdc33,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\GINGIVITIS\GINGIVITIS\272 - G.JPG,gingivitis,5d8d574c901b2c5396a8f0104d5f6b989b40bd7a54d00b747930303d3caac39a,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\GINGIVITIS\GINGIVITIS\464 - G.JPG,gingivitis,5fee80202e1b737e065850dd812c5a98555559f35ca1f57f3e3e3853cf8fd46b,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\GINGIVITIS\GINGIVITIS\209 - G.JPG,gingivitis,62346ab67ce3e18b9e7dcfcc913eb36bfdd77c1f24c2c5c113088a003b851d40,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\GINGIVITIS\GINGIVITIS\481 - G.JPG,gingivitis,629cbdee285f430d8cc68ea48fc7bcd6db0094f816c33bbed3727b7935d8711d,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\GINGIVITIS\GINGIVITIS\052 - G.JPG,gingivitis,62a0b72b6f1497622e89a9f1295d8dfa36fa3161a5fcdc61864bd8014227d47f,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\GINGIVITIS\GINGIVITIS\269 - G.JPG,gingivitis,62c13ecff3a0e6393e57b8944fb07e5fff8bf5a06ede376b53e84fa8fa56f8c7,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\GINGIVITIS\GINGIVITIS\009 - G.JPG,gingivitis,62d02f55bff3d8bb4a5374420eb713c77b56c0e15ebb691789149273d1ced115,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\GINGIVITIS\GINGIVITIS\563.jpg,gingivitis,64293446d133d8a9af1d05ced34a89e23d65e018eef710253d81b34709d25d3c,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\GINGIVITIS\GINGIVITIS\400 - G.JPG,gingivitis,646e9494364bf63a2a8b439c19c132234d41604270c9df0dc0e9bb0e30d7e7ac,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\GINGIVITIS\GINGIVITIS\543.jpg,gingivitis,649045bd3f7217ef367410b5016ae4ab6bfdc3a6ca8efe084dcc761604f8c70a,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\GINGIVITIS\GINGIVITIS\214 - G.JPG,gingivitis,64e0f98419dfeaea454d7608551ab71e32fbf23d140d1534d083f2ec842d12f0,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\GINGIVITIS\GINGIVITIS\224 - G.JPG,gingivitis,68e2e4d1ed9e4c043ecf231e3be12a6ad9c02ea226c33e7c4430789045c89979,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\GINGIVITIS\GINGIVITIS\560.jpg,gingivitis,6a20e19a57586e24364198edae3131b76a75ab91a61c80c5427933a01d900a0e,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\GINGIVITIS\GINGIVITIS\201 - G.JPG,gingivitis,6c2ab54037c1355dd0e834c7ae7a0856b0c63cc716d84d3f2f259543b7dee2e2,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\GINGIVITIS\GINGIVITIS\389 - G.JPG,gingivitis,6c5969e3855b0dda34642be0ea21ac5f7f752d36d277101e3ce28249149259b8,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\GINGIVITIS\GINGIVITIS\371 - G.JPG,gingivitis,6c7ef982175c311c56adfe4ba3bd9e3b10653f5e8f268cd87f55069c13c3332e,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\GINGIVITIS\GINGIVITIS\277 - G.JPG,gingivitis,7010f018f825b20d3091c83c6d04ad614e33b3a08676384bbcdf6eb39a63186d,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\GINGIVITIS\GINGIVITIS\445 - G.JPG,gingivitis,7225a80959f259f3481b4df41369d20555e262024b7c4086262d76a747826574,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\GINGIVITIS\GINGIVITIS\807.jpg,gingivitis,73149b39074a5883e15857ff57ac2535441480a6880a5caf662b6177b84c9cb0,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\GINGIVITIS\GINGIVITIS\353 - G.JPG,gingivitis,734a66b7d6d2dcec0648a94ae52cf31083f5aeca2b720b137bd47a462502e0c3,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\GINGIVITIS\GINGIVITIS\417 - G.JPG,gingivitis,7358941b753ee8d9eb481f2361caaf0324a84fe93d90d3a0661f8c0907eb351d,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\GINGIVITIS\GINGIVITIS\432 - G.JPG,gingivitis,744a9d1d82337fa47f9c3b73ca488090cebd3ce164baa00dd747598f28aa09f4,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\GINGIVITIS\GINGIVITIS\208 - G.JPG,gingivitis,7794f83ddc7404471e34b84218c5b5e522db9a085eac87837a4ca17c72324e9b,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\GINGIVITIS\GINGIVITIS\319 - G.JPG,gingivitis,77f8df7790e65f8af1753d1971c1a10cd5bdf487e96bacba1a0a1603da2f0d76,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\GINGIVITIS\GINGIVITIS\035 - G.JPG,gingivitis,78555490156d5dad0740cc131064e6843e894bdf7b97e48cc182d2cf947956f4,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\GINGIVITIS\GINGIVITIS\367 - G.JPG,gingivitis,78bef596b5fde256ec10a4de8247cbfb324af296d008d1950c40556664d5c72e,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\GINGIVITIS\GINGIVITIS\375 - G.JPG,gingivitis,796638bce416763131b13ca44683ba31e8132da0830d4a312f011b26da209829,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\GINGIVITIS\GINGIVITIS\388 - G.JPG,gingivitis,79dea0707e3d17eaf92e019452557b6fb62f0276fc6b3657819e169609119412,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\GINGIVITIS\GINGIVITIS\204 - G.JPG,gingivitis,7b54b7d32d9218199c19569c7e32d0303879aedf7d47c0d679b9ae6db1470c2d,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\GINGIVITIS\GINGIVITIS\437 - G.JPG,gingivitis,7b8410c0ab16e49b5b34a6e5d305fb36366933f96d9e61068bb552262fccc4bc,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\GINGIVITIS\GINGIVITIS\203 - G.JPG,gingivitis,7c5522842a6c155e45e163257fc457fc69835a0a63934a26faf54cde38461291,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\GINGIVITIS\GINGIVITIS\349 - G.JPG,gingivitis,7c5a25eb2240c17051a40440cc73aea06644021762d54679af49362232c3baaf,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\GINGIVITIS\GINGIVITIS\138 - G.JPG,gingivitis,7fadc406aaf657acfbccbc60804e2379022599a486d75b4aa234ab8c9e24a835,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\GINGIVITIS\GINGIVITIS\405 - G.JPG,gingivitis,7fce7016efff174c0f0ac02c54968cbae99f85b23b0ea364a72b84148a7f586a,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\GINGIVITIS\GINGIVITIS\271 - G.JPG,gingivitis,8202cb1a108ff8451b5df20dc0b3f78a3f5994c37fc5b69f4dc97edac893ff71,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\GINGIVITIS\GINGIVITIS\220 - G.JPG,gingivitis,8301d16a3b643d9fd0cd4c9ee3a413b1bc70ca93d640024035c290e698810ff5,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\GINGIVITIS\GINGIVITIS\472 - G.JPG,gingivitis,83a94fcf36748f48f14a7d6ea827e1db5d72c4d1a52e2db1d0eb6e5517a11b86,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\GINGIVITIS\GINGIVITIS\070 - G.JPG,gingivitis,84212325f969fff4248941f76721fa969ff490999f7b5eec69296fefe7bea8ba,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\GINGIVITIS\GINGIVITIS\018 - G.JPG,gingivitis,842a4f9f9df49bc90aa20c8fb9a0546c1ab3ecb6feba6a06e992a0903a582e9e,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\GINGIVITIS\GINGIVITIS\053 - G.JPG,gingivitis,857fc4f62a851a065d4b6ac445204b548540ee2b4fcadffbe4a4f6645c81b2c5,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\GINGIVITIS\GINGIVITIS\802.jpg,gingivitis,8640cd11ed6f184fab1b76075867f3801b23a44eec03b86ac66054c6da7d5bab,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\GINGIVITIS\GINGIVITIS\559.jpg,gingivitis,886049f717bc773fa93ec15bed20074026140d65a366abca5401c1770d978b71,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\GINGIVITIS\GINGIVITIS\015 - G.JPG,gingivitis,8a02100a6d00002844db0d16dd8b03964f07e1aa552fbc5c06515afd30eba139,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\GINGIVITIS\GINGIVITIS\057 - G.JPG,gingivitis,8a109f092e0b117a75ce755c27e7c8cbb9d53000d99ed3a95713330a338afe0b,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\GINGIVITIS\GINGIVITIS\458 - G.JPG,gingivitis,8a55f7bcc8ed0c7f34cb03072735dcf4e874d04e8d99c932b8aed80193d119af,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\GINGIVITIS\GINGIVITIS\456 - G.JPG,gingivitis,8a9402c67054e8218955e571f61b53ac4c53a216b84733ab7d136df4bcc170be,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\GINGIVITIS\GINGIVITIS\048 - G.JPG,gingivitis,8aea98358c8f0a65d06d42ffa792b83556e53bca38cd14a1b11766dc0e24a3f6,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\GINGIVITIS\GINGIVITIS\486 - G.JPG,gingivitis,8ebcc89e1743b84eace37f30245e5346081780bc97f14c9dfced9e445c4e4025,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\GINGIVITIS\GINGIVITIS\542.jpg,gingivitis,8ee7b899dafb8853efe897de691d9577c377659e72c02b4c4eaad68068edc40c,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\GINGIVITIS\GINGIVITIS\185 - G.JPG,gingivitis,9085cac98c416c49002c98b98493cab3a1e55c96ab50c8bc16fa5242e0ca59aa,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\GINGIVITIS\GINGIVITIS\478 - G.JPG,gingivitis,90dffefaae9eea648355e1bafa9276dba922dbbbd0fad239c7e16f0b549c081d,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\GINGIVITIS\GINGIVITIS\392 - G.JPG,gingivitis,91ab95e2325a255c02564054b3760582a821ba059cd7df3061e643ed471792c5,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\GINGIVITIS\GINGIVITIS\497 - G.JPG,gingivitis,92f0947fe1b4bb49d6e5793c4f5e6714236a48b67646ef19621368db34ddac3c,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\GINGIVITIS\GINGIVITIS\125 - G.JPG,gingivitis,931517e82939f683b63c6c4c88adaea2c1401d8c978db88c137628cd134b0542,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\GINGIVITIS\GINGIVITIS\217 - G.JPG,gingivitis,983c2bd1ca502cd671e50ffe48e0f68c33d374f43f27f3a87abb6e7aabe8c7ce,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\GINGIVITIS\GINGIVITIS\219 - G.JPG,gingivitis,99c4ec36022d1e314840732588e2248a0c20742c2733e451097b9b5d442c2fa2,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\GINGIVITIS\GINGIVITIS\002 - G.JPG,gingivitis,9a1adde3c58cfbbd70ee626942df410cbe0981e48030e32c3e4b0f17661e8920,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\GINGIVITIS\GINGIVITIS\480 - G.JPG,gingivitis,9acf91533f3b19ed4192ef82f3cbef9b0bc0398ea07e9dd5fe77e3e486d96788,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\GINGIVITIS\GINGIVITIS\148 - G.JPG,gingivitis,9b3d3a9de4df7c8b75220cbac9862b4d8acad2d072529466faa4e0b36565e114,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\GINGIVITIS\GINGIVITIS\311 - G.JPG,gingivitis,9c23e32d138b7a18527542b2cfd52fac71af0b00c07a246086ac2976940e755f,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\GINGIVITIS\GINGIVITIS\189 - G.JPG,gingivitis,9c5588bca97cf143415edbfa4f61205217e471963f11b8234b02531972fece15,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\GINGIVITIS\GINGIVITIS\019 - G.JPG,gingivitis,9d03b7995a8b6fd5600de9edc8b102187dc14e8054173614654e85ba00df57d3,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\GINGIVITIS\GINGIVITIS\161 - G.JPG,gingivitis,9da75f9b97960f060c2fd97d70c66902785053fa7d8f629d0cf3665800e00c8c,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\GINGIVITIS\GINGIVITIS\494 - G.JPG,gingivitis,9ee58bc74753682eebf47adb9822a91dd4bffe3d40d3f7b145100567ba4a10e0,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\GINGIVITIS\GINGIVITIS\142 - G.JPG,gingivitis,9f0d7282de25286402903aca3576b27edb4e4f57d6fc4779037526712aa9867f,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\GINGIVITIS\GINGIVITIS\211 - G.JPG,gingivitis,a005546b00e031545c90c07ad646c7146b97e5ba60fb2ca341250d88fec5d5a0,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\GINGIVITIS\GINGIVITIS\408 - G.JPG,gingivitis,a090239d8242505246200d090699834a8d0ea18c7376c060961ad7348d95468a,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\GINGIVITIS\GINGIVITIS\105 - G.JPG,gingivitis,a197e48306575745145a984e3a6d7a4219d1664482ac693056184a6d0d682ddf,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\GINGIVITIS\GINGIVITIS\050 - G.JPG,gingivitis,a3c63c1bb15e6f0f783bbc478f055dae544ae765f45bff225c2bb91abbeb484d,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\GINGIVITIS\GINGIVITIS\256 - G.JPG,gingivitis,a3f1ec8b4fff14472f060a5772d2665a4b81b6984077cd91f8056246933d898d,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\GINGIVITIS\GINGIVITIS\191 - G.JPG,gingivitis,a57b9cac4bcdb6bf664688d23297b23e12e412c1f632e9af9c10043acec4c6ca,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\GINGIVITIS\GINGIVITIS\221 - G.JPG,gingivitis,a610bac8cb8c4d06b13aa3b9681a93d911b54a2a9cdcd6ac64daa86afa8a3e94,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\GINGIVITIS\GINGIVITIS\257 - G.JPG,gingivitis,a64faf6a8f1a9253297a25615f9443031c34831c1014b9567f7a286c0d9f597d,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\GINGIVITIS\GINGIVITIS\361 - G.JPG,gingivitis,aaa4805a8f1e54517d782de8b419b3c17d4c88820dde9cf9eb41e7cdc741cff2,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\GINGIVITIS\GINGIVITIS\022 - G.JPG,gingivitis,aeb7e1478b8a2e0eb3b0678c690d23518b530c73f3673175619db57b65a7c7b6,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\GINGIVITIS\GINGIVITIS\284 - G.JPG,gingivitis,aee59e77cde67a5b2e18da37527074a9e279cbca382670151eecb5b29c1bf59f,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\GINGIVITIS\GINGIVITIS\240 - G.JPG,gingivitis,b05c71879271cb7aa035d4f2b6e7ef3cb88b948eb377de5e5fa7dcda3e573ce1,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\GINGIVITIS\GINGIVITIS\393 - G.JPG,gingivitis,b15ce6bb25ad122b308e51e5fadf1501a825894a26babbd2c916bedac00ad638,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\GINGIVITIS\GINGIVITIS\232 - G.JPG,gingivitis,b15fc9082463c2c29897adb226c40e710041453e2b2336e29f96d8eda6792035,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\GINGIVITIS\GINGIVITIS\401 - G.JPG,gingivitis,b24b3404abe62d258c30180f64dd9299b883a0cb3db161d370d44e4c81d79f32,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\GINGIVITIS\GINGIVITIS\496 - G.JPG,gingivitis,b2a5d8ae5c0f25fdc5f0769203b419a8a1371b81b4b42bc7d7f4014027dbec00,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\GINGIVITIS\GINGIVITIS\554.jpg,gingivitis,b479453a97b6945dd27a141cf3e51998a3ca64fae0e8f60faf2b9a61528eb41a,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\GINGIVITIS\GINGIVITIS\081 - G.JPG,gingivitis,b74362873c325f0b1dd71e5892bda486c6f1745701d21685e32f6ea20d6a5ef6,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\GINGIVITIS\GINGIVITIS\285 - G.JPG,gingivitis,b7b3c649a01307b902eb75927b2769d65e8fdc9ac76c2cdceca33849a772ead0,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\GINGIVITIS\GINGIVITIS\434 - G.JPG,gingivitis,b966bba0a43e84a8454f4dccdbf5fec80e36abb7d62032e620e19a10f5987140,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\GINGIVITIS\GINGIVITIS\233 - G.JPG,gingivitis,b9f4b03fe98b7d0cf6989a4972bc13dde6088fa5ecbd50122940f9f17b79b5bd,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\GINGIVITIS\GINGIVITIS\297 - G.JPG,gingivitis,ba9dc45f64083c87896ef5cdd5de991da11ada6093cf6c57fe20f2653bff6961,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\GINGIVITIS\GINGIVITIS\409 - G.JPG,gingivitis,bb483426f0eb7a7a58a94445a747b10d54a2daa5614184d3fc8058ae7a990211,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\GINGIVITIS\GINGIVITIS\372 - G.JPG,gingivitis,bc1834a9270b0f231f436782eb77bbbe1f5917140d7bd30662f267ca149c60ba,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\GINGIVITIS\GINGIVITIS\395 - G.JPG,gingivitis,bd16b43fb8d0f3b04732d91bf0ba9cbeef19725e16a33e72b31fef8ea6d28a50,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\GINGIVITIS\GINGIVITIS\155 - G.JPG,gingivitis,bdf2ff2284df74be695499d2a1c5be9a4a3138c862e4c08a0ec7d6944bb3c54a,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\GINGIVITIS\GINGIVITIS\054 - G.JPG,gingivitis,bf7fe904a5b828582d105b7b72aeb9b7754f02f33db3197405ae0dfcdb6f110b,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\GINGIVITIS\GINGIVITIS\384 - G.JPG,gingivitis,bf8bdea19ab1d68b572edffde76f4ac9e9e0f5a08d28de7e3d47a1fe94f91223,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\GINGIVITIS\GINGIVITIS\800.jpg,gingivitis,bfb6e3f372c439cf16201e59985c77755a8d6289746fd3f7fb66faa6bc9753bb,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\GINGIVITIS\GINGIVITIS\249- G.JPG,gingivitis,c017b6ef819c733245310ed12d39085310e393dbd65c8d639117e58c78895dab,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\GINGIVITIS\GINGIVITIS\268 - G.JPG,gingivitis,c06eb3ba4424f0a1af2139817c2f91172609b837c34fdcc5267366bbafe41552,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\GINGIVITIS\GINGIVITIS\490 - G.JPG,gingivitis,c084679e724c8c27a9ccbeb6aa7ae792c4cc1a9da8f446955d24622dd42b403a,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\GINGIVITIS\GINGIVITIS\294 - G.JPG,gingivitis,c14b30b036f44952e49d2fb3c124907e7e7e326a69917c4b7e7dbb2147223cc1,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\GINGIVITIS\GINGIVITIS\379 - G.JPG,gingivitis,c4f19abfccaafd5075824a2bef12fa1104dee7d413655ba14dad225a1587999d,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\GINGIVITIS\GINGIVITIS\394 - G.JPG,gingivitis,c53c80051a6b8afc7cd22cc6f09821dfdd98b9fb119217b25bad96690ca7418c,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\GINGIVITIS\GINGIVITIS\545.jpg,gingivitis,c5b2f29e59e1a6246338dc2b3d1da4088c8c691ffc3fef969de626f98bce4a2e,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\GINGIVITIS\GINGIVITIS\068 - G.JPG,gingivitis,c82ab792f4793b28a57e1616a65e6440379c147b985ef88f5e573a2077028de1,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\GINGIVITIS\GINGIVITIS\183 - G.JPG,gingivitis,c8908214139e3fd2d6d9f6f8d72045bd027f3defc4a7d2f4e33964f4e4aa2530,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\GINGIVITIS\GINGIVITIS\215 - G.JPG,gingivitis,ca9f2638d6cf08d5b869c19bf5d3e90e05f74892e8eb8f998d4f2b632c43bae5,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\GINGIVITIS\GINGIVITIS\334 - G.JPG,gingivitis,cd887361701a9ccaa107547e4615df1b4833d42f4f72ad8f26dd1f6a5baa094c,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\GINGIVITIS\GINGIVITIS\041 - G.JPG,gingivitis,ce1b1cbd88b56989e9176afb534e8428455228b0e2cb3e7729a50c99f41ac186,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\GINGIVITIS\GINGIVITIS\330 - G.JPG,gingivitis,ced03baa5c10b65d434556f464d783ee6c3e2d01ddcfac0a66814fe5f30d4fbf,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\GINGIVITIS\GINGIVITIS\466 - G.JPG,gingivitis,d148d14c2c7eb5521a119045c851cab751f9e2a4b480c9bf671a153ffaa0c8da,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\GINGIVITIS\GINGIVITIS\500 - G.JPG,gingivitis,d161f3b8018c25410c2313abb9c05a31ef9389d7471bf07f6ca418d6163480bd,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\GINGIVITIS\GINGIVITIS\304 - G.JPG,gingivitis,d2a8f8d85bc8b71bde4aaa2e91fa915cd534f1ec6fc945f68305461016bf8b37,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\GINGIVITIS\GINGIVITIS\267 - G.JPG,gingivitis,d2e4f67183c1f8a48738b001c31439b1ac407252cfc800ad557552851002ca31,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\GINGIVITIS\GINGIVITIS\430 - G.JPG,gingivitis,d3d956d30993319a6d5c5643c15771f457983e4aceeb39cbe7223cd3f0e529c9,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\GINGIVITIS\GINGIVITIS\321 - G.JPG,gingivitis,d47d0a77af4a81cfdc0ca7cdf9a548ff301cbe30aa4265a1891e65bc4c1fdf4a,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\GINGIVITIS\GINGIVITIS\184 - G.JPG,gingivitis,d4f31d6eecf14a600b274f07a6cd95986e83619c225918592fbb929d9b06f942,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\GINGIVITIS\GINGIVITIS\482 - G.JPG,gingivitis,d56a9ec07dad20466224bd3a670505c56322e10afb0f2635eb88b091c897a6c5,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\GINGIVITIS\GINGIVITIS\078 - G.JPG,gingivitis,d70c3796cf5b34135e853e305a8b0e94988e08f90aa0d56df5207a2df17c0d04,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\GINGIVITIS\GINGIVITIS\182 - G.JPG,gingivitis,d7eb59efe60241fa9c4c600441259c085949f77b77f4af3d729a07dcb627754d,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\GINGIVITIS\GINGIVITIS\299 - G.JPG,gingivitis,d8f366a4d969c94bb50c22d688041c2c81d3dc57947774f9082537ec92b2d3fc,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\GINGIVITIS\GINGIVITIS\414 - G.JPG,gingivitis,db90aa9b5f9c814af82dde5a0a8c216dd3450e8906eeb52afb548a40b271d5f0,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\GINGIVITIS\GINGIVITIS\103 - G.JPG,gingivitis,de419c475bbd17606e1d4f757cf4183bbc3705319574dfc1c2c0fde147af6b25,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\GINGIVITIS\GINGIVITIS\355 - G.JPG,gingivitis,de8f6e1e662d21d06dfcec1bc6886344eaa2717f96d3670b27fe14c95bd848c6,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\GINGIVITIS\GINGIVITIS\561.jpg,gingivitis,df7bf7d4706caa24c58d3844ed19bf4537ebb7c238f91a786f00025424fdcc93,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\GINGIVITIS\GINGIVITIS\360 - G.JPG,gingivitis,dfdde0c82f7b8f0fe4aaabbf1dbeda6284ea306c3efdc32f278246220c6544f6,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\GINGIVITIS\GINGIVITIS\550.jpg,gingivitis,e0c37ca48715ffcd39060f7834d53afe68676330c4190bb61552db220324786f,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\GINGIVITIS\GINGIVITIS\171 - G.JPG,gingivitis,e100335716be461391b1b4eb66fcdf4a28cb5cba7c5b980588712050cdc46a05,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\GINGIVITIS\GINGIVITIS\113 - G.JPG,gingivitis,e141d5fa4df45a167a4ccd191decf343bd07403d203a1ed174a7e74bc3f2ec17,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\GINGIVITIS\GINGIVITIS\210 - G.JPG,gingivitis,e26d95cece5bc82621e6e2623b5975802659d0083a8e26a8705c5ae7ec75f778,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\GINGIVITIS\GINGIVITIS\803.jpg,gingivitis,e3bc0e98483234a62dab9547fe24fc19de3532c5b2affe3e315c62f6b4499824,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\GINGIVITIS\GINGIVITIS\025 - G.JPG,gingivitis,e3e5c1694a33e03f7809186869db79e5b9659f741b9dd87f626033e76d7c42fe,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\GINGIVITIS\GINGIVITIS\548.jpg,gingivitis,e6136b1a3a1fda65cec45cbf2d8360bd48a2b9fad1ffdad97f587103e7b3b1df,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\GINGIVITIS\GINGIVITIS\168 - G.JPG,gingivitis,e6af7ac222d9cb22b15d5919036d723370d68d471d2feef519df4cc40956d62e,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\GINGIVITIS\GINGIVITIS\425 - G.JPG,gingivitis,e8064be41ec0be18bd8ede205009886c901f455e262cfadaa0b580a7f5366b16,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\GINGIVITIS\GINGIVITIS\130 - G.JPG,gingivitis,e91c927296cb4e3cd9903d6a8f30fe9d4620619f9c1de758ed9c124697858b9e,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\GINGIVITIS\GINGIVITIS\229 - G.JPG,gingivitis,ebea945832cd113b74043476a4c60bbc52f4f7609a618edb665542695180d518,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\GINGIVITIS\GINGIVITIS\378 - G.JPG,gingivitis,ec232c64778adf1defacb0b484f55ae00aec911ecfdca8e643ac5f623924ce03,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\GINGIVITIS\GINGIVITIS\310 - G.JPG,gingivitis,ef11435acba0f25be054dce24b9e1acfecbcd3b47e2eccb26c025eee3ededc66,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\GINGIVITIS\GINGIVITIS\541.jpg,gingivitis,f028490579619ec4149d753caf43aa247fffc30c848f1b1f80a891cc287e1fb9,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\GINGIVITIS\GINGIVITIS\809.jpg,gingivitis,f08d7988e57b151875b9e886a616a0f9501aaed122e2e0b4ee9059441ae3c69d,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\GINGIVITIS\GINGIVITIS\356 - G.JPG,gingivitis,f0f2ec68dfd2a0541cf64f638190c415b672dd820dab0e776b7374a0b885d906,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\GINGIVITIS\GINGIVITIS\346 - G.JPG,gingivitis,f161aed4d84aba3ff303f4b74dd81406d341507d8a78c5cf28e3afe6c4cd9a94,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\GINGIVITIS\GINGIVITIS\431 - G.JPG,gingivitis,f1f48ae70ef8f94c7fa38762d3309ab1f8d1eda70a5bcb395e5165fe0ea56e2f,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\GINGIVITIS\GINGIVITIS\339 - G.JPG,gingivitis,f294f96b6a1aaa524c24e4b1fc97456d971bbb4e36fa6df91bb53c85dee28c6a,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\GINGIVITIS\GINGIVITIS\063 - G.JPG,gingivitis,f37708832c142c0030164c7b7e823b5e71e4302da172d17d32c44bf41dec3209,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\GINGIVITIS\GINGIVITIS\460 - G.JPG,gingivitis,f517fd0972bfb5e0f1f4dde4e413abb4e4536d412ae21868920d7c39cf8f6315,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\GINGIVITIS\GINGIVITIS\492 - G.JPG,gingivitis,f5a52247d6408b9c3440a556b88fc6f41747d9a5575d93580999322d71b548f2,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\GINGIVITIS\GINGIVITIS\305 - G.JPG,gingivitis,f60ed49630c88ea03c95e4f91a4822fbfa7fe64d79d7cf91f93bd584b458f762,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\GINGIVITIS\GINGIVITIS\121 - G.JPG,gingivitis,f64644ce25cfab5cdba4d5159af0b9b2d49bba044603cd83fed91cfd5472c710,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\GINGIVITIS\GINGIVITIS\228 - G.JPG,gingivitis,f7ec1b646367a7ae3c4dd1f71f0599dd6d6b6dff2a10b25c3f88e0829acd40f0,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\GINGIVITIS\GINGIVITIS\318 - G.JPG,gingivitis,f9f2d13cf38de38d58b39468fb2771c46b27e6fe881b92ae03daac3a973f1e31,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\GINGIVITIS\GINGIVITIS\493 - G.JPG,gingivitis,fa46d567a9f9c15bcbc510741832d6080fa53836c05ec9549bc70b39ea7b491f,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\GINGIVITIS\GINGIVITIS\151 - G.JPG,gingivitis,fa6c1cf5fe62088f8e88c9dc2bd8ea87be1e991d134d7df7e3ee42fa53ad9813,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\GINGIVITIS\GINGIVITIS\489 - G.JPG,gingivitis,fc4f7b9d18edf5711ad7bff7f4e22f5477c4b7470fdaf6656aa617d65fe82a0a,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\GINGIVITIS\GINGIVITIS\309 - G.JPG,gingivitis,fdaf2a9118639ade8f7dfe686b4962aab8e441c969ec2a1994c7c7077b8eab46,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\GINGIVITIS\GINGIVITIS\410 - G.JPG,gingivitis,fefc8a1020d4c85d81eae74d9629d1e6e080bbbbd77b7b05758d118403f9258d,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\SANO\SANO\381 - SI.JPG,healthy,002a99539a819731f05f5236daa47db0e408a09df2b61013965865cff3fa71a3,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\SANO\SANO\526.jpg,healthy,05a5e1c5685fca483bf7d1b6c99b351fcf787e2f5128ff3e276e798bbcb5fcf0,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\SANO\SANO\188 - SI.JPG,healthy,0786bdd58664984f3432c6f9feafa558e131eda8d43cdca046365f32d2ba2a45,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\SANO\SANO\234 - SI.JPG,healthy,091dbbcdd9b9dc6a135a9291ef6a00debc177d127778f401e10dbb6ec229fae2,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\SANO\SANO\283 - SI.JPG,healthy,09868010a0b067e18fa06d28a5d7b931f0e3f510b8e2887f4b47ab01011c36af,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\SANO\SANO\144 - SI.JPG,healthy,0cc60af23b6afe1530aa9b7886730fff8256afc178881813a77fee4522103c1c,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\SANO\SANO\028 - SI.JPG,healthy,0e1ac65726216219495c73c75a1d1b670ce54a80213852aedea283a999f315e2,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\SANO\SANO\225 - SI.JPG,healthy,0e3f18b33a31f87a9c6a04de25b4a1c4f99b2f04a5c298f68f5fc0f5ec30a568,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\SANO\SANO\794.JPG,healthy,10c6a549cdd3994139d0151c4b8344a4cea53e1cc998610b5f46b9a6ae2f4348,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\SANO\SANO\238 - SI.JPG,healthy,126266b60e15cfdd05ef795148f0a457fe6d63a1ab7be1e45150cd1a1bff63fc,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\SANO\SANO\173 - SI.JPG,healthy,135e7c9f67f9fb524fff3fdc3f8588bf3a2eddf3ce53d3252dfcdc04f4dd7f42,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\SANO\SANO\399 - SI.JPG,healthy,14090067dfa90fb37f51b8a0ba27a3ee33b9b25b4d2bb97dc63dcb26842c871f,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\SANO\SANO\336 - SI.JPG,healthy,1596db4fea234fc8fa0bab5380397dd69caaaff20cd4843de15f0b077cf4e42f,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\SANO\SANO\426 - SI.JPG,healthy,16967945e4f79b238a45b772075e717e3115677818b978f1e9d6758cfdc44ee5,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\SANO\SANO\332 - SI.JPG,healthy,1881e27281430d49d5a8b00b47671ef9b9be22f5f20470eb01034d48d7666b65,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\SANO\SANO\090 - SI.JPG,healthy,1b60802b16f821d35ad2b787f3859c7712dfddf58a91c02800e1431f71ee6351,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\SANO\SANO\495 - SI.JPG,healthy,21d9223a5cd87ad771f145b831a6b69e6769f95940cad0de0b96759129e0c5e8,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\SANO\SANO\099 - SI.JPG,healthy,24a85886478deb16481f98a5b21d1a4e488a44d4eef6e9150f6b2c136ba24dbf,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\SANO\SANO\192 - SI.JPG,healthy,26cdbce1d45f743f96216c4dd6170390272c3e35da924930a24f7c73d62c1ef6,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\SANO\SANO\369 - SI.JPG,healthy,27dbb78e13c59d431bd10ea8648ac12fa8eea7f5fe09dae3f13eb2fc0efff24a,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\SANO\SANO\012 - SI.JPG,healthy,2ad30ab32394f6a0ea435d87ac263b1292114bd7c9a6f15d4e65c5b2f1160407,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\SANO\SANO\162 - SI.JPG,healthy,2e042924eb547b64045f686f91b5ac523a08cbd8e89a2b663130d7e149d76ae2,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\SANO\SANO\314 - SI.JPG,healthy,2ea301086d5a8bde781c18c58b80813374100d0c80668a548d3a8ad1f7d2c3ac,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\SANO\SANO\071 - SI.JPG,healthy,2f6d903764da34c876ec7e95f8a9423b40e0ac11e3a599eb6243ea872b6cf4c4,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\SANO\SANO\469 - SI.JPG,healthy,30c5d6f40d13d6c02c572a83f1128d7a6fba6174e265480aa2996f1c904d7d03,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\SANO\SANO\811.JPG,healthy,31099f4588736f8b14a30d642cbd643435542ded2ee538b7fde41becbb2d73b8,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\SANO\SANO\373 - SI.JPG,healthy,3427a23ec97ec53820925498a2e8ad9a9e9b8891f9071360a53d8fcb75ea0033,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\SANO\SANO\420 - SI.JPG,healthy,35e58643a7a338833a5ad0355ba38ec81591d695426c941222a38f9e3691a5d1,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\SANO\SANO\506 - SI.png,healthy,38687875c3fc26b9f99bb1f2a66fa5c29ab62af78fb033dbcfe1fed9d7243aaa,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\SANO\SANO\231 - SI.JPG,healthy,3ab3af6e056dc2208f0fc1b7627ad175bbc213f4634814f53a6c1f757cff3ec4,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\SANO\SANO\364 - SI.JPG,healthy,3af020cb27158be625bc10085cd17b09513ed18552f39b501164573e8df5c21b,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\SANO\SANO\264 - SI.JPG,healthy,3afcf2bf2d38cd8f59c28a0b7d003875e2ae4f27df9bae6ddb1c1c69186bd256,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\SANO\SANO\438 - SI.JPG,healthy,3b87b3bb38b780dcf884a5c1a611a72872c601500686ba428549531305e99be5,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\SANO\SANO\449 - SI.JPG,healthy,3deae6a25ed00e1ac81a16b7904b62c381fa3ef91090c6f715ae04f6c629295f,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\SANO\SANO\073 - SI.JPG,healthy,3fe268e7b8d11eac345f157342b15d74020b73cc743f8ced6387f30a7fd97ac3,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\SANO\SANO\473 - SI.JPG,healthy,40d4c0dc45fa299e7507a5b9fefb3125f1513f07776655b0cadae7451f9c6ef1,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\SANO\SANO\037 - SI.JPG,healthy,434287a884790ded07aa17c9783072accc8e072ae730a95e1dec2eced3b40c30,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\SANO\SANO\088 - SI.JPG,healthy,454d880ce2ce8301d462f54f3ad6420e6330753b0b28445ec807089f8e8f4bdf,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\SANO\SANO\058 - SI.JPG,healthy,47c1b1c454f8dff0b86b0aa431a1a24bf3d3a137b839ed465d96e3e8092eb911,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\SANO\SANO\510 - SI.jpg,healthy,499892677ce29caae2564f2b2f7ca0daa34bd438e0d745b043835cef34bbd7ca,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\SANO\SANO\520.jpg,healthy,49fc43ce81584aba1a50d7ece9fe30c44069064f72600975b343f079a173d222,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\SANO\SANO\097 - SI.JPG,healthy,4b72c2449ccedf2f7bf904fcf32808f0d47f2223cd9b7d79b531d32f0066570a,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\SANO\SANO\079 - SI.JPG,healthy,4ccbd209070161ba18deba871bc48d56ee3a08d4aacfd10ff3a8174da5e32e44,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\SANO\SANO\435 - SI.JPG,healthy,4cd40be2dfd1d0c1d1666716691b47fe7d626d54b0b6a4f3c7a118aa43cc3a2a,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\SANO\SANO\049 - SI.JPG,healthy,4d0e2ec2cef20ced070e56ee73439aa13ebc2b3e8097df3809fe85d54183b780,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\SANO\SANO\528.jpg,healthy,5537af3bd721c816df65c5f9853f7dd107edae621fecaa2618e8922b23b669e3,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\SANO\SANO\031 - SI.JPG,healthy,554ec123bfb5404cf2d51f449043bcaf9943c68964d43d8d351ad66b743893ad,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\SANO\SANO\223 - SI.JPG,healthy,55c3b29460c7649e3a6a1159f1ae3b6fbc50e081cd6a27a1cd1319b64341aba2,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\SANO\SANO\206 - SI.JPG,healthy,55d02fe637f84c2993a30920c6abf479eaab056c30b853f59bff28009d9a3fef,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\SANO\SANO\789.JPG,healthy,577a4dc6df999738e120f9a9b1103d88d481c37f0f963cc57c0d8132270fed90,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\SANO\SANO\322 - SI.JPG,healthy,5a68ea04b57c8106d448c7d04e896d8d053b780cbcf093b0839fe26481d431a2,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\SANO\SANO\516 - SI.png,healthy,5a72452f3fe05991a88d92ac4612f928ceee8bd67d3a7fec65d882df66e648d0,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\SANO\SANO\287 - SI.JPG,healthy,5af784aa97c459cdad4c94874ae9df9ff36a90c927c9c54f3ef5846083defb86,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\SANO\SANO\075 - SI.JPG,healthy,5b0c138a7ebd821b45eebbb7b43f977c99c5e41bf38d70f3d8f78a671c2032b0,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\SANO\SANO\135 - SI.JPG,healthy,5bc8d598c9604ffa6202d38ab8a8e88f80e1c92fe4e374175ce82c83308ebf5e,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\SANO\SANO\115 - SI.JPG,healthy,5caf1da2629c07f1b9b413d300934f56916c791c53bd166c106be8e640966c35,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\SANO\SANO\024 - SI.JPG,healthy,5d909ddda9c36ddc9f63df78fae077cf0ca8a454fb1655679ef2059139d8c2f2,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\SANO\SANO\428 - SI.JPG,healthy,5f34adc155836eb992fda44eb53d9477c53f61c54012f579b775a5bac14e0628,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\SANO\SANO\419 - SI.JPG,healthy,601113620f033621211734a67cdb9e2cd2ca57ac842e36ad9b854fc6659c883b,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\SANO\SANO\082 - SI.JPG,healthy,60ff6a422d19fba61c549f5ba95649c5fb161ab035f218cbc45f7a8f8c5b3c97,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\SANO\SANO\433 - SI.JPG,healthy,62a31eecbc65ccfe7d03f13a9d6437b3b5a5a73663d2542c06b4533da2a7d0f3,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\SANO\SANO\174 - SI.JPG,healthy,637270549509bf6619fa9d478b21e1981d3d6c661e9677dc98463bb3ae966719,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\SANO\SANO\397 - SI.JPG,healthy,643d0fa9be70460e77b50fe656fe14f860e38043317dd9cf54d52c485768d66d,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\SANO\SANO\157 - SI.JPG,healthy,65b816c3c347852dbf5ea34f9648886ff27b8f0fc7a6c26b6ad8e290ee8e146e,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\SANO\SANO\244 - SI.JPG,healthy,66858836465a2b3fe820739a7ce81b65281a9c74bf9b0f169d9f338a72c29e90,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\SANO\SANO\029 - SI.JPG,healthy,6815b4a0f60889c11e8a7006496d8e3156d80aded5cb62185509f14d8f22870c,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\SANO\SANO\132 - SI.JPG,healthy,6873df6e62cc45c3403807040d0fc2e1f665fc2e003218a0bf35426e1ac47c29,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\SANO\SANO\411 - SI.JPG,healthy,69799cdaa74f2d5abee4a272a15905e2573fb95ffc60bdd03fe4078c7a88a38f,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\SANO\SANO\513 - SI.png,healthy,69acb9cbe5cb45e7df57864d1e6339178a1c095f697fe6c7aa665c7eadcacfc4,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\SANO\SANO\446 - SI.JPG,healthy,6bd56cc5e8fbf91eb5901ca7beceb2b53ccd2b2b7d05fb105e52b1fea414a5c1,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\SANO\SANO\514 - SI.png,healthy,6cc2c5a95c6ae24763216842dfe2846edefc84190fc15e0a6ca6e0534c4769ef,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\SANO\SANO\440 - SI.JPG,healthy,6e3a70bdee899ded41586960fb779d7e077fcfd7f49759c273b28985ed5591de,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\SANO\SANO\521.jpg,healthy,6e9bdfe66452ef36ec25ed40939c0bba593278663a90628e9756744d5f51fad4,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\SANO\SANO\429 - SI.JPG,healthy,74a30ea71abaea05717b56144c13014ca9ccc6eee19af8100cd486dcbc200c69,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\SANO\SANO\213 - SI.JPG,healthy,758e6a386d9c1f4f4fb59a54263c758abed4970c6c5537b656c75cd17aee3127,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\SANO\SANO\036 - SI.JPG,healthy,7688bcd8e396894a12c72bee5de2abc87bfd76d9d13b0316163b7b416383a9ca,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\SANO\SANO\522.jpg,healthy,76f0b2ba5d28fe482559318dc2911e01e6f1df9b5bc2262c667dc0ae6d50631d,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\SANO\SANO\412 - SI.JPG,healthy,7d892e56c557e71bce115714296796c87ffcd8d63c68e2f9999350ed7d74f6bf,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\SANO\SANO\265 - SI.JPG,healthy,7dba2148648f2977af5271354e90f495fea6c546250f5b97da7a9bdbc67f7d74,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\SANO\SANO\106 - SI.JPG,healthy,80f6bdf32e5d1c65b3e6cb5eb70b6fa0addb81e5e9229818ecc2a85600fd89a5,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\SANO\SANO\454 - SI.JPG,healthy,8110940b59a4e53306f7b14621493df7b7ad7a2138e1755ca9f9bd473ccc7d34,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\SANO\SANO\259 - SI.JPG,healthy,8dc454760a4dd7cf6108f28348a6fdc0b8c5491d9a30a23c9ea128919dd126e0,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\SANO\SANO\452 - SI.JPG,healthy,9049ecd897d34b87e1a8151bdf734e1c7d77d73ed6d514ea715e1b61cb32959d,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\SANO\SANO\045 - SI.JPG,healthy,91a8f3ea82c7cf88d8a1437f266cad7d177a7e6de1452ba7b4e85f6c606fbadc,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\SANO\SANO\383 - SI.JPG,healthy,91b65837b84ebe0c4077ce4af17ad0d175b0c0d13b586b0795b508af64955057,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\SANO\SANO\190 - SI.JPG,healthy,92a8b813d4bbe4e2a8a76cd3f05c6dd5860eb6297ac99747f6824a5fca3e1df3,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\SANO\SANO\338 - SI.JPG,healthy,9663647b92f9935cd3c65fe97222f4505ef6bc3ae10557a668c3ad9d3d91be67,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\SANO\SANO\453 - SI.JPG,healthy,96847441c25e7b26244a91ba72f0c4acde9fab1cb072496c02947974b37fe801,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\SANO\SANO\003- SI.JPG,healthy,9becc8772147051992efac17ac685b615c16499fb15c085db208e3c89fd4843c,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\SANO\SANO\116 - SI.JPG,healthy,9c241e98ac30781b49e21f22fe568142da0a6adcb597eb29048f57865683481b,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\SANO\SANO\089 - SI.JPG,healthy,9cfb523276e8fe4051dcd39eb49d0645bca9b3ee80e5ee7488a4c8410c7cd190,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\SANO\SANO\529.jpg,healthy,9d4e8b45445083b43a89b1222d2c47fabf3de20d88365fa8a9314d4a970af031,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\SANO\SANO\796.JPG,healthy,9d89faccb2492cd80f0cd12395bdcb32fbe24dcd8064d388eabbc1c23004674c,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\SANO\SANO\010 - SI.JPG,healthy,9f7fde369d3f6fb0d69c1382d61e6ca099df3614bb032c4cd5151ae3b99b5d67,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\SANO\SANO\194 - SI.JPG,healthy,a0abd1dda96c74d0a23c0468c3673bdb8ad8dc29fe16c5b895ccecbe62eaacba,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\SANO\SANO\787.JPG,healthy,a10024070ba234e113a9bf43a35f375becec2012eac8088a0c7d6df44e0b69e9,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\SANO\SANO\027 - SI.JPG,healthy,a49f4c548561f7832e870a3b141b13f3e90d2df9decc75c708c557d478bb124f,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\SANO\SANO\255 - SI.JPG,healthy,a7aa3cbbe53c368e195550937bf4fdf262aa1d143480a5d194e43e496426123c,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\SANO\SANO\145 - SI.JPG,healthy,a8892f1123e69271c30894f14c0f36c6c0c293ba63731a3b7f6da8208219868a,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\SANO\SANO\180 - SI.JPG,healthy,a88c172f24ee830296abef43e7565424df5192f084dea70449a1095ecc0e25c1,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\SANO\SANO\368 - SI.JPG,healthy,a8f39019fa91bda390a812c21248ad391af244e58affaa3c2db702b94af25eaa,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\SANO\SANO\295 - SI.JPG,healthy,abb640aedd290b321d3abe3bd818dac17aba6985cb18a65b912f4afcc8005ca3,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\SANO\SANO\177 - SI.JPG,healthy,ae2422c33b49cd20aebfa99bd1444bbe059074a42e2abdc7157d7663a2d99251,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\SANO\SANO\109 - SI.JPG,healthy,aeb4d32fcab014bf67d372c3c76342b31c35bf4128e340ae6a8cf316151d6df6,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\SANO\SANO\293 - SI.JPG,healthy,b06f1de2ca61a93b76bd09f3a1edd0354f9e8439401d53434cadbbdfa902c387,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\SANO\SANO\459 - SI.JPG,healthy,b092b41ed6d968da8aba04c9708ef12941e8191987e5dfef37857ff225c1468a,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\SANO\SANO\799.JPG,healthy,b1fb3bc10ae4b5c89f58254caa3a8d5c326474af870910b40a689078763f5616,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\SANO\SANO\793.JPG,healthy,b1fd86197feb8cfaa13edbf00f0c2cc7c5ce90ffa19499e9d08b2b43c886d235,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\SANO\SANO\108 - SI.JPG,healthy,b302c37e9b6328d2ca06259d55c4509ee71920cebb394bc92f4f941ebd70761c,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\SANO\SANO\406 - SI.JPG,healthy,b546a669409c137b11516fcdf6c25fd51330d03b7d4f3184e2ff371097cded30,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\SANO\SANO\193 - SI.JPG,healthy,b8a6925de07820876c2eb4b24f880d5d3e0f1c18338559152f5eaf6d62134ed7,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\SANO\SANO\030 - SI.JPG,healthy,bcd4ab7dd75025175d7998dd04d981ed1d90727fcb2d8ad1da83ee34f3552d58,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\SANO\SANO\242 - SI.JPG,healthy,bd2fa7a80544ad7c8a385cde8c7560e191be1516241a6d854b40f5a455babbcd,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\SANO\SANO\021 - SI.JPG,healthy,bd58049b813359fad41188bc68717125db20d4b3cb06cbfd7dfd7bea440f8b13,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\SANO\SANO\502 - SI.jpg,healthy,bf098eedf458090f95e212bec45092aa75fad18bfee44703d62711ab69d58b7e,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\SANO\SANO\370 - SI.JPG,healthy,c0208f6cf829a839312ac8a76521785fc01e768e7c1ea9b1f1f8ace170ec7563,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\SANO\SANO\011 - SI.JPG,healthy,c03820caaf046ab4487165a496ab3283ee2f080c5bbbc05f83b77521a0e139ad,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\SANO\SANO\517.jpg,healthy,c05310ce103123448a5a3a53e115f8bc150b448372afd3c137ca776d30df01f5,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\SANO\SANO\153 - SI.JPG,healthy,c2712f14f5c23b032d1bb65461468cbdfb66071a6f68f91e03c97094d7a8be33,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\SANO\SANO\413 - SI.JPG,healthy,c368b4c2ec940ef76188b2926b68b1c520ad3bd6f04d34b6d785fe174e135b23,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\SANO\SANO\404 - SI.JPG,healthy,c3dfc4cd3cc99049976985e80cec51c5199f3afb4ff300de0969f141e8cbf7ca,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\SANO\SANO\396 - SI.JPG,healthy,c3e5492de91ff367fcea445913cf1e7ba8e17d4ae6d7ff3ff9aac38250b1ec71,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\SANO\SANO\248 - SI.JPG,healthy,c45d723af75868210dedb31b5e898cacf1393183ef7de512adc32d87caf25c76,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\SANO\SANO\527.jpg,healthy,c64c6ee7002128bc9226b2f3da2b9802ba5fc298619f43399539e5b7ede1b6e1,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\SANO\SANO\067 - SI.JPG,healthy,c755f1c85cd9750533c0ee92b9d47ffa6aea14f2674fafa3e089265f31334c9a,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\SANO\SANO\505 - SI.jpg,healthy,c794904341504176127e90be43eff4a79fc1b3e4e5a62b68d93293fc265029bd,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\SANO\SANO\061 - SI.JPG,healthy,c7c84416ef4ff03fa420b9e71d4b969f9f74955be3008019560350170d532cbf,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\SANO\SANO\023 - SI.JPG,healthy,c96c39e04c46d39c9b4d1faba0fac584abe365923a75828579fc223b6f3d96b7,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\SANO\SANO\387 - SI.JPG,healthy,ccb842181b928a4512d15dadc3172107757e74d2b4b963875a07ba92dd0693df,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\SANO\SANO\790.JPG,healthy,ce8b24423508259bb7d5ac0f2f9d611166952638738c4909f59d2fc3e7c27a94,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\SANO\SANO\441 - SI.JPG,healthy,d062a242eecdb33a3094ba20d2929019837bf4639c5120ee51dfda5b4f008d6c,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\SANO\SANO\044 - SI.JPG,healthy,d5cbf76f977b876f1868f3b9eb08fad43952cf30f7799a72de419d1d0c0aa39f,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\SANO\SANO\512 - SI.jpg,healthy,d5d00d18fc121058d9d65f230e361d2d45b9bde93555a559d8d85eb87c69fffd,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\SANO\SANO\118 - SI.JPG,healthy,d60544e184ba0c989edebe38b42a1f4b7086be34e2bdc75a6bd9b74137f7825d,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\SANO\SANO\072 - SI.JPG,healthy,d6296d79c464d0b91c7851231f5bf9660b9f487fe033ae74eacc7d1d8f26c016,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\SANO\SANO\124 - SI.JPG,healthy,d77b4af60f4f2b35f48e73d8b8d9ba88e619330b0e416e943e793dc5c1ba1ff9,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\SANO\SANO\207 - SI.JPG,healthy,d8916bf69c5c8e3eb2e3eec1ff0e7d99e3ddeeec7b49948d5d1212515d88a20b,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\SANO\SANO\160 - SI.JPG,healthy,d97db966914a1b173856f41f34ebeb24fc13fb298e5ef00439c8d70d5d5b7fd6,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\SANO\SANO\101 - SI.JPG,healthy,d9bb3340440e669d8ecbd9102080c1d0b48662b40b2e45f135886120e4ef37cb,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\SANO\SANO\165 - SI.JPG,healthy,da89cb37282b9bea146df4ef99ef965edf1d049ce656b0549e10f28c7023a814,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\SANO\SANO\034 - SI.JPG,healthy,db72c280c3ae22d7dcbd9b2998a21caec59310338b261a89cbdbc091976fc2f4,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\SANO\SANO\014 - SI.JPG,healthy,dcf6d802d3ec94fb21a16239329487e104404b832840be3157dbc88b31af4f4f,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\SANO\SANO\013 - SI.JPG,healthy,dd1a26b06b25fbca6611c68b323b7388c902fe6a3902f0fe9a77e35294e5ccb1,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\SANO\SANO\007 - SI.JPG,healthy,deaf98c3fca2fe34cac1131b967df3c4adc3d32022cdbfc64b8b0636be8251f3,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\SANO\SANO\227 - SI.JPG,healthy,e473ff1298336cd9f47b467d3a636e6dd95d1e03f10f2ba7eacf475a774ec439,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\SANO\SANO\415 - SI.JPG,healthy,e47507fadaccc3ce763679f72c7c609e4830bb2250f35c7cbf880754b8f29d03,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\SANO\SANO\352 - SI.JPG,healthy,e55a00eb8533dcbeb5e9c2ef2a2cfd3648ca7fb4e181e9f29f1058ca48cb53a0,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\SANO\SANO\501 - SI.jpg,healthy,e9616eba37f56a54b78f9cb3dcb772d5065ba7f8632b7fa11333b4cb88ae5332,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\SANO\SANO\122 - SI.JPG,healthy,e9c442b1c42601610a08ccbfdc439bea59826bc4780efa190a71149236c78513,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\SANO\SANO\001 - SI.JPG,healthy,eb20f268c1a93b73ef76516538f8e8b4361a35a0fbe691a2059fb9b3a728b8bc,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\SANO\SANO\337 - SI.JPG,healthy,ebab7998de913f9cb9815b09d428dda1bf7d622e57e1a482769a51e3f804513a,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\SANO\SANO\107 - SI.JPG,healthy,ebe2e58b69587e1a0c4bf65e13d682d9a38e1d5ed4846fd7dfe47dbb69f0e5c3,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\SANO\SANO\511 - SI.png,healthy,ed26178f8133a58e8c9c814e57cbd87ef50f02f15486a830e91d2351ba2be84a,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\SANO\SANO\439 - SI.JPG,healthy,ee7f971437f9f868e81aa8cd6b8f8cd62cec89a9f019b2dbf06ba68c90b88232,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\SANO\SANO\236 - SI.JPG,healthy,f1132016086197446df4bc23785dafee10bdae7ea277d677b5bb8968cfcf861c,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\SANO\SANO\149 - SI.JPG,healthy,f289131505c783ad93c9f21889cc300f96526412b6d9d9b23153e04d1e07cfa4,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\SANO\SANO\798.JPG,healthy,f4144c25027314664bcbc04f128ee008dacfac892e49503992910e8966747d5a,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\SANO\SANO\795.JPG,healthy,fa508e3666df4c74326be4e2beea1e90add75db1a4af0eb11e0a8f824678af34,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\SANO\SANO\507 - SI.jpg,healthy,fa8a9c85c725671c9c577b715add4b75cf66bebb5a4a76231434a34ebd34ceba,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\SANO\SANO\080 - SI.JPG,healthy,fb55edb4e88336fd53fc75732d2c78a6a070242aa247d9bebd2dd4b69f311829,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\SANO\SANO\060 - SI.JPG,healthy,fdcff1d32e905c9385b1050a43a404a7febff5ec42e093381b4a1e9dde3cddef,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\PERIODONTITIS (1)\PERIODONTITIS\675.jpg,periodontitis,0034a7b7e3b0f93431256ccd92f15a243cb1076f30d5bc994f57970824290dd6,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\PERIODONTITIS (1)\PERIODONTITIS\590.jpg,periodontitis,008dad8d92a0c602c54f736292e673ce5a789337644af35b80ad963f724e9f14,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\PERIODONTITIS (1)\PERIODONTITIS\676.jpg,periodontitis,0195d6b78eb0a701634a78af14c6fce716c92d3960a416d97d7454af127e3b9c,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\PERIODONTITIS (1)\PERIODONTITIS\758.jpg,periodontitis,03490fe64231343b1d54984867bc75157f057f02c19baf2fbc39e955a0a09c11,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\PERIODONTITIS (1)\PERIODONTITIS\659.jpg,periodontitis,04fbb3a2e610cf5071ab12c065cdaff358f02f420aa3db1ea2433efea3eef040,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\PERIODONTITIS (1)\PERIODONTITIS\721.jpg,periodontitis,061ed323f3bbdd82c583e4b92a912d48a49f56079cc619aeef73e7dec2a8d14d,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\PERIODONTITIS (1)\PERIODONTITIS\739.jpg,periodontitis,091159c0f73b8af31a509e39b8d9e9c7c204a80a8174de95d715d8c35866bf88,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\PERIODONTITIS (1)\PERIODONTITIS\685.jpg,periodontitis,0a652c676bd57ef48a4afdbd32d16cdca8b9bb7b28b08b019f90aa4ce6ac1148,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\PERIODONTITIS (1)\PERIODONTITIS\596.jpg,periodontitis,0ab2f499ad0150f6de9acdf3a2420a93e4fd2e9eae44b0a3667fce5090f3cbc1,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\PERIODONTITIS (1)\PERIODONTITIS\737.jpg,periodontitis,0c3bc9090f4e259e61363c541ffcd2b615e020580bbd81b0838d46d8b9b170dd,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\PERIODONTITIS (1)\PERIODONTITIS\743.jpg,periodontitis,0c5478d9954c9d92078865f267cc966db8b574d7904d5b54cc33e8d9a79fc08c,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\PERIODONTITIS (1)\PERIODONTITIS\689.jpg,periodontitis,0e27ec17f45eebb3c31139124e72714c8fda828c879b34c09bea9cc4a941355e,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\PERIODONTITIS (1)\PERIODONTITIS\766.jpg,periodontitis,100305066e6ec3e80a209cb0b8a7300b99c69811795dd65d08cc898450f640e2,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\PERIODONTITIS (1)\PERIODONTITIS\701.jpg,periodontitis,12ebbbf5934eed1104bfe909cfd7b36165f8a5e9bd741c13663a5535e0d7706f,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\PERIODONTITIS (1)\PERIODONTITIS\614.jpg,periodontitis,17d5fc98fd5d6891efcba170006799cf17501e5b192ef4923c5122c337d3942b,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\PERIODONTITIS (1)\PERIODONTITIS\779.jpg,periodontitis,183536b9df561b3ee588fb600ee07cffe324be2f457029f293b6d2ad9d1209b7,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\PERIODONTITIS (1)\PERIODONTITIS\580.jpg,periodontitis,188c22a9ba6a46a1b8d54f8dc62f1296037a7a0f848afc1291340599a0f191cc,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\PERIODONTITIS (1)\PERIODONTITIS\698.jpg,periodontitis,1eb66ab84d7c10cf8ac57443915d5eaf5e5f7468fc79e271f9b973ab41abdd87,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\PERIODONTITIS (1)\PERIODONTITIS\613.jpg,periodontitis,1f23c00ede8a1b7ef5e6f26098bcc2fef22b5cf73eba392c78124cf11ecb66bc,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\PERIODONTITIS (1)\PERIODONTITIS\695.jpg,periodontitis,1fefc9b65ac2bff1a603e3f8293cb4a57989234791a51517071096fe99f3b45e,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\PERIODONTITIS (1)\PERIODONTITIS\621.jpg,periodontitis,222c07a359325571896763f014d05517b27a6db54784c1bd079d65151d1733d9,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\PERIODONTITIS (1)\PERIODONTITIS\583.jpg,periodontitis,23c7a59bef47e663dca30dc452137b476cd5d09bfa4917c1d575a7f6ca3fa2e2,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\PERIODONTITIS (1)\PERIODONTITIS\591.jpg,periodontitis,2497add8463112050fcb8aa9baca9b52ccacffa917b170b44f9c55b347bc00ce,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\PERIODONTITIS (1)\PERIODONTITIS\662.jpg,periodontitis,255404af3b8ec771f7f1d41d54f051c0973abf2092e5e411266f7c040b177706,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\PERIODONTITIS (1)\PERIODONTITIS\749.jpg,periodontitis,2574d043489b7fe5bd7ca7940fae3063fd0142ac0a5e0c14a0dfa5ea31e57ae1,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\PERIODONTITIS (1)\PERIODONTITIS\744.jpg,periodontitis,26bf4e0c056e89cef769108d4a80403b310d5e9297f045b9ef4015a241e2e579,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\PERIODONTITIS (1)\PERIODONTITIS\754.jpg,periodontitis,27194eee83fa0e96079be8cbd4d03e38f22c86c12ef2be419e449e7eaaf28a26,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\PERIODONTITIS (1)\PERIODONTITIS\639.jpg,periodontitis,28089f9aacfa20ed571c4ade1dadecb2c50f41a510b15d78c27424de9f1c2c1f,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\PERIODONTITIS (1)\PERIODONTITIS\569.jpg,periodontitis,28802edb90b77d2126d81971c9c112966b9cf4859f3087245fb5269162300821,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\PERIODONTITIS (1)\PERIODONTITIS\672.jpg,periodontitis,2c0ce33ed4906cf07f692e2a492545f7915822fa646086c3c153c547b144b7aa,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\PERIODONTITIS (1)\PERIODONTITIS\581.jpg,periodontitis,2ecba19c3de2c3b4908a9bacabeecc9d06050e3316d20a6315006553c9a6ba1a,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\PERIODONTITIS (1)\PERIODONTITIS\704.jpg,periodontitis,30ed7873cbd7764797943203c21a42c0a9d676641be58d33a74d80451c301c78,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\PERIODONTITIS (1)\PERIODONTITIS\734.jpg,periodontitis,33745b38f38ed5eb24496b20d312fa0d2fb90a1e9afee7a77491ff7e750020dd,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\PERIODONTITIS (1)\PERIODONTITIS\751.jpg,periodontitis,33d84b97ef8f7bafa5fce25fe5fe5e0cb37b0068aafb9e98846d2d9484656297,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\PERIODONTITIS (1)\PERIODONTITIS\667.jpg,periodontitis,359dbaa17313ae617acc60ccff3cffabd3122553fede54f77bf17108102e5665,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\PERIODONTITIS (1)\PERIODONTITIS\658.jpg,periodontitis,362e8c1b1d9e770ce130afb68660b6577be64f1fc199474ab059941be06a4d6d,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\PERIODONTITIS (1)\PERIODONTITIS\573.jpg,periodontitis,36383d298ce2660215a34c0d0c95d4c7173df4a656fa6211b4ac45e576318f94,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\PERIODONTITIS (1)\PERIODONTITIS\594.jpg,periodontitis,366d21582d22e48744f5a7992486ccf91b8f652054f62049c7aa03768e8bdef6,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\PERIODONTITIS (1)\PERIODONTITIS\748.jpg,periodontitis,386696a8e9e2db593040ed20d3e6331004d776b4b72200d5539be7cb0cba46b6,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\PERIODONTITIS (1)\PERIODONTITIS\726.jpg,periodontitis,3a168c27f59733a9cc60e05850c34eb5034bcb8da7416d7e8582b32bc92cde09,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\PERIODONTITIS (1)\PERIODONTITIS\707.jpg,periodontitis,3aadedb60cfb87a4f12f009dfd2d6a24c99eb9fc9f39def5bb16b18affdccb9b,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\PERIODONTITIS (1)\PERIODONTITIS\622.jpg,periodontitis,3b0b1e29f5abc81f23b519f1bab5bac631e3026e094d079dfdd3e6af7ecf8667,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\PERIODONTITIS (1)\PERIODONTITIS\663.jpg,periodontitis,3c6cbdbc2af5a23441184ecbf14aaac201ff58c43aa2030e495a2720e03cc790,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\PERIODONTITIS (1)\PERIODONTITIS\566.jpg,periodontitis,417e460b91cbc9c7cdaad30017ceb1f99e9f4566a222c3d2cbb676346d5b3568,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\PERIODONTITIS (1)\PERIODONTITIS\602.jpg,periodontitis,4329391bd5f71b226b07f6f169804a9a3a1b11541903387ef000d4ad5c2e8775,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\PERIODONTITIS (1)\PERIODONTITIS\752.jpg,periodontitis,46fdf0fa84a24f77e43808f538d0205e3c018369428440d50440ba50470e054a,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\PERIODONTITIS (1)\PERIODONTITIS\657.jpg,periodontitis,47c6ae1e53d0ad603fc14b3ceaa2df0d9cfd557a7794138080e8075e98ee1243,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\PERIODONTITIS (1)\PERIODONTITIS\650.jpg,periodontitis,482a00f2f57c5e0bfb962f33809f9da1d0442d3b70d90145a7213e82ba62544f,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\PERIODONTITIS (1)\PERIODONTITIS\712.jpg,periodontitis,4bd99e6f149aea3a3415d040f9503e3f961f8319a2c33f2c185dffa07d8bbc37,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\PERIODONTITIS (1)\PERIODONTITIS\673.jpg,periodontitis,4bf71ca24447b669198b6c0d000bab120bb1d1fe7ad28013e314f6f62ff24643,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\PERIODONTITIS (1)\PERIODONTITIS\611.jpg,periodontitis,4cbc5b3d82de515cb876b5482666e322315858e5468a896647eb8ce27ac85376,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\PERIODONTITIS (1)\PERIODONTITIS\570.jpg,periodontitis,4d1619dd07eeb0d5c0e3e30ac9db75f6df7f5e11212215fa820e955ffb2b3a11,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\PERIODONTITIS (1)\PERIODONTITIS\713.jpg,periodontitis,539795ffcfee81cf4e50ef801391afe89fc6f53503d7b6319c80fcbee3c62584,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\PERIODONTITIS (1)\PERIODONTITIS\776.jpg,periodontitis,553a4f745bd14d9073f716005577f31a818947f1e784907b4e595c2f823c23c5,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\PERIODONTITIS (1)\PERIODONTITIS\745.jpg,periodontitis,567508ee189b53e8f18ca6c3d559129f175aa7819a2be96aa9335be5c09d397a,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\PERIODONTITIS (1)\PERIODONTITIS\785.jpg,periodontitis,57abdab48f3989b4c37afae8f63b805722d70d0253bedfb9e13a61e7f05f6476,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\PERIODONTITIS (1)\PERIODONTITIS\651.jpg,periodontitis,589ddf58c7a3bdd371fc12e4f3b722f38f78bd4cbecbdb22d8b103554dbc783c,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\PERIODONTITIS (1)\PERIODONTITIS\736.jpg,periodontitis,58e4760c06f72afe07c22c3c485d2124258610ca0dc697cc10115c8fbc2ede37,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\PERIODONTITIS (1)\PERIODONTITIS\140 - P.JPG,periodontitis,5bab3e18a60b23a25805e21809f5ae964e2394f15617a934bc8c5b61680daa1d,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\PERIODONTITIS (1)\PERIODONTITIS\574.jpg,periodontitis,5dfc4aae339394e5e4e14eb284a8da780670e5238276c08eaafdf3803912987a,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\PERIODONTITIS (1)\PERIODONTITIS\648.jpg,periodontitis,5dfcbc1e05c32374bb9b4a260aec6d8b959708cfc5922186d821ce9a6bf0403f,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\PERIODONTITIS (1)\PERIODONTITIS\756.jpg,periodontitis,606688ddd432a3a936a4b38cc0b8a8d854016c804a3f4f7a90109eaa432d933e,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\PERIODONTITIS (1)\PERIODONTITIS\783.jpg,periodontitis,62457b96d7b7a69e39d32fcf376b2e79badd5d24cec2348fc95f4ae83dc9caba,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\PERIODONTITIS (1)\PERIODONTITIS\578.jpg,periodontitis,627057f889aac8704ae198090be881a80d912122da4e0c8eb12baf101b45ed06,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\PERIODONTITIS (1)\PERIODONTITIS\661.jpg,periodontitis,63173944ab6f73d2ecc53071804dfae06513dad9af7b6ac0a18bbc00fcd3f025,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\PERIODONTITIS (1)\PERIODONTITIS\735.jpg,periodontitis,63bc63de82b3fe241fd0538eaa69ba03108ce610257c3629c507da420a3e257f,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\PERIODONTITIS (1)\PERIODONTITIS\615.jpg,periodontitis,64e522c2cf6d72aa4d3f4931aa6bb54a740b3e49c0db2c4358fd55f54a39c2f3,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\PERIODONTITIS (1)\PERIODONTITIS\725.jpg,periodontitis,68b575b57264898c5ddd11e3165a5c3c055ec4cfdf87316a9915a099c8d1ba1e,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\PERIODONTITIS (1)\PERIODONTITIS\660.jpg,periodontitis,6d50d3a34090b5186f9d6c4d23f5684978a621fd79d665e4bd8bdbf9f95e9d57,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\PERIODONTITIS (1)\PERIODONTITIS\604.jpg,periodontitis,6dbfcfe9d18cd39fa661857714d486f52bb32bc9b308f5cfec09f0380ce28a55,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\PERIODONTITIS (1)\PERIODONTITIS\732.jpg,periodontitis,6eabd7c697629ff9a95df7320cd7b663bda7eb4a2d5059a4c7e6e6679916d4de,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\PERIODONTITIS (1)\PERIODONTITIS\764.jpg,periodontitis,6ef44929743c40fbc68041d63acb636a01b35d70f6b76c5e598b7ab04bbbf68a,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\PERIODONTITIS (1)\PERIODONTITIS\577.jpg,periodontitis,7000b05b944fa32740c574f3c4371d34578e5914053d5c9e4bc7e40bb06f4ec5,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\PERIODONTITIS (1)\PERIODONTITIS\781.jpg,periodontitis,75808c7589e42e7ed96785fcdcab24c7d1e9f24206b1706eac9ab7ee0fb97c8b,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\PERIODONTITIS (1)\PERIODONTITIS\740.jpg,periodontitis,76f50c5a43b69228179946304aa8fcbb5227cddec0ba9fe0508eaebdc9efdcf7,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\PERIODONTITIS (1)\PERIODONTITIS\579.jpg,periodontitis,7958440403d0608b4dc77f3bce443a255a83d2c9cc1ffce705fe7db892757ea3,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\PERIODONTITIS (1)\PERIODONTITIS\644.jpg,periodontitis,7c0350f2d48847b9ea7198f0022dd08e343a9be9f602abcb5370549fedd886b3,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\PERIODONTITIS (1)\PERIODONTITIS\634.jpg,periodontitis,7f199a95a2fc11dce896f693541c0acbb740de0dae8e22aaa1136d0d8662cc35,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\PERIODONTITIS (1)\PERIODONTITIS\645.jpg,periodontitis,80a27dc9585cb365e0189187e933892c092eeb01701f71212929ead7b6d737e0,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\PERIODONTITIS (1)\PERIODONTITIS\692.jpg,periodontitis,80df77eac5727946f57bff4e03c1c0dcb50d0631f1aaa3591b82cbe18fc38283,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\PERIODONTITIS (1)\PERIODONTITIS\671.jpg,periodontitis,8230b4271d3744b499db7e3a0111553ffeed91a5c173ed7c420f8b0f37f1d6de,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\PERIODONTITIS (1)\PERIODONTITIS\625.jpg,periodontitis,83263d4348b1a6ffff35c5643e492390cd63be8f28d483d0342c553955410f66,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\PERIODONTITIS (1)\PERIODONTITIS\741.jpg,periodontitis,85d41f723e69b03176c7d436cc8e5450f682e17b4bc7337dd44fd3a53a99046f,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\PERIODONTITIS (1)\PERIODONTITIS\772.jpg,periodontitis,86c7b43a756abe70e4ed908962ca535b9be3ad38c68e92f2a9700765c0895ee6,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\PERIODONTITIS (1)\PERIODONTITIS\592.jpg,periodontitis,887f908e3ed3b1e565ef4ca8342180be6e288201a9102bda3e25ce1f69c81d24,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\PERIODONTITIS (1)\PERIODONTITIS\723.jpg,periodontitis,8bb25f6971d48d7d3385c41ca88806af6f57fb8891381683194209b5ef71c33d,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\PERIODONTITIS (1)\PERIODONTITIS\722.jpg,periodontitis,8ca8a105d82776dc29d65a9ca45a887df489e51b4f9eeab161153fff52209a83,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\PERIODONTITIS (1)\PERIODONTITIS\607.jpg,periodontitis,8cd6203a16f2b3618b5c93877e27c1cc2cb4d1f27780d21513c39b246541c375,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\PERIODONTITIS (1)\PERIODONTITIS\585.jpg,periodontitis,8d07cdc17355ad10e5f850ef1c17f9d8b2a3f5940dd93aa5c0b55cc7ba872305,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\PERIODONTITIS (1)\PERIODONTITIS\784.jpg,periodontitis,8e62492244075843abf271d1573efe5ff3f00b1608fd1d95fadf6debd94186a1,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\PERIODONTITIS (1)\PERIODONTITIS\588.jpg,periodontitis,8e6393eff784762e443a34676b69991aac6ce647c6fcbef922004823585694f7,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\PERIODONTITIS (1)\PERIODONTITIS\769.jpg,periodontitis,8ff861f1e702a2bf6757919fab957ce1d4b32ac1ecba697fa68b53d0e7225f70,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\PERIODONTITIS (1)\PERIODONTITIS\679.jpg,periodontitis,9350c08ce3a6ed45b9d1f4593effe4cdefa83fd88dbfa5f8e567ad2149f9049c,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\PERIODONTITIS (1)\PERIODONTITIS\719.jpg,periodontitis,93cba2a3370f1bcb61a50862586fc02ba552ba6f908da7b7189bb98efe852dc7,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\PERIODONTITIS (1)\PERIODONTITIS\635.jpg,periodontitis,98848dfe0f8f6f7ef450b50bb9013661baa5e2ec6e3876cf571a25f645490264,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\PERIODONTITIS (1)\PERIODONTITIS\575.jpg,periodontitis,98f93fdc6c46406347907d17308c4a1ebfcf1a28c98ad1f8d9a55ce91c6972f5,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\PERIODONTITIS (1)\PERIODONTITIS\714.jpg,periodontitis,9d27f53b8575f86398c0a2024ba07f442f50fcc3d623c9d6053e1efd9f04ed5f,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\PERIODONTITIS (1)\PERIODONTITIS\627.jpg,periodontitis,9d8a057b177338b85c8f7eda99200ef1b13300058e4de92cb6e13ab4ddcaa230,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\PERIODONTITIS (1)\PERIODONTITIS\664.jpg,periodontitis,9fb1d7d16adab0137e327a3f7708ac6eb3a9357d19c25612e5808580994149ec,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\PERIODONTITIS (1)\PERIODONTITIS\750.jpg,periodontitis,a379cc7f0e18b09a1899d953b739092342d953fa8eb75bc253558012c8aa4906,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\PERIODONTITIS (1)\PERIODONTITIS\738.jpg,periodontitis,a3d676ae6c293ac29636cc29d72998aca8c46f71db06ea5b0cd7e30c62cb7535,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\PERIODONTITIS (1)\PERIODONTITIS\691.jpg,periodontitis,abbfb53879af4e2de22ce23e6ae0c7863b3bcc963f69fd8454f381bce0710b55,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\PERIODONTITIS (1)\PERIODONTITIS\582.jpg,periodontitis,aeb9205028d159b82de10661ee733787b4b14bc195b3cf2587f3d632e9c2b9df,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\PERIODONTITIS (1)\PERIODONTITIS\746.jpg,periodontitis,aefdcf2ac54a448c1cb05e39d26ddec21b7b1053cca69603eb7799979c1dcf0b,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\PERIODONTITIS (1)\PERIODONTITIS\647.jpg,periodontitis,b13927ebb58b7327b4db0ec8b3cc15830648f3c72c769c2cf3994e7eaedec8c6,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\PERIODONTITIS (1)\PERIODONTITIS\586.jpg,periodontitis,b15bbbd364afa0a1dcb06855d9f63b993bbca036e1dde914721415bf929543a0,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\PERIODONTITIS (1)\PERIODONTITIS\680.jpg,periodontitis,b1ef173ed81dc33eb80db98b894ad60cdcfd4df2baed1592b1cf221cea5fa0a2,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\PERIODONTITIS (1)\PERIODONTITIS\603.jpg,periodontitis,b2b9015cd7f034dfa79ded7a765cc96acba092094b1b2708b1b554370bf40673,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\PERIODONTITIS (1)\PERIODONTITIS\681.jpg,periodontitis,b2fd3d2e78442121c9efe76d32f227c433a07a762f3d73370d8b70896c584d32,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\PERIODONTITIS (1)\PERIODONTITIS\715.jpg,periodontitis,b457672ac4ec4ba7df9984da6ee170b95533e3024b3fae019c4a2f8b3b7bdeff,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\PERIODONTITIS (1)\PERIODONTITIS\637.jpg,periodontitis,b4648fe82749ccac584d75bdb253ea62764a68b206d0650a753dc60a8dff3b68,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\PERIODONTITIS (1)\PERIODONTITIS\705.jpg,periodontitis,b4b1bab3f0665949c8bdd4c75b65cc637b3c201191137b199db18182926254f5,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\PERIODONTITIS (1)\PERIODONTITIS\598.jpg,periodontitis,b60911443f9d66a5743d909b0f734daabc4c613caf46d2278b6c27eea02e9730,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\PERIODONTITIS (1)\PERIODONTITIS\686.jpg,periodontitis,bdbae343d11c9954052a275e5cb46c0846097f3618b6b314319cc8a0f7512d1c,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\PERIODONTITIS (1)\PERIODONTITIS\670.jpg,periodontitis,be8ba7e5ad5f11706741b022a4d44f1956433defcf99abd77f4dd96b3cc6ee98,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\PERIODONTITIS (1)\PERIODONTITIS\653.jpg,periodontitis,c1ca569b80a386bac7e2784df6b166d242d8637fa1a4159f6e9c14102b9dc9c1,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\PERIODONTITIS (1)\PERIODONTITIS\782.jpg,periodontitis,c51479bde2316a654a99c5841d64b10a088391e835727acc58b506c490bb789c,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\PERIODONTITIS (1)\PERIODONTITIS\665.jpg,periodontitis,c5740b048befdd4bcdfe663135919e374840ff808bbf55539876f67a5ae7f0e5,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\PERIODONTITIS (1)\PERIODONTITIS\656.jpg,periodontitis,c80e1eeebd02410fd81ae280118eac4d55b2bcc7aa6a7bd42423f301f5db89a2,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\PERIODONTITIS (1)\PERIODONTITIS\724.jpg,periodontitis,c8c933b6c68dc1cc9a0c63eb2f566aaaf2a6c2758ba7f4474bdb47915b3328a2,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\PERIODONTITIS (1)\PERIODONTITIS\755.jpg,periodontitis,cd10c9c6d0b5a8862d607579e4f77e32a8c3cb189d4fd22cb5a5c2de14013dbe,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\PERIODONTITIS (1)\PERIODONTITIS\731.jpg,periodontitis,cd5fae8230281fcbd7bccefaed794d01fcfcdb29c895c6cf13191a47866da934,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\PERIODONTITIS (1)\PERIODONTITIS\778.jpg,periodontitis,ce6e760382b6b888bbaff0c18788f2809a28d9a23eadb7ce36822a7f4d61d805,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\PERIODONTITIS (1)\PERIODONTITIS\608.JPG,periodontitis,d85249101fc9e6c5885f338044188989e87e012fa3613076662693b885df7f5f,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\PERIODONTITIS (1)\PERIODONTITIS\786.jpg,periodontitis,da396c49ae5aff2d4fa25c96bb5b503e45d7ab618ea10de45b1ba4443a4e9520,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\PERIODONTITIS (1)\PERIODONTITIS\753.jpg,periodontitis,dab89989cf9f89874b91f8ec4d39476c3b6911178f1303cba0f81f6be03e3edc,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\PERIODONTITIS (1)\PERIODONTITIS\690.jpg,periodontitis,dad16c89cc437159ce720eddaf1aad858044abeaac17b11b5a0e2b21da87ef2d,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\PERIODONTITIS (1)\PERIODONTITIS\646.jpg,periodontitis,dbb16900aa9c94259d2946d6074ac1bb82e6f7a706fadc909069a582647570d6,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\PERIODONTITIS (1)\PERIODONTITIS\610.jpg,periodontitis,dc3de71fc97ae1cf887b570b7c09048675ae922207407418b735b843cd113965,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\PERIODONTITIS (1)\PERIODONTITIS\760.jpg,periodontitis,dcbf04b6d5ef5610f515b651e48bd1329f6eaf2c46f5cf1081a6a0672a7183b3,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\PERIODONTITIS (1)\PERIODONTITIS\669.jpg,periodontitis,dde0d255823ec37e596e21d5d8e9661a3714cc6082bf29d436243d02a899b123,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\PERIODONTITIS (1)\PERIODONTITIS\702.jpg,periodontitis,e013db83b86c3d92df46fdf3db00a0a9b87addbe0a4a0496dc057bd148c7b0ff,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\PERIODONTITIS (1)\PERIODONTITIS\674.jpg,periodontitis,e06324648c1fe39d6a1a3a1b548b69c4a6587353062015368ea5d33f0baca0c5,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\PERIODONTITIS (1)\PERIODONTITIS\773.jpg,periodontitis,e0b7839dc192f0f594020c6b85dc35637aa7850811fd834ba5a8c1f2ca3098af,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\PERIODONTITIS (1)\PERIODONTITIS\576.jpg,periodontitis,e30050e4f1abafdf8f355a052811e63aee4252107fcfb64a56aa01ca9a1ee8c9,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\PERIODONTITIS (1)\PERIODONTITIS\727.jpg,periodontitis,e439d17f50bd261a3fe618987a2d0629d074bce5737c4f1bce2f0e32e9b6944d,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\PERIODONTITIS (1)\PERIODONTITIS\652.jpg,periodontitis,e5703b93d0428801404f6974f202ce64bf5547d62d55adc21949ded49a17865e,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\PERIODONTITIS (1)\PERIODONTITIS\633.jpg,periodontitis,e6a866d7d84fee07f29f39c7351b8f80df8db37c204e287d85bdde51de267f10,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\PERIODONTITIS (1)\PERIODONTITIS\747.jpg,periodontitis,ea15475d2ebdc6d3aa1491c4ad42a25a984cf0fe245de5dcfc51906b5efd61ef,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\PERIODONTITIS (1)\PERIODONTITIS\620.jpg,periodontitis,ebef4e208737b3aeb8596a58d085d25824e5c3cad4253cedf1ecac3aecb79014,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\PERIODONTITIS (1)\PERIODONTITIS\708.jpg,periodontitis,ed56e7326c4ab930aefe514037f576e57204318c34ae7c5c5a13715c07909eed,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\PERIODONTITIS (1)\PERIODONTITIS\597.jpg,periodontitis,edbbaa928b71722e8d95ae649ae816bf901a0fd2def3aef892dcef7a895114f6,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\PERIODONTITIS (1)\PERIODONTITIS\629.jpg,periodontitis,ee03032ac4e1f5bd05ec36141b7819039e433bdbe0fb586c38859826e82a97d8,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\PERIODONTITIS (1)\PERIODONTITIS\710.jpg,periodontitis,ee4a840ea6e773b52e7a5c1c3494ee767545410c997fbf9d9ab156c5179e5f98,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\PERIODONTITIS (1)\PERIODONTITIS\706.jpg,periodontitis,f12d823664263799104488d424493365b1067aba71b71435ad78f7d6ac124c66,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\PERIODONTITIS (1)\PERIODONTITIS\605.jpg,periodontitis,f143f7b98b3fdc75914d7faec7097c173e43fbd97ad628b569348e8d820eba3b,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\PERIODONTITIS (1)\PERIODONTITIS\730.jpg,periodontitis,f459d2a65ffdfa4e3432b3ce3da6befc5cac229ec2bf92583b8ce98aaf532e79,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\PERIODONTITIS (1)\PERIODONTITIS\167 - P.JPG,periodontitis,f865eb6c5cc3208d2696a06a1339c1dd0c887129aab8857ce24a9f2ee11f50bb,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\PERIODONTITIS (1)\PERIODONTITIS\771.jpg,periodontitis,f93db0a5b88673bfd9d6205bc89cc25e4454dd7e9ce6537fd124b4953312f7d0,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\PERIODONTITIS (1)\PERIODONTITIS\733.jpg,periodontitis,fb717a797912196bb00ced9774afd7e8461ba7090d6ecbb043e7c7fc6ec70917,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\PERIODONTITIS (1)\PERIODONTITIS\584.jpg,periodontitis,fb7cadeca350954700190d782a96e24dd8c1c655436274622ac8c2f89e9c3111,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\PERIODONTITIS (1)\PERIODONTITIS\694.jpg,periodontitis,fb7ddd7ad0eb2654fbe6ffcb9f076e04d7a1d8a7b52b46709596b70a28484fb7,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\PERIODONTITIS (1)\PERIODONTITIS\729.jpg,periodontitis,ff92fab678fa29ab254511312f242b9efcef321e911f26f4f4dc525cb240ad8c,Training
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\GINGIVITIS\GINGIVITIS\457 - G.JPG,gingivitis,000e05f68f59499534aff0df464045debaad0c56b5703dc0828305790666d417,Validation
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\GINGIVITIS\GINGIVITIS\042 - G.JPG,gingivitis,03ac50b9d9ec523d7101d7d48c0d35694797f6941945cbfbef14d562ed44d525,Validation
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\GINGIVITIS\GINGIVITIS\347 - G.JPG,gingivitis,07fe7b314f3699a6c6d679ab9d0185e10476d415ef6f345ffc54e58316beeb67,Validation
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\GINGIVITIS\GINGIVITIS\474 - G.JPG,gingivitis,08a6962b72e14643103f068f6ac94656b86a2bcd9a818897093faa7009cee3ff,Validation
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\GINGIVITIS\GINGIVITIS\252 - G.JPG,gingivitis,091a2d5d38b7ffefbf8dfc674c65065ea0a65329f1dd87011a66d8b6c7f25b20,Validation
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\GINGIVITIS\GINGIVITIS\298 - G.JPG,gingivitis,0f04af1ae8736ec04b5516d3558d6d8f31ad5b58d46784c7955e62d1a264b694,Validation
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\GINGIVITIS\GINGIVITIS\291 - G.JPG,gingivitis,14de4e395af4488f61c964074b9e07a1f97572eda5a3811c2dc54af8fbb1604c,Validation
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\GINGIVITIS\GINGIVITIS\491 - G.JPG,gingivitis,1a13fc2cfaefc3983be220fc81dab74a4a9d602119b82944f1defa0d911e9406,Validation
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\GINGIVITIS\GINGIVITIS\169 - G.JPG,gingivitis,1b53f7ba041dc4c4412b1168b3ee2a7fe52f63955ef5bb3968b237b1e7c2994c,Validation
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\GINGIVITIS\GINGIVITIS\313 - G.JPG,gingivitis,29274189bb7ed91b51d706b1291e573ae42ff835ac34a38e6371b1147bcb4977,Validation
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\GINGIVITIS\GINGIVITIS\335 - G.JPG,gingivitis,2a45e3d9e2313df423bd623364f562a9088dcb346ba8eb15a0ec06ad68444316,Validation
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\GINGIVITIS\GINGIVITIS\465 - G.JPG,gingivitis,2da62ebad31ed24058b105776c462de98983dd423cab7ffe9aa5b3624368d3e7,Validation
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\GINGIVITIS\GINGIVITIS\358 - G.JPG,gingivitis,32d170f50bbc4a65f54db95fadd1d31ad338348ebfbd0d7425e2e3acbcf2ac43,Validation
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\GINGIVITIS\GINGIVITIS\317 - G.JPG,gingivitis,3447e2459484726b52b7105132b73fd4d0b2831546eeb28afbfcda372185c0cc,Validation
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\GINGIVITIS\GINGIVITIS\270 - G.JPG,gingivitis,3a560d36d7e6770342878c547ac0fb707cf5f068f1aaacbf464faf1aa516a024,Validation
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\GINGIVITIS\GINGIVITIS\471 - G.JPG,gingivitis,463cece635b884ca26d0e224b64544c51d25efa17ec7ecab0c9c5375ea18c6cf,Validation
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\GINGIVITIS\GINGIVITIS\421 - G.JPG,gingivitis,49c77e6fbcb4c67b263de3e73e8261cc0dc05783f85b42a6ffb0c075fbe2567b,Validation
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\GINGIVITIS\GINGIVITIS\558.jpg,gingivitis,4eb3ebb1dbf93bb560bfbbbeeff1f9bd27dec4ec31c0376ae16246919e0a404f,Validation
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\GINGIVITIS\GINGIVITIS\487 - G.JPG,gingivitis,4ed833af4b9c9840024a6512adb6ed9a5db61f32396d3d6768537b1607ca4d42,Validation
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\GINGIVITIS\GINGIVITIS\077 - G.JPG,gingivitis,51b128711c0a6b43d767f948044eb08303a0876ae38eca70f1ca735096686e99,Validation
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\GINGIVITIS\GINGIVITIS\133 - G.JPG,gingivitis,564d702f8ba54662086615730ca433ef0b11bb936cc540af3ed6411a9d292b07,Validation
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\GINGIVITIS\GINGIVITIS\810.jpg,gingivitis,57a7c3b9d64c7f565efd7463beaa7a58dfd4a41c8f85e6775a643aec1fe55881,Validation
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\GINGIVITIS\GINGIVITIS\175 - G.JPG,gingivitis,5e42b8b5814ce3de6aa7b32a40fdafd79db5886655c16753bc2879b6ce8ff6aa,Validation
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\GINGIVITIS\GINGIVITIS\479 - G.JPG,gingivitis,5e694e7817ee05787fffd4056bd0e3aa031459e9ddc69ae53a4c361d21b6d8c1,Validation
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\GINGIVITIS\GINGIVITIS\158 - G.JPG,gingivitis,6435f5adc0dce219bb46e0189ea25b36ea99bef2a4bf0d3e90a2319e7072a077,Validation
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\GINGIVITIS\GINGIVITIS\485 - G.JPG,gingivitis,656839a23ae27d81a76e5d2e6f962c86ae71f9a300888dd75a43af873fd57e90,Validation
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\GINGIVITIS\GINGIVITIS\557.jpg,gingivitis,66a798428a14d25365d50da8b08d111459bb597b52338d1d0821866f3f630376,Validation
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\GINGIVITIS\GINGIVITIS\258 - G.JPG,gingivitis,7cb74d93f9bb8f7bddad91250c017c452e4ce85181f64a3c47be11581e01b769,Validation
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\GINGIVITIS\GINGIVITIS\074 - G.JPG,gingivitis,8116d5c78ca9adbd676d4ecd78158ef95c95a1530662db56f6029ed4ff254413,Validation
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\GINGIVITIS\GINGIVITIS\382 - G.JPG,gingivitis,8442a2f90c4d6ecd4fbc7e207d278b735621b082deaf142c1fc24bf736d37a3c,Validation
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\GINGIVITIS\GINGIVITIS\448 - G.JPG,gingivitis,9271eefa77a149a4b11406a2bd15056926fbe8e34bc7e4cef5b31b5e7b4d0eb7,Validation
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\GINGIVITIS\GINGIVITIS\806.jpg,gingivitis,9322267924472de6bcc72b62ee9af7d83ff6e1b9c7b8f0e14428eb29139a853d,Validation
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\GINGIVITIS\GINGIVITIS\374 - G.JPG,gingivitis,9c4932206d880100bc3963105f00fa9e5bd5bc6960f848a981026f9eca20a8e8,Validation
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\GINGIVITIS\GINGIVITIS\333 - G.JPG,gingivitis,9e0a964b1665a012fc8dadee146ae6ea37aca414520305ddc79ab87763173337,Validation
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\GINGIVITIS\GINGIVITIS\004 - G.JPG,gingivitis,9efb9e2d69d8377d8c7d7ee49bcf828b1f090bd291de5c025486a6b538667f5b,Validation
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\GINGIVITIS\GINGIVITIS\226 - G.JPG,gingivitis,a1e6538a9a43ae7e1b323bf610b7b6842708072620aef80d1fcb18bf43ec23ae,Validation
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\GINGIVITIS\GINGIVITIS\069 - G.JPG,gingivitis,a68064a981ef5bfba526b678e296e6420b371034a8d35f208ad116215ff72c2e,Validation
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\GINGIVITIS\GINGIVITIS\316 - G.JPG,gingivitis,a9bdf745f66cffef48fe21686d0f102b944fc0b8d18dc2f9367aec5b29e375dc,Validation
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\GINGIVITIS\GINGIVITIS\552.jpg,gingivitis,af4180d00cd5b3929bec0af1ae95d035baec32abba03b9a24f24b2da2303c628,Validation
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\GINGIVITIS\GINGIVITIS\450 - G.JPG,gingivitis,b0d19cd03bd943a49bc4b2de3b82bdaf010b2ded8270128af9378d817d9116b0,Validation
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\GINGIVITIS\GINGIVITIS\266 - G.JPG,gingivitis,b791c7fe49957a5e2c84fee3bc0448ce356ebe317597e929a097fff25619006e,Validation
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\GINGIVITIS\GINGIVITIS\544.jpg,gingivitis,ba1f2af5f88b39e17039ef53587e45b803312a978a6540bc1fbda038175acbec,Validation
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\GINGIVITIS\GINGIVITIS\262 - G.JPG,gingivitis,ba2151e8377da09db5ce1c52f6244535365f55933dc0d30bbab85644e37fdb38,Validation
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\GINGIVITIS\GINGIVITIS\546.jpg,gingivitis,c7df71c9bb4c39af46d9b579ac4176cfc5c338eb3f6ad8aed6e7ecf5b0949c66,Validation
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\GINGIVITIS\GINGIVITIS\302 - G.JPG,gingivitis,ca153620a2c28747c06d9ab98cc881641489379f37daa14eaa219c6ab06bc5ef,Validation
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\GINGIVITIS\GINGIVITIS\398 - G.JPG,gingivitis,cd1d125f472ea9046a6fcec34802c316aed223ea542850d2ab019cfd6a27bfbd,Validation
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\GINGIVITIS\GINGIVITIS\385 - G.JPG,gingivitis,d2b0c163254c7b41e1ee8dd4ec2a55689fac39926605dccb50b9424a37415406,Validation
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\GINGIVITIS\GINGIVITIS\279 - G.JPG,gingivitis,d6acdacc89023f9353d41a1f20915be27a8fcdc8b804600843ea97cdc614e7b1,Validation
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\GINGIVITIS\GINGIVITIS\102 - G.JPG,gingivitis,d88b073bcc4229325301d02c1381913bcaa1c8643576648389b8075c08305489,Validation
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\GINGIVITIS\GINGIVITIS\164 - G.JPG,gingivitis,d8e4b642817fc2f11362142992e7e4fc95fb592d120afd877e7015a6ae786169,Validation
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\GINGIVITIS\GINGIVITIS\488 - G.JPG,gingivitis,df70c06abb81e75c1d52c2a991a19d3a2be7fd062198aa114ec49243de0e87da,Validation
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\GINGIVITIS\GINGIVITIS\403 - G.JPG,gingivitis,e6968000285bf8a42408b6ab1bf21e88db6c01a2f7a32b36159970be99f3796d,Validation
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\GINGIVITIS\GINGIVITIS\143 - G.JPG,gingivitis,e87820c177b0873d1664a20621c0c2c623b406f6c172f6811eb5edf2b38a19ad,Validation
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\GINGIVITIS\GINGIVITIS\275 - G.JPG,gingivitis,e93aca88f5015ab2d253becffb0d80cf6084bb9e5c661be78aba6feb06b4ed51,Validation
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\GINGIVITIS\GINGIVITIS\555.jpg,gingivitis,e9771c833149a557ff0e8a7258f6c6b7703176a9cf018759b1d324165fd64d45,Validation
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\GINGIVITIS\GINGIVITIS\468 - G.JPG,gingivitis,edacd3c1b487983871cc64c96aebea7aae1da25009b6b2058c9c6fc21279e165,Validation
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\GINGIVITIS\GINGIVITIS\156 - G.JPG,gingivitis,f220b503cdf0141f08892d6157540257d6ab9a78ab784500c0417f3a75d4930e,Validation
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\GINGIVITIS\GINGIVITIS\199 - G.JPG,gingivitis,f40da6715d023e8128dc7bf0f24c83c9546baed569d983099bfed70fc4f86a3a,Validation
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\GINGIVITIS\GINGIVITIS\026 - G.JPG,gingivitis,f80d9ca8f252c40073d870143a360570153658e5f3d1720046f25022db235064,Validation
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\GINGIVITIS\GINGIVITIS\051 - G.JPG,gingivitis,f844e00be87f84361b629f6b2735c79e3f47a48bfb867566ad1b31bb31c71c0f,Validation
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\GINGIVITIS\GINGIVITIS\282 - G.JPG,gingivitis,fbd638dcb1e5d80f7f74827a95c097b12d51f4e1673476348b6b3ff74183a3b6,Validation
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\SANO\SANO\791.JPG,healthy,048511fec6712b723439ca45fcbce9692bd9561040d847a8af94441eb356f7ce,Validation
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\SANO\SANO\418 - SI.JPG,healthy,1b20c7cb9e4f309211299bbd774caf6060dd3b98ffa1ad6446437bf02e8c6be4,Validation
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\SANO\SANO\525.jpg,healthy,2d267a12b66243090df6b7105f76dc28cc5a2f5cb4b15fe2e3c3978ca5d71916,Validation
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\SANO\SANO\230 - SI.JPG,healthy,31eb16cccd0526e347d30c28bb1d993a457959b1c6ace0141c06bfb3cbe3523b,Validation
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\SANO\SANO\788.JPG,healthy,397e1c1db326b27651b1de966fac7c5ad3f31ec58b7b65c2deb08fff5f7cd17e,Validation
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\SANO\SANO\127 - SI.JPG,healthy,39fa14f31090da80012f9c4c069b0cfdc97270cb2f173b1bb2deeaecc32653e2,Validation
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\SANO\SANO\091 - SI.JPG,healthy,435f4a36b2bcc6d6e77939a9ec9989f98d516dd2ea70e54694b7478460a12ba8,Validation
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\SANO\SANO\152 - SI.JPG,healthy,44ee6dc002fd3ae383555d72e3f2009ba8fb2470b566af3566843151b3bedd42,Validation
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\SANO\SANO\515 - SI.png,healthy,47c4dfed0b44a4c520960f4a12ae795dde3342a6ed41c6753a5762b557965238,Validation
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\SANO\SANO\274 - SI.JPG,healthy,4dee882f0f7fba5ec55520f676de3b096707a6dce87b5febb0fafd2379e405c5,Validation
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\SANO\SANO\519.jpg,healthy,4f822a79b3c4df5bc901310f2304627646a27cb3910df88ebfcb7fd61f9378db,Validation
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\SANO\SANO\147 - SI.JPG,healthy,503993d46999f0acc7a96faef9d640e70de3e881eaa1a50f1798a2218d70f1f8,Validation
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\SANO\SANO\390 - SI.JPG,healthy,5180b089d9802f7be448930ef7537912a119158242e6106748374f035c186982,Validation
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\SANO\SANO\093 - SI.JPG,healthy,56e5211f6e669d2909974111872a839511c22e89a5c024fbe7dea476c070f403,Validation
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\SANO\SANO\326 - SI.JPG,healthy,581e4042f4f87f82b0ffc50f79c5dac0158d55cb491595d02b930b58b88e88f3,Validation
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\SANO\SANO\198 - SI.JPG,healthy,5f1bef44e0fb463a8d7005ae50236891c370ca4f84dfc59c84e507cc6a4e6a79,Validation
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\SANO\SANO\509 - SI.jpg,healthy,634e0dc2e2071c8e321aa04ecd0ad0377ed4a3bea47622c76ecdcad09c7f6da4,Validation
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\SANO\SANO\416 - SI.JPG,healthy,6a19b1f8053c0a07e94aafd8f2ded4b040ba04b07a3c635bbab95adb4a9a8b51,Validation
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\SANO\SANO\055 - SI.JPG,healthy,7e29f2ca054c788edd00e4d1b2d7bfc1338735ada931f84aa323e11c7a479a62,Validation
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\SANO\SANO\172 - SI.JPG,healthy,7eecf142f2b22f65dfbd2b6cc16d6f2b04ed46b280d8089bff5c1f639a4aaaf3,Validation
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\SANO\SANO\040 - SI.JPG,healthy,82027e76f4143b11e463ffed4bac5b35dfb50f2e5580f1eac7a84cac3b0dc45b,Validation
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\SANO\SANO\499 - SI.JPG,healthy,8a29f2e2f17d15fa0f408837cc4aa96382b6b3cb4bb9b80076b8cafb1723a20b,Validation
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\SANO\SANO\331 - SI.JPG,healthy,a30a5aebca549d10f5ded842ccf1957e9e07746f57de9ef8b94ff07d496aece7,Validation
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\SANO\SANO\524.png,healthy,a3c5bebbb15f5ae7839492f38231c11068d21f9afff41d7f36b1a4d7f49afe74,Validation
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\SANO\SANO\508 SI.jpg,healthy,aafc6347e29be632a82a9016e8999d349d0be9c224253a11b83c573ce6bb6c18,Validation
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\SANO\SANO\218 - SI.JPG,healthy,ac02d6c964e5e597543d0a3f0cc64548b177a4f9ca97b2c819471b870cfe4e05,Validation
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\SANO\SANO\442 - SI.JPG,healthy,b2b505214affe4409346f9923f0a7cfdfb3d410c112a876b95030d46671894a3,Validation
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\SANO\SANO\320 - SI.JPG,healthy,b87aa343ef46bb48423dfcf42892b369da893dcecf5a4e0209e9fc28fe6b2b14,Validation
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\SANO\SANO\443 - SI.JPG,healthy,bb7ba49880a692df35552651cd7adffd29b1647bc237e1147df166c081059c5d,Validation
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\SANO\SANO\084 - SI.JPG,healthy,c315a48ab613a5882602eecdae9ac9e299b3c4b26bf0722c6fbc57e9e829c31d,Validation
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\SANO\SANO\114 - SI.JPG,healthy,c73371aeff376a0a9554c8a78b0d8d62175853e3aba2af97e22462ea1a53d511,Validation
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\SANO\SANO\797.JPG,healthy,cda38e8abe88764174760a7dd831d99ffb79b7bf43f88eed36bdb038b09fc653,Validation
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\SANO\SANO\323 - SI.JPG,healthy,cdd3b0e81048dc0dc40fcc2b8c8a460ca42a61b4f53c561b5bfd87c2f49940cd,Validation
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\SANO\SANO\351 - SI.JPG,healthy,cea235d96d1bd09cdfeb2704c79472a767c51550a03ce44724ac66c92da69f8a,Validation
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\SANO\SANO\792.JPG,healthy,d9bd05d73891bb1ef4f79459f7f877a1ffbb559cbdf858ef417082cb3ad0a814,Validation
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\SANO\SANO\245 - SI.JPG,healthy,e3de60a69d69d005dbae6ba217b36142b4971bf33220922da4daf9b6ebad3d9c,Validation
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\SANO\SANO\087 - SI.JPG,healthy,e757ab919c99a6af71906e477d8d8faad8a6dde35f39b1b14d8380b6433c6458,Validation
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\SANO\SANO\195 - SI.JPG,healthy,ebb47175d3db1f5bd11032b5ce2f2a31eea7e9ec3b1db546e33eb8a90ad46817,Validation
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\SANO\SANO\181 - SI.JPG,healthy,ef51bc437108ecf1a810c855921b92ae20b42f2b26e2b16305532ee8cd4053cc,Validation
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\SANO\SANO\523.jpg,healthy,f3e33848aa7ac839494e7fd9a319cb59f387c8560c8fcc8101a1858c262701db,Validation
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\PERIODONTITIS (1)\PERIODONTITIS\757.jpg,periodontitis,03e551101020fd18c6da4929bbfdb1718ec4a8629e90da8acf23022b98f19cba,Validation
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\PERIODONTITIS (1)\PERIODONTITIS\780.jpg,periodontitis,137acc6c81d9c98e34f471c7e87194a1640aa54042e82f1b18cc2a03ec0ebf4b,Validation
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\PERIODONTITIS (1)\PERIODONTITIS\643.jpg,periodontitis,1a2289df46f7436a0ed5ed2f001fa071684689e9b3fedf1e6ce81429705d2424,Validation
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\PERIODONTITIS (1)\PERIODONTITIS\765.jpg,periodontitis,2305ca599cbde96a1f698689a787b22d0893bf9e21fcb5a812d30010e1a3797b,Validation
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\PERIODONTITIS (1)\PERIODONTITIS\763.jpg,periodontitis,2aa6da2ae935cc20b8e3ed3435e49752b5363d490a5c22a7614f101eeeb5e696,Validation
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\PERIODONTITIS (1)\PERIODONTITIS\678.jpg,periodontitis,3fb48fb47953c4d0b9b97e6cfc1b28533c738db8fd9d0e224b27a03ca7be1f3b,Validation
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\PERIODONTITIS (1)\PERIODONTITIS\720.jpg,periodontitis,40850f07b0208deb10b35db2dc9ec22990f2eac944412aa46bfc4547f0a54d90,Validation
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\PERIODONTITIS (1)\PERIODONTITIS\567.jpg,periodontitis,4226be3858c804c40015081666039628b5aa69ae860070c24a7305bf2edb61b3,Validation
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\PERIODONTITIS (1)\PERIODONTITIS\759.jpg,periodontitis,4b3f58fa3679daec1127872182189ec71582f45f56c3149e61d78b22db90ca29,Validation
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\PERIODONTITIS (1)\PERIODONTITIS\630.jpg,periodontitis,4f31eec100d12ff7dbbdc595849029e0db8e6afb1f0252ed2033f138a185b4b3,Validation
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\PERIODONTITIS (1)\PERIODONTITIS\709.jpg,periodontitis,5c5d38c02a080005cf6c7f41c4682d6865cb92ba54f267e5c67c0246a86b54f5,Validation
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\PERIODONTITIS (1)\PERIODONTITIS\623.jpg,periodontitis,5d99b0110a4330c850ef515742fd140a9cd4a8fe9d9caf7e2eec8ec6f4219f02,Validation
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\PERIODONTITIS (1)\PERIODONTITIS\761.jpg,periodontitis,5e77b1e58869c830a35cce8bde81cc5306305d397bcaaa79c0d30476f75649f3,Validation
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\PERIODONTITIS (1)\PERIODONTITIS\618.jpg,periodontitis,65b432dff0c5186a0dcddfe2725a38f6cd45101985d839cf4d4c77def2ab4d1a,Validation
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\PERIODONTITIS (1)\PERIODONTITIS\742.jpg,periodontitis,6eaad39dc0a751244ca590e0966d25387dec421e22c5b1e4fa9a18c4c7aa5852,Validation
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\PERIODONTITIS (1)\PERIODONTITIS\632.jpg,periodontitis,88000f0f82b17474843d220a9891a4b7bc5d08824c6185cc6779b9a57be40077,Validation
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\PERIODONTITIS (1)\PERIODONTITIS\568.jpg,periodontitis,9632849ef9be3278bde0810c9e27da67bb2825646068d47fd7ca3d52f8396597,Validation
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\PERIODONTITIS (1)\PERIODONTITIS\699.jpg,periodontitis,a43267db5f886acc48ee96a158ca36d3334b747392578b0539b91a64f361d4c4,Validation
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\PERIODONTITIS (1)\PERIODONTITIS\777.jpg,periodontitis,a4e966ea97431ce0073e1235361d1f30886219762c10f05993116f03c236f762,Validation
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\PERIODONTITIS (1)\PERIODONTITIS\599.jpg,periodontitis,b0abf0d07a0751ce9a63e252d9b2df364011aff76733d5cf334f15b901aed788,Validation
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\PERIODONTITIS (1)\PERIODONTITIS\654.jpg,periodontitis,b14b02b4ae04d27404b1ba5e8e449cd4d4175986ffea0032c6936693527d58a7,Validation
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\PERIODONTITIS (1)\PERIODONTITIS\688.jpg,periodontitis,b2065e6cabd4fa180d1e10a1d457949d97267ce3181bc5c74ae88ab9f483a2c1,Validation
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\PERIODONTITIS (1)\PERIODONTITIS\696.jpg,periodontitis,b49309651a6448d42d44fb6eb6f075d2537f86831ff483503d3fe6e9b87770bb,Validation
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\PERIODONTITIS (1)\PERIODONTITIS\774.jpg,periodontitis,c21fc7a88076c4ef6b28e6554ab6cc5ab9a5c6926678e0677d0188bb204579ce,Validation
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\PERIODONTITIS (1)\PERIODONTITIS\571.jpg,periodontitis,c85c2029f8bdf4481c8144ad52944fe7d494ccb466ea3786db44cef6ec17a73f,Validation
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\PERIODONTITIS (1)\PERIODONTITIS\770.jpg,periodontitis,cf82436dbfd52352d16ff11ed4e437aebcf4905746ccc264ea494294f99d8be3,Validation
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\PERIODONTITIS (1)\PERIODONTITIS\683.jpg,periodontitis,d1a124f02007422b53d5b7eed0a073c7d3befabe0afa113aa23d59d57be5659a,Validation
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\PERIODONTITIS (1)\PERIODONTITIS\775.jpg,periodontitis,d27904f3f154a8b7a46d9cf3e8ced0b0f72e84a250691d2218ddccc325ac0af6,Validation
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\PERIODONTITIS (1)\PERIODONTITIS\668.jpg,periodontitis,d321f5abee06b0a2a789a85b14d1144b1c9b6c3e2ddc46d2dfc7e6a0d369b9ea,Validation
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\PERIODONTITIS (1)\PERIODONTITIS\687.jpg,periodontitis,d54c2f70f2c4e115e3523250c4ee5a5f361433868906b8d13965a8a7e87c2954,Validation
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\PERIODONTITIS (1)\PERIODONTITIS\728.jpg,periodontitis,d992fd264e2d111ca6bfabb54b31ccd528059ffcc02be9713f13e051f3baf94a,Validation
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\PERIODONTITIS (1)\PERIODONTITIS\762.jpg,periodontitis,e4bd44293244b493e0e0edec04677bd77f180151f6425cc2faae962efc412faa,Validation
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\PERIODONTITIS (1)\PERIODONTITIS\718.jpg,periodontitis,ec3222f517ef19488fd18c8c0f6ff7c130949e480aef57e08c7c3a20d17fd977,Validation
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\PERIODONTITIS (1)\PERIODONTITIS\628.jpg,periodontitis,edd50f124d58c6c31108c28e8e91fb62afd5153113beca448f598f4f476e3084,Validation
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\PERIODONTITIS (1)\PERIODONTITIS\626.jpg,periodontitis,f130738a92f06a5964bed438613cda78d6da65104ad441f61f97a9bfe95f16f7,Validation
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\PERIODONTITIS (1)\PERIODONTITIS\666.jpg,periodontitis,f198a9405aeb0a2e9eaddf358e1f7aa99b7ef3437dbcfeb48e2072d742e0fe64,Validation
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\PERIODONTITIS (1)\PERIODONTITIS\572.jpg,periodontitis,faafd172ce96067b996551d5eb90bdfa72d357fae51778d0f4ed8e8b2b7ecf68,Validation
+C:\Users\ADMIN\Downloads\periodontal-annotation-review\MIO Dataset\PERIODONTITIS (1)\PERIODONTITIS\616.jpg,periodontitis,fc7efd3a9363f08305ea6e582f42c8860b8c3b4301f05ac1703d8dfdfca7c217,Validation

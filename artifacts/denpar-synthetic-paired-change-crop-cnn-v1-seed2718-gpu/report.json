@@ -1,0 +1,235 @@
+{
+  "model_version": "denpar-synthetic-paired-change-siamese-cnn-v1",
+  "model_status": "SYNTHETIC_DEMONSTRATION_ONLY",
+  "created_utc": "2026-12-05T13:34:12.140081+00:00",
+  "source_dataset_status": "SYNTHETIC_PSEUDO_LONGITUDINAL_NOT_CLINICALLY_VALIDATED",
+  "source_pairs_csv_sha256": "46f3c5fa33fb0b30e1c68cd7e05de6bc0d9de6f25118f70255c15ed5f7a96b42",
+  "task": "paired image regression of generated bone-level drop",
+  "input": "baseline image + synthetic follow-up image; not a baseline-only forecast",
+  "target": "simulated abs_delta_px",
+  "architecture": "three-channel paired-change CNN (baseline, follow-up, signed difference)",
+  "configuration": {
+    "max_epochs": 50,
+    "early_stopping_patience": 10,
+    "epochs_completed": 32,
+    "batch_size": 128,
+    "size": 64,
+    "focused_change_crop": true,
+    "crop_size": 32,
+    "seed": 2718,
+    "learning_rate": 0.001,
+    "device": "cuda"
+  },
+  "partitioning": {
+    "training_pairs": 636,
+    "validation_pairs": 157,
+    "testing_pairs_untouched": 202,
+    "grouping_key": "baseline_id"
+  },
+  "selection": {
+    "best_validation_epoch": 22,
+    "selected_validation_metrics": {
+      "mae_pixels": 21.1261,
+      "rmse_pixels": 26.6778
+    },
+    "ridge_baseline_mae_pixels": 27.4628,
+    "precommitted_improvement_threshold": "at least 10 percent (MAE <= 24.7165 pixels)",
+    "threshold_met": true,
+    "decision": "CANDIDATE_FOR_SYNTHETIC_FOLLOWUP"
+  },
+  "epoch_history": [
+    {
+      "epoch": 1,
+      "train_smooth_l1": 0.390212,
+      "mae_pixels": 29.8041,
+      "rmse_pixels": 38.6663
+    },
+    {
+      "epoch": 2,
+      "train_smooth_l1": 0.347703,
+      "mae_pixels": 29.8425,
+      "rmse_pixels": 38.8781
+    },
+    {
+      "epoch": 3,
+      "train_smooth_l1": 0.323884,
+      "mae_pixels": 29.7267,
+      "rmse_pixels": 38.5935
+    },
+    {
+      "epoch": 4,
+      "train_smooth_l1": 0.301191,
+      "mae_pixels": 28.9587,
+      "rmse_pixels": 37.1173
+    },
+    {
+      "epoch": 5,
+      "train_smooth_l1": 0.271006,
+      "mae_pixels": 28.2626,
+      "rmse_pixels": 34.4681
+    },
+    {
+      "epoch": 6,
+      "train_smooth_l1": 0.234861,
+      "mae_pixels": 29.987,
+      "rmse_pixels": 35.8308
+    },
+    {
+      "epoch": 7,
+      "train_smooth_l1": 0.230848,
+      "mae_pixels": 28.6217,
+      "rmse_pixels": 34.3366
+    },
+    {
+      "epoch": 8,
+      "train_smooth_l1": 0.205982,
+      "mae_pixels": 29.9145,
+      "rmse_pixels": 35.9713
+    },
+    {
+      "epoch": 9,
+      "train_smooth_l1": 0.194687,
+      "mae_pixels": 24.1006,
+      "rmse_pixels": 31.2296
+    },
+    {
+      "epoch": 10,
+      "train_smooth_l1": 0.158169,
+      "mae_pixels": 24.483,
+      "rmse_pixels": 29.4862
+    },
+    {
+      "epoch": 11,
+      "train_smooth_l1": 0.135195,
+      "mae_pixels": 22.45,
+      "rmse_pixels": 28.0733
+    },
+    {
+      "epoch": 12,
+      "train_smooth_l1": 0.11337,
+      "mae_pixels": 22.0936,
+      "rmse_pixels": 27.9624
+    },
+    {
+      "epoch": 13,
+      "train_smooth_l1": 0.088343,
+      "mae_pixels": 21.1892,
+      "rmse_pixels": 26.1781
+    },
+    {
+      "epoch": 14,
+      "train_smooth_l1": 0.071037,
+      "mae_pixels": 29.2192,
+      "rmse_pixels": 36.8239
+    },
+    {
+      "epoch": 15,
+      "train_smooth_l1": 0.066965,
+      "mae_pixels": 21.9918,
+      "rmse_pixels": 28.4192
+    },
+    {
+      "epoch": 16,
+      "train_smooth_l1": 0.071995,
+      "mae_pixels": 24.4622,
+      "rmse_pixels": 30.5722
+    },
+    {
+      "epoch": 17,
+      "train_smooth_l1": 0.06439,
+      "mae_pixels": 30.8984,
+      "rmse_pixels": 38.2008
+    },
+    {
+      "epoch": 18,
+      "train_smooth_l1": 0.054032,
+      "mae_pixels": 23.5303,
+      "rmse_pixels": 30.4311
+    },
+    {
+      "epoch": 19,
+      "train_smooth_l1": 0.050182,
+      "mae_pixels": 25.8129,
+      "rmse_pixels": 32.6299
+    },
+    {
+      "epoch": 20,
+      "train_smooth_l1": 0.039011,
+      "mae_pixels": 22.0774,
+      "rmse_pixels": 28.4668
+    },
+    {
+      "epoch": 21,
+      "train_smooth_l1": 0.032265,
+      "mae_pixels": 24.2603,
+      "rmse_pixels": 30.6986
+    },
+    {
+      "epoch": 22,
+      "train_smooth_l1": 0.037364,
+      "mae_pixels": 21.1261,
+      "rmse_pixels": 26.6778
+    },
+    {
+      "epoch": 23,
+      "train_smooth_l1": 0.037727,
+      "mae_pixels": 21.9567,
+      "rmse_pixels": 27.4897
+    },
+    {
+      "epoch": 24,
+      "train_smooth_l1": 0.026161,
+      "mae_pixels": 24.2431,
+      "rmse_pixels": 30.2515
+    },
+    {
+      "epoch": 25,
+      "train_smooth_l1": 0.025609,
+      "mae_pixels": 21.2792,
+      "rmse_pixels": 27.0127
+    },
+    {
+      "epoch": 26,
+      "train_smooth_l1": 0.020295,
+      "mae_pixels": 21.5492,
+      "rmse_pixels": 27.6487
+    },
+    {
+      "epoch": 27,
+      "train_smooth_l1": 0.020342,
+      "mae_pixels": 23.6166,
+      "rmse_pixels": 30.1331
+    },
+    {
+      "epoch": 28,
+      "train_smooth_l1": 0.027182,
+      "mae_pixels": 22.8105,
+      "rmse_pixels": 28.4202
+    },
+    {
+      "epoch": 29,
+      "train_smooth_l1": 0.023663,
+      "mae_pixels": 23.3172,
+      "rmse_pixels": 29.5611
+    },
+    {
+      "epoch": 30,
+      "train_smooth_l1": 0.018652,
+      "mae_pixels": 24.0008,
+      "rmse_pixels": 29.5328
+    },
+    {
+      "epoch": 31,
+      "train_smooth_l1": 0.017021,
+      "mae_pixels": 21.2309,
+      "rmse_pixels": 26.6491
+    },
+    {
+      "epoch": 32,
+      "train_smooth_l1": 0.01057,
+      "mae_pixels": 22.0549,
+      "rmse_pixels": 27.5682
+    }
+  ],
+  "interpretation": "This measures only recovery of procedural synthetic edits. It is not clinical progression, prognosis, treatment response, diagnosis, or validation."
+}

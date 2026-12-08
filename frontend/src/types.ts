@@ -145,6 +145,42 @@ export interface GingivitisGradcamResponse {
   bbox?: [number,number,number,number];
 }
 
+export interface MioPreviewResponse {
+  image_id: string;
+  task: 'mio_three_class_whole_image_research_screen';
+  model_status: 'available' | 'unavailable'; model_version: string; model_error?: string;
+  labels: string[];
+  prediction?: {label: 'gingivitis'|'periodontitis'|'healthy'; confidence: number; probabilities: Record<string, number>};
+  limitations: string[];
+}
+
+export interface MioGradcamResponse {
+  image_id: string;
+  status: 'available' | 'unavailable';
+  model_version: string;
+  reason?: string;
+  scope: string;
+  target_label?: 'gingivitis'|'periodontitis'|'healthy';
+  confidence?: number;
+  overlay_url?: string;
+}
+
+export interface GingivitisEducationScenariosResponse {
+  status: 'available';
+  scope: string;
+  lower_inflammation_reference: { image_data_url: string; pair_id: string; baseline_id: string; source: string; headline: string; text: string };
+  worsening_illustration: { image_data_url: string; pair_id: string; baseline_id: string; source: string; headline: string; text: string };
+  disclaimer: string;
+}
+
+export interface GingivitisSyntheticScenarioResponse {
+  status: 'SYNTHETIC_EDUCATION_ONLY';
+  scenario: 'lower_inflammation_reference' | 'worsening_inflammation';
+  image_data_url: string;
+  disclaimer: string;
+  source_provenance: string;
+}
+
 export type LandmarkKey = 'cej' | 'bone' | 'apex';
 
 export type ToothStatus = 'confirmed' | 'corrected' | 'annotated_from_scratch';

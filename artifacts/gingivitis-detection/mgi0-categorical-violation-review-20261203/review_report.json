@@ -1,0 +1,15 @@
+{
+  "status": "completed",
+  "evaluation_split": "Validation",
+  "test_split_used": false,
+  "source_labels_modified": false,
+  "derived_review_images": 19,
+  "selection": "annotated MGI0 matched at IoU >= 0.5 and categorical decoder predicted MGI2 or higher",
+  "detector_threshold": 0.8,
+  "minimum_iou": 0.5,
+  "manifest_sha256": "eca26af6d4857a13cb7fa22ea09cbab0aae72be57f58419b6a14ce1eb2d5f0e8",
+  "notes": [
+    "Green box is annotated MGI0; red box is the matched detector proposal.",
+    "Derived images are for expert review, not new clinical labels."
+  ]
+}
