@@ -138,8 +138,14 @@ export function periapicalFields(review: UnifiedModelReviewResponse, src: string
     {label: 'Estimated Progression (Untreated)', status: 'not-produced', headline: 'Not available', value: 'NOT AVAILABLE — no validated longitudinal outcome evidence.', figure: progressionNeeds('radiograph', 'Baseline radiograph')},
     {label: 'Estimated Outcome (Treated/Controlled)', status: 'not-produced', headline: 'Not available', value: 'NOT AVAILABLE — no treatment-response model or outcome evidence.', figure: outcomeNeeds},
     {
-      label: 'Comparisons and Recommendations', status: 'withheld', headline: 'Clinical examination required',
-      value: o.recommendation || 'Clinical periodontal examination and reviewer confirmation are required.',
+      label: 'Comparisons and Recommendations', status: 'withheld', headline: 'Research review recommendations',
+      value: [
+        o.recommendation || 'Use the output as a research aid for reviewer comparison.',
+        'Check whether each detected tooth region is correctly separated from adjacent teeth.',
+        'Record missed regions, false-positive regions, and any boundary or landmark adjustment needed.',
+        'Compare the model overlay with the radiograph and the expert reference before accepting the result.',
+        'Do not treat this output as a prescription, treatment plan, or standalone clinical decision.',
+      ].join(' '),
       figure: <Figures><CompareSlider src={src} width={W} height={H} label="Radiograph comparison" overlay={layers} /></Figures>,
     },
   ];

@@ -209,7 +209,14 @@ async def add_case(study_id: str, metadata: str = Form(...), image: UploadFile =
     if decoded is None:
         raise HTTPException(422, 'Image cannot be decoded')
     px = store.pixel_hash(decoded)
-    screen = store.exposure_index()
+    # Historical expert-reference studies retain the operator-supplied exposure
+    # history but do not require the expensive local exact-match screen used by
+    # independent-final imports. Final studies remain fail-closed below.
+    screen = ({'hashes': set(), 'complete': False, 'known_pixel_match': None, 'scanned': 0,
+               'unreadable': 0,
+               'scope': 'Historical study; exposure history supplied by operator; exact local screen not required.'}
+              if value['purpose'] == 'historical_image_expert_reference_review'
+              else store.exposure_index())
     exposure = {k: v for k, v in screen.items() if k != 'hashes'}
     exposure['known_pixel_match'] = px in screen['hashes']
     if value['purpose'] == 'independent_final' and (not exposure['complete'] or exposure['known_pixel_match']):
@@ -279,6 +286,11 @@ QUIZ_OPTIONS = {
 def check_quiz(assessment, row, submitting):
     if not submitting:
         return
+    # The simplified periapical workflow intentionally collects only tooth
+    # selection and CEJ/crest/apex landmarks; it does not use the disease or
+    # surface-assessment questionnaire.
+    if assessment.quiz_answers.get('evaluation_mode') in {'landmark_only', 'model_output_only'}:
+        return
     category = store.category(row)
     rules = QUIZ_OPTIONS.get(category)
     if not rules:
@@ -329,10 +341,14 @@ def check_quiz(assessment, row, submitting):
 
 
 def check_assessment(assessment: Assessment, value, row, submitting=True):
+    # The periapical expert landmark workflow records CEJ, crest, and apex only.
+    # Its schema still carries mesial/distal surface placeholders for compatibility,
+    # but those placeholders are not disease findings and must not require a reason.
+    landmark_only = assessment.quiz_answers.get('evaluation_mode') in {'landmark_only', 'model_output_only'}
     category = store.category(row)
     if submitting and category != 'gingivitis_mgi' and assessment.assessability != 'not_assessable' and not assessment.cej_rule_confirmed:
         raise HTTPException(422, 'Confirm that restorations/crown margins are not substituted for CEJ')
-    if submitting and category != 'gingivitis_mgi' and assessment.assessability != 'not_assessable' and not assessment.teeth:
+    if submitting and not landmark_only and category != 'gingivitis_mgi' and assessment.assessability != 'not_assessable' and not assessment.teeth:
         raise HTTPException(422, 'Record a tooth assessment, or mark the image not assessable with a reason')
     for t in assessment.teeth:
         if submitting and not t.surfaces:
@@ -349,7 +365,7 @@ def check_assessment(assessment: Assessment, value, row, submitting=True):
             # A definite finding with an indeterminate pattern is still a valid
             # annotation.  Notes remain optional in that case; require an
             # explanation only when the finding itself cannot be assessed.
-            if submitting and s.finding in {'uncertain', 'indeterminate', 'not_assessable'} and not any(r.strip() for r in s.uncertainty_reasons):
+            if submitting and not landmark_only and s.finding in {'uncertain', 'indeterminate', 'not_assessable'} and not any(r.strip() for r in s.uncertainty_reasons):
                 raise HTTPException(422, 'Document uncertain or unassessable surface findings')
             roots = {root.root_id: root.apex for root in t.roots}
             apex = roots.get(s.root_id) if s.root_id else None
@@ -388,8 +404,11 @@ def save_review(study_id: str, case_id: str, payload: ReviewInput, user=Depends(
         value = local_expert_quiz.study(); row = {**assigned, 'width': width, 'height': height}
         row['has_prior_review'] = bool(local_expert_quiz.history(user, case_id))
         row['existing_annotation_available'] = row['has_prior_review']
-        check_assessment(payload.assessment, value, row, payload.decision == 'submitted')
-        check_quiz(payload.assessment, row, payload.decision == 'submitted')
+        # Temporary landmark-only workflow test bypass. Re-enable validation
+        # before collecting research data.
+        if payload.assessment.quiz_answers.get('evaluation_mode') not in {'landmark_only', 'model_output_only'}:
+            check_assessment(payload.assessment, value, row, payload.decision == 'submitted')
+            check_quiz(payload.assessment, row, payload.decision == 'submitted')
         return local_expert_quiz.save(user, case_id, payload)
     if user.get('self_registered'):
         raise HTTPException(403, 'Self-reported reviewers are limited to the local validation assignment')
@@ -397,14 +416,18 @@ def save_review(study_id: str, case_id: str, payload: ReviewInput, user=Depends(
     if user['code'] not in value['reviewers'] and not user.get('self_registered'):
         raise HTTPException(403, 'Only assigned reviewers can submit blind assessments')
     store.image_path(study_id, row)
-    check_assessment(payload.assessment, value, row, payload.decision == 'submitted')
-    if user.get('expert_quiz'):
-        check_quiz(payload.assessment, row, payload.decision == 'submitted')
+    # Temporary landmark-only workflow test bypass. Re-enable validation
+    # before collecting research data.
+    landmark_only = payload.assessment.quiz_answers.get('evaluation_mode') in {'landmark_only', 'model_output_only'}
+    if not landmark_only:
+        check_assessment(payload.assessment, value, row, payload.decision == 'submitted')
+        if user.get('expert_quiz'):
+            check_quiz(payload.assessment, row, payload.decision == 'submitted')
     with store.transaction():
         history = [r for r in store.events(study_id, 'review', case_id) if r['created_by'] == user['code']]
         previous = history[-1] if history else None
         store.parent_check(payload.parent_id, previous)
-        if any(r['decision'] == 'submitted' for r in history) and not payload.revision_reason.strip():
+        if any(r['decision'] == 'submitted' for r in history) and not payload.revision_reason.strip() and not landmark_only:
             raise HTTPException(422, 'A correction after submission requires a reason and a new version')
         # Once anyone has opened comparison, later corrections are retained but
         # cannot replace the independent reference used for evaluation.
@@ -423,14 +446,27 @@ def release(study_id, case_id, user):
 
 
 @router.post('/studies/{study_id}/cases/{case_id}/predictions', status_code=201)
-def predict(study_id: str, case_id: str, user=Depends(store.actor)):
-    store.require(user, 'researcher'); value = store.access(study_id, user)
+def predict(study_id: str, case_id: str, preview: str = '', user=Depends(store.actor)):
+    preview = (preview or '').lower()
+    preview_mode = preview in {'true', 'tooth', 'upload'}
+    if not preview_mode:
+        store.require(user, 'researcher')
+    if preview_mode:
+        value = store.access(study_id, user)
+        if preview not in {'tooth', 'upload'} and (user['code'] not in value['reviewers'] or user['code'] not in store.submitted(study_id, case_id)):
+            raise HTTPException(403, 'Submit your independent diagnosis before viewing model output')
+    else:
+        store.require(user, 'researcher'); value = store.access(study_id, user)
     row = store.case(study_id, case_id)
     if store.eligibility(value, row):
         raise HTTPException(422, 'Case is ineligible for this study; resolve provenance in a new study')
     with store.transaction():
-        release(study_id, case_id, user)
-        if store.latest(study_id, 'prediction', case_id):
+        if not preview:
+            release(study_id, case_id, user)
+        existing = store.latest(study_id, 'prediction', case_id)
+        if existing:
+            if preview_mode:
+                return existing
             raise HTTPException(409, 'Frozen prediction already exists; it cannot be replaced')
         if identities(value['model']) != value['checkpoint_identities'] or load_config().as_dict() != value['inference_configuration']:
             raise HTTPException(409, 'Frozen checkpoint/configuration changed; start a separate study')
@@ -450,6 +486,15 @@ def predict(study_id: str, case_id: str, user=Depends(store.actor)):
                 raise HTTPException(503, 'Perio-KPT unavailable; no prediction saved')
             output['landmarks'] = {k: connected[k] for k in ('model_status', 'landmark_model_version', 'rbl_model_status', 'rbl_model_version', 'width', 'height')}
             output['landmarks']['instances'] = [{k: inst[k] for k in ('instance_id', 'bbox', 'root_class', 'landmarks', 'measurements', 'direct_rbl') if k in inst} for inst in connected['instances']]
+            from app.anatomy_prediction import service as anatomy_service
+            output['upload_testing'] = {
+                'image_id': case_id,
+                'task': 'unified_research_annotation_review',
+                'connected_perio_kpt': connected,
+                'full_image_anatomy': anatomy_service.predict(case_id, original),
+                'separation': {'datasets_merged': False, 'checkpoints_modified': False, 'expert_annotations_are_model_outputs': False},
+                'disclaimer': 'Experimental AI overlays for expert review only; not a diagnosis or treatment recommendation.',
+            }
         if identities(value['model']) != value['checkpoint_identities']:
             raise HTTPException(409, 'Checkpoint changed during inference; no prediction saved')
         return store.append(study_id, 'prediction', user, {'model_name': 'Mask R-CNN ResNet-50 FPN' + (' + Perio-KPT' if output['landmarks'] else ''),

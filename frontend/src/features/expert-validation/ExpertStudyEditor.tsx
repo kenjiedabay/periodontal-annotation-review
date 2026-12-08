@@ -6,9 +6,9 @@ import { blankMark, blankTooth, type Assessment, type Landmark, type ModelInstan
  */
 
 type Target = { tooth: number; side?: number; root?: number; kind: 'cej' | 'crest' | 'apex' | 'polygon' };
-type Props = { dataset?: string; image: string; width: number; height: number; value: Assessment; onChange?: (value: Assessment) => void; severity: string[]; model?: ModelInstance[]; label?: string; hasPriorReview?: boolean };
+type Props = { dataset?: string; image: string; width: number; height: number; value: Assessment; onChange?: (value: Assessment) => void; severity: string[]; model?: ModelInstance[]; label?: string; hasPriorReview?: boolean; selectionPoint?: Point | null };
 
-export function Radiograph({ image, width, height, value, model, onPoint, zoom = 1, label = 'Expert annotations' }: Props & { onPoint?: (p: Point) => void; zoom?: number }) {
+export function Radiograph({ image, width, height, value, model, onPoint, zoom = 1, label = 'Expert annotations', selectionPoint }: Props & { onPoint?: (p: Point) => void; zoom?: number; selectionPoint?: Point | null }) {
   return <div className="ev-radiograph"><svg aria-label={label} viewBox={`0 0 ${width} ${height}`} style={{ width: `${zoom * 100}%`, minWidth: '100%' }} onClick={event => {
     if (!onPoint) return;
     const transform = event.currentTarget.getScreenCTM();
@@ -17,10 +17,11 @@ export function Radiograph({ image, width, height, value, model, onPoint, zoom =
     onPoint([Math.max(0, Math.min(width - 1, p.x)), Math.max(0, Math.min(height - 1, p.y))]);
   }}>
     <image href={image} width={width} height={height} />
-    {!model && value.teeth.map(tooth => <g key={tooth.tooth_key}>
+    {selectionPoint && <><circle cx={selectionPoint[0]} cy={selectionPoint[1]} r={width / 90} fill="#36dcc5" stroke="#111" strokeWidth={width / 500} /><text x={selectionPoint[0] + width / 80} y={selectionPoint[1]} fontSize={width / 55} fill="#36dcc5" stroke="#111" strokeWidth={width / 1000} paintOrder="stroke">Selected tooth</text></>}
+    {value.teeth.map(tooth => <g key={tooth.tooth_key}>
       {tooth.mask_polygon.length > 0 && <polygon points={tooth.mask_polygon.map(p => p.join(',')).join(' ')} fill="#36dcc522" stroke="#36dcc5" strokeWidth={width / 500} />}
       {[...tooth.roots.map(r => ({ mark: r.apex, label: `${tooth.fdi || '?'} ${r.root_id}` })), ...tooth.surfaces.flatMap(s => [{ mark: s.cej, label: `${tooth.fdi || '?'} ${s.surface} CEJ` }, { mark: s.crest, label: `${tooth.fdi || '?'} ${s.surface} crest` }])].map(({ mark, label: text }, i) => mark.point && mark.state === 'visible' && <g key={i}>
-        <circle cx={mark.point[0]} cy={mark.point[1]} r={width / 150} fill="#ffdd69" stroke="#15151a" strokeWidth={width / 600} />
+        <circle cx={mark.point[0]} cy={mark.point[1]} r={width / 105} fill="#ff1744" stroke="#ffffff" strokeWidth={width / 300} />
         <text x={mark.point[0] + width / 100} y={mark.point[1]} fontSize={width / 65} fill="#fff" stroke="#111" strokeWidth={width / 1000} paintOrder="stroke">{text}</text>
       </g>)}
     </g>)}

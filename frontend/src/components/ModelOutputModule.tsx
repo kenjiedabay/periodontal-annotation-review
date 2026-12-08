@@ -19,6 +19,6 @@ export default function ModelOutputModule({ model, fields, tone = 'neutral', hea
   const visibleFields = Array.from(fieldByLabel.values());
   return <section className={`co co-${tone}`} aria-label={`${model} clinical output`}>
     <header className="co-head"><h4>{heading}</h4><span className="co-model">{model}</span></header>
-    {visibleFields.map(field => { const status = field.status ?? 'measured'; return <article key={field.label} className={`co-row co-${status}`}>{field.figure && <div className="co-figure">{field.figure}</div>}<div className="co-text"><span className="co-status">{STATUS_TEXT[status]}</span><h5>{field.label}</h5><p className="co-headline">{field.headline ?? field.value}</p><details><summary>Details</summary><p>{field.value}</p></details></div></article>; })}
+    {visibleFields.map(field => { const status = field.status ?? 'measured'; return <article key={field.label} className={`co-row co-${status}`}>{field.figure && <div className="co-figure">{field.figure}</div>}<div className="co-text"><span className="co-status">{STATUS_TEXT[status]}</span><h5>{field.label}</h5><p className="co-headline">{field.headline ?? field.value}</p><details open><summary>Details</summary><p>{field.value}</p></details></div></article>; })}
   </section>;
 }
