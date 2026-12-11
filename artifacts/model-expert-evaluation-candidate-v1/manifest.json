@@ -1,0 +1,215 @@
+{
+  "manifest_version": "model-expert-evaluation-candidate-v1",
+  "created_at": "2026-12-06T00:34:17.049995+00:00",
+  "purpose": "candidate expert reference review; not yet an independent final study",
+  "source_partition": "Perio-KPT protected holdout",
+  "source_preserved": true,
+  "image_count": 18,
+  "ready_for_independent_final_import": false,
+  "blocking_gates": [
+    "Operator must inspect each image for burned-in identifiers and metadata.",
+    "Operator must verify no external/model-development exposure.",
+    "Patient independence is UNVERIFIED because provider patient IDs are unavailable.",
+    "Image24 has a quarantined malformed source label object; its image is retained for expert review only."
+  ],
+  "images": [
+    {
+      "case_id": "Image108",
+      "source_path": "datasets/sources/perio-kpt/extracted/Periodontal_Keypoint_Dataset/1_Experiment/holdout_test_standard_box/images/Image108.png",
+      "source_split": "holdout",
+      "sha256": "44ef501eb3141267d119e36f4678641dca55d1be429a0c0996644a456bb4ab96",
+      "width": 1944,
+      "height": 1481,
+      "mode": "L",
+      "operator_status": "PENDING_PRIVACY_AND_PROVENANCE_AUDIT",
+      "patient_independence": "UNVERIFIED"
+    },
+    {
+      "case_id": "Image131",
+      "source_path": "datasets/sources/perio-kpt/extracted/Periodontal_Keypoint_Dataset/1_Experiment/holdout_test_standard_box/images/Image131.png",
+      "source_split": "holdout",
+      "sha256": "0d18c1081b662eb2d783fc053b4e35529f00d7a0388bfe1064fb7cf2265e32e6",
+      "width": 1480,
+      "height": 1932,
+      "mode": "L",
+      "operator_status": "PENDING_PRIVACY_AND_PROVENANCE_AUDIT",
+      "patient_independence": "UNVERIFIED"
+    },
+    {
+      "case_id": "Image152",
+      "source_path": "datasets/sources/perio-kpt/extracted/Periodontal_Keypoint_Dataset/1_Experiment/holdout_test_standard_box/images/Image152.png",
+      "source_split": "holdout",
+      "sha256": "2beb21a98e44bcfe9594bcba73d2f67502234cdf6fcb3087833e3aac1d6db1a8",
+      "width": 1928,
+      "height": 1488,
+      "mode": "L",
+      "operator_status": "PENDING_PRIVACY_AND_PROVENANCE_AUDIT",
+      "patient_independence": "UNVERIFIED"
+    },
+    {
+      "case_id": "Image154",
+      "source_path": "datasets/sources/perio-kpt/extracted/Periodontal_Keypoint_Dataset/1_Experiment/holdout_test_standard_box/images/Image154.png",
+      "source_split": "holdout",
+      "sha256": "d5af363adc7cb31e611fb93181065d0a02b0a58c3fe01f11a77e5feddc8ea573",
+      "width": 1480,
+      "height": 1936,
+      "mode": "L",
+      "operator_status": "PENDING_PRIVACY_AND_PROVENANCE_AUDIT",
+      "patient_independence": "UNVERIFIED"
+    },
+    {
+      "case_id": "Image158",
+      "source_path": "datasets/sources/perio-kpt/extracted/Periodontal_Keypoint_Dataset/1_Experiment/holdout_test_standard_box/images/Image158.png",
+      "source_split": "holdout",
+      "sha256": "8bee15389353e47f6fbfcec48d7df25571375d5d80670b92c78e5e62ff29d25e",
+      "width": 1952,
+      "height": 1481,
+      "mode": "L",
+      "operator_status": "PENDING_PRIVACY_AND_PROVENANCE_AUDIT",
+      "patient_independence": "UNVERIFIED"
+    },
+    {
+      "case_id": "Image2",
+      "source_path": "datasets/sources/perio-kpt/extracted/Periodontal_Keypoint_Dataset/1_Experiment/holdout_test_standard_box/images/Image2.png",
+      "source_split": "holdout",
+      "sha256": "d500e5ddb4eb84fe446cdeeadf9158f3552d0e9f99d6c6a951b1045e98545852",
+      "width": 1492,
+      "height": 1940,
+      "mode": "L",
+      "operator_status": "PENDING_PRIVACY_AND_PROVENANCE_AUDIT",
+      "patient_independence": "UNVERIFIED"
+    },
+    {
+      "case_id": "Image208",
+      "source_path": "datasets/sources/perio-kpt/extracted/Periodontal_Keypoint_Dataset/1_Experiment/holdout_test_standard_box/images/Image208.png",
+      "source_split": "holdout",
+      "sha256": "076df83485b50ff7b7dc154fc2e074b395676674304aa102b37165aee547edb2",
+      "width": 1496,
+      "height": 1938,
+      "mode": "L",
+      "operator_status": "PENDING_PRIVACY_AND_PROVENANCE_AUDIT",
+      "patient_independence": "UNVERIFIED"
+    },
+    {
+      "case_id": "Image211",
+      "source_path": "datasets/sources/perio-kpt/extracted/Periodontal_Keypoint_Dataset/1_Experiment/holdout_test_standard_box/images/Image211.png",
+      "source_split": "holdout",
+      "sha256": "b8ea48ca9526ab3ec1ea5a6f1a712ebf989afb9788068c323021c1d91801ad0d",
+      "width": 1200,
+      "height": 868,
+      "mode": "RGB",
+      "operator_status": "PENDING_PRIVACY_AND_PROVENANCE_AUDIT",
+      "patient_independence": "UNVERIFIED"
+    },
+    {
+      "case_id": "Image24",
+      "source_path": "datasets/sources/perio-kpt/extracted/Periodontal_Keypoint_Dataset/1_Experiment/holdout_test_standard_box/images/Image24.png",
+      "source_split": "holdout",
+      "sha256": "8852d97a7300cdb54b85608bfcdbb8244a79969f446de20e030a52124431170a",
+      "width": 1480,
+      "height": 1939,
+      "mode": "L",
+      "operator_status": "PENDING_PRIVACY_AND_PROVENANCE_AUDIT",
+      "patient_independence": "UNVERIFIED"
+    },
+    {
+      "case_id": "Image4",
+      "source_path": "datasets/sources/perio-kpt/extracted/Periodontal_Keypoint_Dataset/1_Experiment/holdout_test_standard_box/images/Image4.png",
+      "source_split": "holdout",
+      "sha256": "947e8132f202d3f43fbddf695c8c2e97e7e608f71ca17c1f0638a39b92aad91a",
+      "width": 1200,
+      "height": 868,
+      "mode": "RGB",
+      "operator_status": "PENDING_PRIVACY_AND_PROVENANCE_AUDIT",
+      "patient_independence": "UNVERIFIED"
+    },
+    {
+      "case_id": "Image43",
+      "source_path": "datasets/sources/perio-kpt/extracted/Periodontal_Keypoint_Dataset/1_Experiment/holdout_test_standard_box/images/Image43.png",
+      "source_split": "holdout",
+      "sha256": "5e71d9abf42f70c69aef15fe2ad291c7e7019c9269488fd974f9d1af39b95fb0",
+      "width": 1480,
+      "height": 1930,
+      "mode": "L",
+      "operator_status": "PENDING_PRIVACY_AND_PROVENANCE_AUDIT",
+      "patient_independence": "UNVERIFIED"
+    },
+    {
+      "case_id": "Image48",
+      "source_path": "datasets/sources/perio-kpt/extracted/Periodontal_Keypoint_Dataset/1_Experiment/holdout_test_standard_box/images/Image48.png",
+      "source_split": "holdout",
+      "sha256": "e230188a363b4567edca37698a710540810767a8d1492969e8c1a57cd3a2d312",
+      "width": 320,
+      "height": 245,
+      "mode": "L",
+      "operator_status": "PENDING_PRIVACY_AND_PROVENANCE_AUDIT",
+      "patient_independence": "UNVERIFIED"
+    },
+    {
+      "case_id": "Image60",
+      "source_path": "datasets/sources/perio-kpt/extracted/Periodontal_Keypoint_Dataset/1_Experiment/holdout_test_standard_box/images/Image60.png",
+      "source_split": "holdout",
+      "sha256": "8c77617b81bd0153136bef30b8f0d8c284af1aa439db279ec8c3e883648dd8af",
+      "width": 1936,
+      "height": 1482,
+      "mode": "L",
+      "operator_status": "PENDING_PRIVACY_AND_PROVENANCE_AUDIT",
+      "patient_independence": "UNVERIFIED"
+    },
+    {
+      "case_id": "Image70",
+      "source_path": "datasets/sources/perio-kpt/extracted/Periodontal_Keypoint_Dataset/1_Experiment/holdout_test_standard_box/images/Image70.png",
+      "source_split": "holdout",
+      "sha256": "f536efde0aaf9930a5b411f9f28bc6748b47277bfa2f5e122ca47c1be2bbccc9",
+      "width": 662,
+      "height": 875,
+      "mode": "RGB",
+      "operator_status": "PENDING_PRIVACY_AND_PROVENANCE_AUDIT",
+      "patient_independence": "UNVERIFIED"
+    },
+    {
+      "case_id": "Image74",
+      "source_path": "datasets/sources/perio-kpt/extracted/Periodontal_Keypoint_Dataset/1_Experiment/holdout_test_standard_box/images/Image74.png",
+      "source_split": "holdout",
+      "sha256": "90cf5485f7163778f7f3bb850976ccef60fe03e3afaf857a794454cb3f9a4b8f",
+      "width": 1948,
+      "height": 1481,
+      "mode": "L",
+      "operator_status": "PENDING_PRIVACY_AND_PROVENANCE_AUDIT",
+      "patient_independence": "UNVERIFIED"
+    },
+    {
+      "case_id": "Image75",
+      "source_path": "datasets/sources/perio-kpt/extracted/Periodontal_Keypoint_Dataset/1_Experiment/holdout_test_standard_box/images/Image75.png",
+      "source_split": "holdout",
+      "sha256": "e360f02f0d80a356d0abc95bbe13df093925ff897bbdf580c36dfa742fcea9d2",
+      "width": 1484,
+      "height": 1940,
+      "mode": "L",
+      "operator_status": "PENDING_PRIVACY_AND_PROVENANCE_AUDIT",
+      "patient_independence": "UNVERIFIED"
+    },
+    {
+      "case_id": "Image84",
+      "source_path": "datasets/sources/perio-kpt/extracted/Periodontal_Keypoint_Dataset/1_Experiment/holdout_test_standard_box/images/Image84.png",
+      "source_split": "holdout",
+      "sha256": "8ff6411c2328d70fbbb7c30d350954220869981cdda1a81f88ce790525fe2f8f",
+      "width": 1952,
+      "height": 1492,
+      "mode": "L",
+      "operator_status": "PENDING_PRIVACY_AND_PROVENANCE_AUDIT",
+      "patient_independence": "UNVERIFIED"
+    },
+    {
+      "case_id": "Image87",
+      "source_path": "datasets/sources/perio-kpt/extracted/Periodontal_Keypoint_Dataset/1_Experiment/holdout_test_standard_box/images/Image87.png",
+      "source_split": "holdout",
+      "sha256": "8802bc11f8f121a704d9cc67aa79c4bc82aff661b732df60e68d9de4e17b5cff",
+      "width": 1944,
+      "height": 1479,
+      "mode": "L",
+      "operator_status": "PENDING_PRIVACY_AND_PROVENANCE_AUDIT",
+      "patient_independence": "UNVERIFIED"
+    }
+  ]
+}

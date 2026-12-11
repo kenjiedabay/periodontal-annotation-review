@@ -1,0 +1,21 @@
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "C:\Users\ADMIN\Downloads\periodontal-annotation-review\backend\app\gingivitis_detection\box_jitter_rng_compatibility_probe.py", line 83, in <module>
+    run(parser().parse_args())
+  File "C:\Users\ADMIN\Downloads\periodontal-annotation-review\backend\app\gingivitis_detection\box_jitter_rng_compatibility_probe.py", line 52, in run
+    old_keys, old_losses = trace(legacy, args.classifier_checkpoint, args.seed, args.batches)
+                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ADMIN\Downloads\periodontal-annotation-review\backend\.venv\Lib\site-packages\torch\utils\_contextlib.py", line 158, in no_grad
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ADMIN\Downloads\periodontal-annotation-review\backend\app\gingivitis_detection\box_jitter_rng_compatibility_probe.py", line 42, in trace
+    keys.append(batch_key(metadata)); losses.append(float(loss))
+                ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ADMIN\Downloads\periodontal-annotation-review\backend\app\gingivitis_detection\box_jitter_rng_compatibility_probe.py", line 23, in batch_key
+    text = "|".join(f"{item['source_id']}:{item['region_index']}:{int(item['grade'])}" for item in metadata)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ADMIN\Downloads\periodontal-annotation-review\backend\app\gingivitis_detection\box_jitter_rng_compatibility_probe.py", line 23, in <genexpr>
+    text = "|".join(f"{item['source_id']}:{item['region_index']}:{int(item['grade'])}" for item in metadata)
+                       ~~~~^^^^^^^^^^^^^
+TypeError: string indices must be integers, not 'str'

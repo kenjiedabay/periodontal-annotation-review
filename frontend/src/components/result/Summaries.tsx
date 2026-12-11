@@ -2,11 +2,11 @@ import {plainGingivitis, plainPerio} from './Plain';
 import {Explain, Meter, OrdinalScale, ProbabilityBars, ResultHero, Stat, type Tone} from './ResultKit';
 
 export const MGI_STEPS = [
-  {key: 'MGI0', name: 'MGI 0', hint: 'No visible inflammation'},
-  {key: 'MGI1', name: 'MGI 1', hint: 'Mild'},
-  {key: 'MGI2', name: 'MGI 2', hint: 'Moderate'},
-  {key: 'MGI3', name: 'MGI 3', hint: 'Moderate to marked'},
-  {key: 'MGI4', name: 'MGI 4', hint: 'Marked'},
+  {key: 'MGI0', name: 'MGI 0', hint: 'No visible inflammation finding'},
+  {key: 'MGI1', name: 'MGI 1', hint: 'Mild visible inflammatory changes'},
+  {key: 'MGI2', name: 'MGI 2', hint: 'Moderate visible inflammatory changes'},
+  {key: 'MGI3', name: 'MGI 3', hint: 'Marked visible inflammatory changes'},
+  {key: 'MGI4', name: 'MGI 4', hint: 'Severe visible inflammatory changes'},
 ];
 const mgiTone = (value: number | null): Tone => value === null ? 'uncertain' : value <= 1 ? 'low' : value === 2 ? 'mid' : 'high';
 

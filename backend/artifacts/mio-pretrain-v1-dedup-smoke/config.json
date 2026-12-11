@@ -1,0 +1,30 @@
+{
+  "dataset": "C:\\Users\\ADMIN\\Downloads\\periodontal-annotation-review\\MIO Dataset",
+  "output": "artifacts\\mio-pretrain-v1-dedup-smoke",
+  "epochs": 1,
+  "patience": 1,
+  "batch_size": 16,
+  "learning_rate": 0.0001,
+  "workers": 0,
+  "seed": 42,
+  "validation_fraction": 0.2,
+  "research_only": true,
+  "task": "MIO three-class whole-image encoder pretraining",
+  "labels": [
+    "gingivitis",
+    "periodontitis",
+    "healthy"
+  ],
+  "label_limit": "Folder labels are not MGI grades or region annotations.",
+  "records": 697,
+  "duplicate_audit": {
+    "source_files": 765,
+    "exact_duplicate_hashes": 53,
+    "cross_label_duplicate_hashes": 5,
+    "same_label_duplicate_copies_excluded": 55,
+    "cross_label_files_excluded": 13,
+    "retained_unique_files": 697,
+    "policy": "retain one deterministic path per same-label hash; exclude every cross-label duplicate hash"
+  },
+  "training_permitted_for_mgi_grades": false
+}

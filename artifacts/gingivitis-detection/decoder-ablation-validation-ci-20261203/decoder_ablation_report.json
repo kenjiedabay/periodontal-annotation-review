@@ -1,0 +1,470 @@
+{
+  "status": "completed",
+  "evaluation_split": "Validation",
+  "test_split_used": false,
+  "source_labels_modified": false,
+  "images_exported": false,
+  "matching": {
+    "minimum_iou": 0.5,
+    "method": "descending_iou_one_to_one"
+  },
+  "detector_threshold": 0.8,
+  "matched_regions": 2121,
+  "ground_truth_regions": 2160,
+  "predicted_regions": 2145,
+  "matched_localization_coverage": 0.9819444444444444,
+  "truth_class_counts": [
+    29,
+    300,
+    755,
+    732,
+    305
+  ],
+  "training_class_counts_for_prior_correction": [
+    232,
+    1201,
+    2112,
+    3254,
+    1685
+  ],
+  "decoder_metrics": {
+    "categorical_argmax": {
+      "macro_f1": 0.34572347857495667,
+      "per_class_recall": {
+        "MGI0": 0.3103448275862069,
+        "MGI1": 0.06666666666666667,
+        "MGI2": 0.45827814569536424,
+        "MGI3": 0.5286885245901639,
+        "MGI4": 0.6327868852459017
+      },
+      "per_class_recall_95_wilson_ci": {
+        "MGI0": [
+          0.17275616744483216,
+          0.4923013423309317
+        ],
+        "MGI1": [
+          0.043567515545158274,
+          0.10072305951611496
+        ],
+        "MGI2": [
+          0.42303798272097165,
+          0.4939407230841811
+        ],
+        "MGI3": [
+          0.4924714540913907,
+          0.5646060583218292
+        ],
+        "MGI4": [
+          0.5773487822851144,
+          0.6849217053278411
+        ]
+      },
+      "mae": 0.7298444130127298,
+      "quadratic_weighted_kappa": 0.44187708697882444,
+      "exact_accuracy": 0.45025931164545024,
+      "confusion_matrix_rows_truth": [
+        [
+          9,
+          1,
+          10,
+          9,
+          0
+        ],
+        [
+          56,
+          20,
+          112,
+          88,
+          24
+        ],
+        [
+          63,
+          42,
+          346,
+          218,
+          86
+        ],
+        [
+          13,
+          15,
+          195,
+          387,
+          122
+        ],
+        [
+          1,
+          0,
+          25,
+          86,
+          193
+        ]
+      ]
+    },
+    "categorical_prior_corrected_argmax": {
+      "macro_f1": 0.17204943286119523,
+      "per_class_recall": {
+        "MGI0": 0.8620689655172413,
+        "MGI1": 0.0,
+        "MGI2": 0.152317880794702,
+        "MGI3": 0.07103825136612021,
+        "MGI4": 0.7344262295081967
+      },
+      "per_class_recall_95_wilson_ci": {
+        "MGI0": [
+          0.6944100627964798,
+          0.9450256003588804
+        ],
+        "MGI1": [
+          0.0,
+          0.012642971224546036
+        ],
+        "MGI2": [
+          0.12845132587375324,
+          0.1797045558358521
+        ],
+        "MGI3": [
+          0.05458205660772912,
+          0.09197323397555447
+        ],
+        "MGI4": [
+          0.6821695150952437,
+          0.7808512222955298
+        ]
+      },
+      "mae": 1.4860914662894862,
+      "quadratic_weighted_kappa": 0.2854818569301292,
+      "exact_accuracy": 0.19613389910419612,
+      "confusion_matrix_rows_truth": [
+        [
+          25,
+          0,
+          4,
+          0,
+          0
+        ],
+        [
+          184,
+          0,
+          59,
+          6,
+          51
+        ],
+        [
+          497,
+          1,
+          115,
+          24,
+          118
+        ],
+        [
+          283,
+          0,
+          168,
+          52,
+          229
+        ],
+        [
+          41,
+          1,
+          29,
+          10,
+          224
+        ]
+      ]
+    },
+    "ordinal_threshold_count_0_50": {
+      "macro_f1": 0.3498710982096864,
+      "per_class_recall": {
+        "MGI0": 0.0,
+        "MGI1": 0.26,
+        "MGI2": 0.4966887417218543,
+        "MGI3": 0.5491803278688525,
+        "MGI4": 0.3901639344262295
+      },
+      "per_class_recall_95_wilson_ci": {
+        "MGI0": [
+          0.0,
+          0.11696979849974075
+        ],
+        "MGI1": [
+          0.21362060325993487,
+          0.3124480229278472
+        ],
+        "MGI2": [
+          0.46113147193227344,
+          0.532279536464961
+        ],
+        "MGI3": [
+          0.5129713420684316,
+          0.5848758220685168
+        ],
+        "MGI4": [
+          0.3371115140527825,
+          0.4459486998969949
+        ]
+      },
+      "mae": 0.652050919377652,
+      "quadratic_weighted_kappa": 0.4444479050353983,
+      "exact_accuracy": 0.4592173503064592,
+      "confusion_matrix_rows_truth": [
+        [
+          0,
+          9,
+          17,
+          3,
+          0
+        ],
+        [
+          2,
+          78,
+          107,
+          110,
+          3
+        ],
+        [
+          4,
+          137,
+          375,
+          218,
+          21
+        ],
+        [
+          0,
+          35,
+          254,
+          402,
+          41
+        ],
+        [
+          0,
+          0,
+          37,
+          149,
+          119
+        ]
+      ]
+    },
+    "ordinal_only_round": {
+      "macro_f1": 0.3363732858945213,
+      "per_class_recall": {
+        "MGI0": 0.0,
+        "MGI1": 0.24,
+        "MGI2": 0.5682119205298013,
+        "MGI3": 0.4918032786885246,
+        "MGI4": 0.32459016393442625
+      },
+      "per_class_recall_95_wilson_ci": {
+        "MGI0": [
+          0.0,
+          0.11696979849974075
+        ],
+        "MGI1": [
+          0.19515315695222746,
+          0.29142118808453643
+        ],
+        "MGI2": [
+          0.5326227179031644,
+          0.6031105091138083
+        ],
+        "MGI3": [
+          0.45572439235900875,
+          0.5279677469515
+        ],
+        "MGI4": [
+          0.2745070284476256,
+          0.37903689532291457
+        ]
+      },
+      "mae": 0.6487505893446488,
+      "quadratic_weighted_kappa": 0.43114661068201976,
+      "exact_accuracy": 0.4526166902404526,
+      "confusion_matrix_rows_truth": [
+        [
+          0,
+          9,
+          18,
+          2,
+          0
+        ],
+        [
+          0,
+          72,
+          126,
+          101,
+          1
+        ],
+        [
+          0,
+          113,
+          429,
+          196,
+          17
+        ],
+        [
+          0,
+          28,
+          307,
+          360,
+          37
+        ],
+        [
+          0,
+          0,
+          45,
+          161,
+          99
+        ]
+      ]
+    },
+    "current_fused_round": {
+      "macro_f1": 0.345499816668486,
+      "per_class_recall": {
+        "MGI0": 0.0,
+        "MGI1": 0.24666666666666667,
+        "MGI2": 0.5682119205298013,
+        "MGI3": 0.5081967213114754,
+        "MGI4": 0.3442622950819672
+      },
+      "per_class_recall_95_wilson_ci": {
+        "MGI0": [
+          0.0,
+          0.11696979849974075
+        ],
+        "MGI1": [
+          0.20129380271657715,
+          0.2984453027038595
+        ],
+        "MGI2": [
+          0.5326227179031644,
+          0.6031105091138083
+        ],
+        "MGI3": [
+          0.47203225304850016,
+          0.5442756076409914
+        ],
+        "MGI4": [
+          0.2931744761310752,
+          0.3992243346932361
+        ]
+      },
+      "mae": 0.636963696369637,
+      "quadratic_weighted_kappa": 0.44174749318459217,
+      "exact_accuracy": 0.46204620462046203,
+      "confusion_matrix_rows_truth": [
+        [
+          0,
+          9,
+          16,
+          4,
+          0
+        ],
+        [
+          0,
+          74,
+          123,
+          102,
+          1
+        ],
+        [
+          0,
+          108,
+          429,
+          201,
+          17
+        ],
+        [
+          0,
+          24,
+          297,
+          372,
+          39
+        ],
+        [
+          0,
+          0,
+          41,
+          159,
+          105
+        ]
+      ]
+    }
+  },
+  "image_bootstrap_confidence_intervals": {
+    "categorical_argmax": {
+      "unit": "image",
+      "images": 180,
+      "iterations": 1000,
+      "macro_f1_95_ci": [
+        0.316200773873825,
+        0.37497413666342133
+      ],
+      "quadratic_weighted_kappa_95_ci": [
+        0.38035098553044117,
+        0.504924301172292
+      ]
+    },
+    "categorical_prior_corrected_argmax": {
+      "unit": "image",
+      "images": 180,
+      "iterations": 1000,
+      "macro_f1_95_ci": [
+        0.15169753404805472,
+        0.19180443401619304
+      ],
+      "quadratic_weighted_kappa_95_ci": [
+        0.23516964913162489,
+        0.3386794825532209
+      ]
+    },
+    "ordinal_threshold_count_0_50": {
+      "unit": "image",
+      "images": 180,
+      "iterations": 1000,
+      "macro_f1_95_ci": [
+        0.3215970593216107,
+        0.3775547391641461
+      ],
+      "quadratic_weighted_kappa_95_ci": [
+        0.38571755837247795,
+        0.5069632798780805
+      ]
+    },
+    "ordinal_only_round": {
+      "unit": "image",
+      "images": 180,
+      "iterations": 1000,
+      "macro_f1_95_ci": [
+        0.3070570395541376,
+        0.36719225117895654
+      ],
+      "quadratic_weighted_kappa_95_ci": [
+        0.3722167502038894,
+        0.4940548864124849
+      ]
+    },
+    "current_fused_round": {
+      "unit": "image",
+      "images": 180,
+      "iterations": 1000,
+      "macro_f1_95_ci": [
+        0.31642371767410044,
+        0.3765912938656023
+      ],
+      "quadratic_weighted_kappa_95_ci": [
+        0.3807883617423607,
+        0.5062469494482181
+      ]
+    }
+  },
+  "recommended_by_validation_macro_f1": "ordinal_threshold_count_0_50",
+  "manifest_sha256": "eca26af6d4857a13cb7fa22ea09cbab0aae72be57f58419b6a14ce1eb2d5f0e8",
+  "detector_checkpoint": "C:\\Users\\ADMIN\\Downloads\\periodontal-annotation-review\\backend\\artifacts\\gingivitis-detection\\candidate-region-recall-retrain-rerun\\detector_best.pt",
+  "detector_sha256": "23622a1c8f7ef9be93da1589980d7155e8fdc7bb32ad9906853206682963bccd",
+  "classifier_checkpoint": "C:\\Users\\ADMIN\\Downloads\\periodontal-annotation-review\\backend\\artifacts\\gingivitis-detection\\candidate-region-recall-retrain-rerun\\classifier_best.pt",
+  "classifier_sha256": "a067935b58c9f2e00dd20cc96b0cfb6fdbec455d20f4a84aa181710a2f2e3eb7",
+  "notes": [
+    "Decoder comparison only; no checkpoint was retrained or changed.",
+    "The prior-corrected decoder divides softmax scores by fixed Training class prevalence; no Validation-tuned weights were searched.",
+    "QWK supplements, not replaces, macro-F1 and per-class recall under imbalance."
+  ]
+}

@@ -23,6 +23,10 @@
 .pl-steps li.no{opacity:.55}
 .pl-steps li.no i{color:#8a6420}
 .pl-thumb{width:100%;max-height:300px;border-radius:6px;background:#111}
+.gingivitis-education-image{display:block;width:100%;max-height:240px;object-fit:cover;border-radius:10px;margin:8px 0}
+.gingivitis-education-disclaimer{grid-column:1 / -1;margin:0}
+.gingivitis-education-output{display:grid;gap:10px;padding:14px;border:1px solid #dbe5e0;border-radius:8px;background:#fbfdfc}
+.gingivitis-education-output>h4{margin:0;color:#263f3a;font-size:14px}
 .pl-table{width:100%;border-collapse:collapse;font-size:11px}
 .pl-table th,.pl-table td{padding:8px;border-bottom:1px solid #e1e9e5;text-align:left;vertical-align:top;overflow-wrap:anywhere}
 .pl-table th{width:38%;color:#778983;font:9px 'DM Mono',monospace;text-transform:uppercase}

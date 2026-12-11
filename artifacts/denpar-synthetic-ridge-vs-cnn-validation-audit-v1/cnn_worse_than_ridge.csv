@@ -1,0 +1,26 @@
+pair_id,baseline_id,sev_from,sev_to,transition,target_simulated_abs_delta_px,ridge_prediction_pixels,cnn_prediction_pixels,ridge_absolute_error_pixels,cnn_absolute_error_pixels,cnn_minus_ridge_absolute_error_pixels
+160,1148,moderate,severe,moderate -> severe,239.6,232.9355,174.0509,6.6645,65.5491,58.8846
+654,1210,moderate,severe,moderate -> severe,170.6,139.6780,84.9438,30.9220,85.6562,54.7342
+965,1148,moderate,severe,moderate -> severe,235.0,261.0278,168.9538,26.0278,66.0462,40.0184
+792,20,moderate,severe,moderate -> severe,163.7,124.0818,91.4298,39.6182,72.2702,32.6520
+113,985,moderate,severe,moderate -> severe,153.6,123.7192,92.5120,29.8808,61.0880,31.2072
+918,985,moderate,severe,moderate -> severe,145.9,118.7174,88.1652,27.1826,57.7348,30.5522
+984,1062,moderate,severe,moderate -> severe,135.3,130.0572,100.0812,5.2428,35.2188,29.9760
+128,837,mild,moderate,mild -> moderate,144.4,115.9222,87.5700,28.4778,56.8300,28.3522
+674,591,moderate,severe,moderate -> severe,108.7,120.7420,148.7702,12.0420,40.0702,28.0282
+116,1262,mild,moderate,mild -> moderate,103.3,123.0734,150.7077,19.7734,47.4077,27.6343
+141,339,mild,moderate,mild -> moderate,117.7,112.7302,85.5879,4.9698,32.1121,27.1423
+179,1062,moderate,severe,moderate -> severe,205.8,144.1066,117.7312,61.6934,88.0688,26.3754
+531,345,moderate,severe,moderate -> severe,177.9,156.3245,130.2361,21.5755,47.6639,26.0884
+538,187,mild,moderate,mild -> moderate,129.4,109.1618,83.9492,20.2382,45.4508,25.2126
+669,102,moderate,severe,moderate -> severe,113.8,94.7691,71.2163,19.0309,42.5837,23.5528
+933,837,mild,moderate,mild -> moderate,145.0,116.6096,93.4085,28.3904,51.5915,23.2011
+780,37,moderate,severe,moderate -> severe,171.3,105.1385,83.5047,66.1615,87.7953,21.6338
+257,1166,mild,moderate,mild -> moderate,132.8,128.3746,107.5527,4.4254,25.2473,20.8219
+740,525,mild,moderate,mild -> moderate,107.1,105.0478,84.2410,2.0522,22.8590,20.8068
+103,1028,mild,moderate,mild -> moderate,101.6,114.8112,133.8303,13.2112,32.2303,19.0191
+502,771,mild,moderate,mild -> moderate,108.0,91.0910,143.9012,16.9090,35.9012,18.9922
+950,1103,mild,moderate,mild -> moderate,111.8,105.3583,87.6164,6.4417,24.1836,17.7419
+132,41,moderate,severe,moderate -> severe,156.2,118.0081,101.0355,38.1919,55.1645,16.9726
+543,349,mild,moderate,mild -> moderate,130.4,102.6049,85.8583,27.7951,44.5417,16.7466
+946,339,mild,moderate,mild -> moderate,111.7,114.4459,92.7439,2.7459,18.9561,16.2102

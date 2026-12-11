@@ -1,0 +1,32 @@
+{
+  "scope": "Validation only; no Testing row is loaded or reported.",
+  "status": "SYNTHETIC_DEMONSTRATION_ONLY",
+  "overall": {
+    "n": 157,
+    "target_mean_pixels": 119.7032,
+    "prediction_mean_pixels": 117.1245,
+    "mean_signed_error_pixels": -2.5787,
+    "mae_pixels": 27.4628,
+    "rmse_pixels": 35.0061
+  },
+  "by_synthetic_transition": {
+    "mild -> moderate": {
+      "n": 98,
+      "target_mean_pixels": 103.4367,
+      "prediction_mean_pixels": 109.4716,
+      "mean_signed_error_pixels": 6.0349,
+      "mae_pixels": 22.7895,
+      "rmse_pixels": 27.4307
+    },
+    "moderate -> severe": {
+      "n": 59,
+      "target_mean_pixels": 146.722,
+      "prediction_mean_pixels": 129.836,
+      "mean_signed_error_pixels": -16.886,
+      "mae_pixels": 35.2253,
+      "rmse_pixels": 44.8449
+    }
+  },
+  "worst_case_count": 12,
+  "interpretation": "Errors concern recovery of generated edits, not observed periodontal change."
+}

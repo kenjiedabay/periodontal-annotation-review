@@ -212,12 +212,34 @@ def run(args) -> dict:
         best_detector = torch.load(output/"detector_best.pt", map_location=device, weights_only=False)
         detector.load_state_dict(best_detector["model_state"], strict=True)
 
-        cache_dir = output/"crop_cache"
-        train_crops = MGIRegionCropDataset(args.dataset, "Training", size=160, augment=True,
-                                           cache_path=cache_dir/"training.npy")
+        # Paired experiments may explicitly share this immutable cache so cache
+        # construction/interpolation cannot become a hidden treatment effect.
+        cache_dir = (args.classifier_crop_cache_dir.resolve()
+                     if args.classifier_crop_cache_dir is not None else output/"crop_cache")
+        train_crops = MGIRegionCropDataset(
+            args.dataset, "Training", size=160, augment=True, cache_path=cache_dir/"training.npy",
+            context_padding=args.classifier_context_padding,
+            context_size=args.classifier_context_size,
+            box_jitter=args.classifier_box_jitter,
+            jitter_center_fraction=args.classifier_jitter_center_fraction,
+            jitter_scale_fraction=args.classifier_jitter_scale_fraction,
+            # Isolated from model/sampler/global augmentation draws for paired arms.
+            jitter_seed=args.seed + 1_000_003,
+        )
         val_crops = MGIRegionCropDataset(args.dataset, "Validation", size=160,
                                          cache_path=cache_dir/"validation.npy")
         train_crops.build_cache(); val_crops.build_cache()
+        # Persist the shared-cache identity and frozen detector policy in every
+        # arm's own provenance record before classifier fitting begins.
+        config["fixed_detector_threshold"] = float(best_detector["threshold"])
+        config["crop_cache"] = {
+            "directory": str(cache_dir.resolve()),
+            "training_metadata_sha256": sha256(train_crops.cache_metadata_path),
+            "validation_metadata_sha256": sha256(val_crops.cache_metadata_path),
+            "training_context_padding": args.classifier_context_padding,
+            "training_context_size": args.classifier_context_size,
+        }
+        (output/"config.json").write_text(json.dumps(config, indent=2, default=str), encoding="utf-8")
         crop_sampler = train_crops.balanced_sampler(generator) if args.classifier_balanced_sampling else None
         train_crop_loader = DataLoader(
             train_crops,
@@ -229,6 +251,43 @@ def run(args) -> dict:
         )
         val_crop_loader = DataLoader(val_crops, batch_size=args.classifier_batch, shuffle=False, **loader_args)
         classifier = OrdinalMGIClassifier(True, args.classifier_backbone).to(device)
+        warm_start_payload = None
+        if args.classifier_initial_checkpoint is not None and args.classifier_backbone_initial_checkpoint is not None:
+            raise ValueError("Choose either a full classifier warm-start or an auxiliary backbone warm-start, not both")
+        if args.classifier_backbone_initial_checkpoint is not None:
+            source_backbone = args.classifier_backbone_initial_checkpoint.resolve()
+            if not source_backbone.is_file():
+                raise FileNotFoundError(source_backbone)
+            backbone_payload = torch.load(source_backbone, map_location="cpu", weights_only=False)
+            source_config = backbone_payload.get("config", {})
+            if source_config.get("task") != "MIO three-class whole-image encoder pretraining":
+                raise ValueError("Auxiliary backbone checkpoint is not an MIO pretraining checkpoint")
+            classifier.backbone.load_state_dict(backbone_payload["backbone_state"], strict=True)
+            config["classifier_backbone_warm_start_checkpoint"] = str(source_backbone)
+            config["classifier_backbone_warm_start_sha256"] = sha256(source_backbone)
+            config["classifier_backbone_warm_start_task"] = source_config["task"]
+            (output/"config.json").write_text(json.dumps(config, indent=2, default=str), encoding="utf-8")
+        if args.classifier_initial_checkpoint is not None:
+            source_classifier = args.classifier_initial_checkpoint.resolve()
+            if not source_classifier.is_file():
+                raise FileNotFoundError(source_classifier)
+            warm_start_payload = torch.load(source_classifier, map_location=device, weights_only=False)
+            source_config = warm_start_payload.get("config", {})
+            source_backbone = source_config.get("classifier_backbone")
+            if source_backbone is not None and source_backbone != args.classifier_backbone:
+                raise ValueError(
+                    f"Classifier warm-start backbone mismatch: {source_backbone!r} != {args.classifier_backbone!r}"
+                )
+            if source_config.get("test_split_used") is True or source_config.get("source_labels_modified") is True:
+                raise ValueError("Classifier warm-start checkpoint does not meet the frozen-evaluation provenance gate")
+            source_manifest = source_config.get("split_manifest_sha256")
+            if source_manifest is not None and source_manifest != manifest_hash:
+                raise ValueError("Classifier warm-start checkpoint was trained against a different split manifest")
+            classifier.load_state_dict(warm_start_payload["model_state"], strict=True)
+            config["classifier_warm_start_checkpoint"] = str(source_classifier)
+            config["classifier_warm_start_sha256"] = sha256(source_classifier)
+            config["classifier_warm_start_optimizer_reused"] = False
+            (output/"config.json").write_text(json.dumps(config, indent=2, default=str), encoding="utf-8")
         classifier_optimizer = torch.optim.AdamW(classifier.parameters(), lr=1e-4, weight_decay=1e-4)
         classifier_scaler = torch.amp.GradScaler("cuda", init_scale=128.0)
         # Use either balanced sampling or effective-number loss weights as the
@@ -236,6 +295,23 @@ def run(args) -> dict:
         weights = (torch.ones(5) if args.classifier_balanced_sampling
                    else effective_class_weights(train_crops.class_counts())).to(device)
         best, stale = -1.0, 0
+        if warm_start_payload is not None:
+            initial_metrics = evaluate_classifier(classifier, val_crop_loader, device, monitor)
+            classifier_history.append({"epoch": 0, "train_loss": None,
+                                       "accuracy": initial_metrics["accuracy"], "macro_f1": initial_metrics["macro_f1"],
+                                       "grade_mae": initial_metrics["mean_absolute_grade_error"], "warm_start": True})
+            initial_state = {"epoch": 0, "model_state": classifier.state_dict(),
+                             "optimizer_state": classifier_optimizer.state_dict(), "scaler_state": classifier_scaler.state_dict(),
+                             "history": classifier_history, "validation": initial_metrics, "config": config}
+            torch.save(initial_state, output/"classifier_initial.pt")
+            # The amendment keeps the incumbent as evidence but makes it
+            # ineligible for best-checkpoint selection and patience.
+            if not args.classifier_select_trained_epochs_only:
+                torch.save(initial_state, output/"classifier_best.pt")
+                best = initial_metrics["macro_f1"]
+            print(json.dumps({"stage": "classifier", "epoch": 0, "warm_start": True,
+                              "accuracy": initial_metrics["accuracy"], "macro_f1": best,
+                              "grade_mae": initial_metrics["mean_absolute_grade_error"]}), flush=True)
         for epoch in range(1, args.classifier_epochs+1):
             classifier.train(); losses = []
             for images, grades, _ in train_crop_loader:
@@ -282,6 +358,7 @@ def run(args) -> dict:
         monitor.close()
     for name in ("detector_best.pt", "classifier_best.pt"):
         (output/f"{name}.sha256").write_text(sha256(output/name)+f"  {name}\n", encoding="utf-8")
+    (output/"config.json.sha256").write_text(sha256(output/"config.json")+"  config.json\n", encoding="utf-8")
     # Strict reload verification on CPU.
     restored_detector = create_region_detector(False, 512, 768)
     restored_detector.load_state_dict(torch.load(output/"detector_best.pt", map_location="cpu", weights_only=False)["model_state"], strict=True)
@@ -320,10 +397,26 @@ def parser():
     value.add_argument("--detector-epochs", type=int, default=5)
     value.add_argument("--detector-checkpoint", type=Path)
     value.add_argument("--classifier-epochs", type=int, default=5)
+    value.add_argument("--classifier-initial-checkpoint", type=Path,
+                       help="fine-tune from a compatible classifier_best.pt; optimizer state is intentionally reset")
+    value.add_argument("--classifier-select-trained-epochs-only", action="store_true",
+                       help="record a warm-start epoch 0 reference but select only epoch >=1 checkpoints")
+    value.add_argument("--classifier-backbone-initial-checkpoint", type=Path,
+                       help="initialize only the MGI visual backbone from an audited MIO encoder checkpoint")
     value.add_argument("--classifier-batch", type=int, default=16)
     value.add_argument("--classifier-backbone", choices=("resnet18", "efficientnet_b0"), default="resnet18")
     value.add_argument("--classifier-balanced-sampling", action="store_true",
                        help="sample MGI crop classes approximately evenly; mutually exclusive in spirit with loss weighting")
+    value.add_argument("--classifier-context-padding", type=float, default=0.10,
+                       help="Training-only cached context padding; use the same value in paired control/jitter arms")
+    value.add_argument("--classifier-context-size", type=int, default=224,
+                       help="Cached context side length before resampling to the 160px classifier crop")
+    value.add_argument("--classifier-crop-cache-dir", type=Path,
+                       help="optional shared immutable crop-cache directory for paired control/jitter arms")
+    value.add_argument("--classifier-box-jitter", action="store_true",
+                       help="Jitter only Training crop geometry inside the cached context")
+    value.add_argument("--classifier-jitter-center-fraction", type=float, default=0.10)
+    value.add_argument("--classifier-jitter-scale-fraction", type=float, default=0.10)
     value.add_argument("--workers", type=int, default=2); value.add_argument("--seed", type=int, default=42)
     value.add_argument("--patience", type=int, default=2); value.add_argument("--cooldown", type=float, default=0.05)
     return value

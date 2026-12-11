@@ -31,6 +31,9 @@ from app.perio_kpt_expert_review_api import router as perio_kpt_expert_review_ro
 from app.perio_kpt_connected_inference import service as connected_perio_service
 from app.hybrid_boneline_inference import service as hybrid_boneline_service
 from app.gingivitis_detection.inference import service as gingivitis_service
+from app.gingivitis_detection.mio_inference import service as mio_service
+from app.gingivitis_education import router as gingivitis_education_router
+from app.gingivitis_synthetic_scenarios import router as gingivitis_synthetic_scenarios_router
 from app.brar_inference import service as brar_service
 from app.image_intake import INVALID_IMAGE_REASON, classify_dental_image
 from app.dataset_validation import router as dataset_validation_router
@@ -41,6 +44,7 @@ from app.rbl_scenarios.api import router as rbl_scenario_router
 from app.rbl_scenarios.overlays import router as rbl_overlay_router
 from app.rbl_scenarios.contour_proposals import propose_contours, router as rbl_contour_router
 from app.localized_rbl import router as localized_rbl_router, service as localized_rbl_service
+from app.synthetic_followup import router as synthetic_followup_router
 
 app = FastAPI(title="PerioLab Research API", version="0.1.0")
 app.include_router(dataset_validation_router)
@@ -51,6 +55,9 @@ app.include_router(rbl_scenario_router)
 app.include_router(rbl_overlay_router)
 app.include_router(rbl_contour_router)
 app.include_router(localized_rbl_router)
+app.include_router(synthetic_followup_router)
+app.include_router(gingivitis_education_router)
+app.include_router(gingivitis_synthetic_scenarios_router)
 app.include_router(spatial_annotation_router)
 app.include_router(review_foundation_router)
 app.include_router(association_review_router)
@@ -76,15 +83,11 @@ def _validate_supported_image(decoded: np.ndarray):
         confirmed = evidence.get("model_status") == "available" and len(confident_teeth) >= 2
     else:
         evidence = gingivitis_service.predict("intake-validation", decoded)
-        # Two-stage v5 reports a conservative combined region x grade score as
-        # ``confidence``. Intake routing only needs proof that a gingival region
-        # was detected; grade uncertainty must not make a valid photo fail.
-        region_threshold = float(evidence.get("confidence_threshold", 0.7))
-        confident_regions = [
-            item for item in evidence.get("detections", [])
-            if item.get("region_confidence", item.get("confidence", 0)) >= region_threshold
-        ]
-        confirmed = evidence.get("model_status") == "available" and len(confident_regions) >= 1
+        # Intake classifies image modality; it must not reject an otherwise
+        # suitable intraoral photograph merely because a conservative research
+        # detector did not localize a region at its display threshold. The
+        # analysis output still reports no-detection transparently.
+        confirmed = evidence.get("model_status") == "available"
 
     if not confirmed:
         raise HTTPException(status_code=422, detail=INVALID_IMAGE_REASON)
@@ -184,6 +187,28 @@ def gingivitis_preview(image_id: str, file: UploadFile = File(...)) -> dict[str,
     if original is None:
         raise HTTPException(status_code=422, detail='Unsupported image')
     return gingivitis_service.predict(image_id, original)
+
+
+@app.post('/analysis/mio-preview')
+def mio_preview(image_id: str, file: UploadFile = File(...)) -> dict[str, Any]:
+    """Run the separate MIO whole-image research classifier; never an MGI grade."""
+    data = file.file.read(30 * 1024 * 1024 + 1)
+    if len(data) > 30 * 1024 * 1024: raise HTTPException(status_code=413, detail='Image exceeds 30 MB')
+    assert_ai_access(image_id, data)
+    original = cv2.imdecode(np.frombuffer(data, np.uint8), cv2.IMREAD_UNCHANGED)
+    if original is None: raise HTTPException(status_code=422, detail='Unsupported image')
+    return mio_service.predict(image_id, original)
+
+
+@app.post('/analysis/mio-gradcam')
+def mio_gradcam(image_id: str, file: UploadFile = File(...)) -> dict[str, Any]:
+    """Explain the MIO whole-image class without presenting attention as a lesion map."""
+    data = file.file.read(30 * 1024 * 1024 + 1)
+    if len(data) > 30 * 1024 * 1024: raise HTTPException(status_code=413, detail='Image exceeds 30 MB')
+    assert_ai_access(image_id, data)
+    original = cv2.imdecode(np.frombuffer(data, np.uint8), cv2.IMREAD_UNCHANGED)
+    if original is None: raise HTTPException(status_code=422, detail='Unsupported image')
+    return mio_service.gradcam(image_id, original)
 
 
 @app.post('/analysis/gingivitis-gradcam')

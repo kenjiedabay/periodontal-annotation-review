@@ -1,0 +1,103 @@
+{
+  "report_version": "denpar-synthetic-focused-crop-candidate-validation-v1",
+  "scope": "Validation-only synthetic paired-image benchmark. Testing was not loaded, predicted, or used for selection.",
+  "status": "SYNTHETIC_DEMONSTRATION_ONLY",
+  "primary_candidate": {
+    "seed": 42,
+    "selection_threshold_mae_pixels": 24.7165,
+    "primary_validation_mae_pixels": 20.6467,
+    "decision": "CANDIDATE_FOR_SYNTHETIC_FOLLOWUP"
+  },
+  "source": {
+    "pairs_csv_sha256": "46f3c5fa33fb0b30e1c68cd7e05de6bc0d9de6f25118f70255c15ed5f7a96b42",
+    "training_pairs": 636,
+    "validation_pairs": 157,
+    "testing_pairs_untouched": 202,
+    "grouping_key": "baseline_id"
+  },
+  "runs": [
+    {
+      "seed": 42,
+      "directory": "artifacts\\denpar-synthetic-paired-change-crop-cnn-v1-gpu",
+      "best_epoch": 33,
+      "metrics": {
+        "mae_pixels": 20.6467,
+        "rmse_pixels": 26.785
+      },
+      "prediction_sha256": "4a8f51dc029270ce94ef4ad723bbed5e802399f854a152de974b930422094195",
+      "checkpoint_sha256": "639e7d02bde262d899f6be7d986df3096e5e42da2632e68f8826130fbc6332ca",
+      "report_sha256": "0aa25169158e63ad0662b5cc111e71698416753ee3ef5f4357a542f8a8b99296"
+    },
+    {
+      "seed": 314,
+      "directory": "artifacts\\denpar-synthetic-paired-change-crop-cnn-v1-seed314-gpu",
+      "best_epoch": 15,
+      "metrics": {
+        "mae_pixels": 19.554,
+        "rmse_pixels": 25.0493
+      },
+      "prediction_sha256": "77b952e1b1b1250681d96dbc5ce890db2dad5748cf44b01ba3a41c87656f38fb",
+      "checkpoint_sha256": "8a39a4b980409496cf6ab6178d18dff26d8d65f22a3730e18a221d3fa5ef893b",
+      "report_sha256": "523eeda9ea0d8a543f6b7a6e7d2169336cc63f3ad7a5f849229cbb0444fad9ac"
+    },
+    {
+      "seed": 2718,
+      "directory": "artifacts\\denpar-synthetic-paired-change-crop-cnn-v1-seed2718-gpu",
+      "best_epoch": 22,
+      "metrics": {
+        "mae_pixels": 21.1261,
+        "rmse_pixels": 26.6778
+      },
+      "prediction_sha256": "23283b0cd05e24330d27b031ec6d8f785a2d374e6394e8adfc25e28b16f939a5",
+      "checkpoint_sha256": "afa791df7c24e4e1488e5b6ce3299b491607157099746886eb9b0a4faba80ba2",
+      "report_sha256": "3eec441e2c448325a5d953eded32212cd6d915dc88c192b63319653a7a294582"
+    }
+  ],
+  "descriptive_seed_summary": {
+    "mae_mean_pixels": 20.4423,
+    "mae_sd_pixels": 0.8057,
+    "mae_min_pixels": 19.554,
+    "mae_max_pixels": 21.1261
+  },
+  "primary_error_strata": {
+    "by_transition": {
+      "mild -> moderate": {
+        "n": 98,
+        "mae_pixels": 21.4159,
+        "rmse_pixels": 27.1884,
+        "mean_signed_error_pixels": 10.8352
+      },
+      "moderate -> severe": {
+        "n": 59,
+        "mae_pixels": 19.3691,
+        "rmse_pixels": 26.1013,
+        "mean_signed_error_pixels": -2.7852
+      }
+    },
+    "by_delta_bin": {
+      "large_>=150": {
+        "n": 32,
+        "mae_pixels": 22.3922,
+        "rmse_pixels": 30.0936,
+        "mean_signed_error_pixels": -17.4147
+      },
+      "medium_100_149": {
+        "n": 70,
+        "mae_pixels": 17.6049,
+        "rmse_pixels": 22.4538,
+        "mean_signed_error_pixels": 3.0088
+      },
+      "small_<100": {
+        "n": 55,
+        "mae_pixels": 23.5026,
+        "rmse_pixels": 29.6542,
+        "mean_signed_error_pixels": 22.6213
+      }
+    }
+  },
+  "limitations": [
+    "The crop is selected from baseline-follow-up image differences, so the model requires both images and is not a baseline-only forecast.",
+    "Labels and follow-up images are procedurally synthetic; results recover generated edits only.",
+    "This does not establish clinical progression, treatment response, prognosis, diagnosis, or external validity."
+  ]
+}

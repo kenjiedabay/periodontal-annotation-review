@@ -1,0 +1,35 @@
+{
+  "status": "completed",
+  "evaluation_split": "Training preflight only",
+  "test_split_used": false,
+  "source_labels_modified": false,
+  "manifest_sha256": "eca26af6d4857a13cb7fa22ea09cbab0aae72be57f58419b6a14ce1eb2d5f0e8",
+  "context_cache": {
+    "padding": 0.3,
+    "size": 224,
+    "metadata_fields_required": [
+      "padding",
+      "context_padding",
+      "context_size",
+      "context_sampling"
+    ]
+  },
+  "control_vs_legacy": {
+    "regions_compared": 89,
+    "mean_absolute_pixel_difference_0_to_1": 0.0018577315671934505,
+    "max_absolute_pixel_difference_0_to_1": 0.0035565232392400503
+  },
+  "border_geometry": {
+    "edge_cases_checked": 14,
+    "jitter_bounds_failures": 0
+  },
+  "rng": {
+    "control_context_crop_consumes_global_torch_rng": false,
+    "jitter_rng": "dedicated torch.Generator seeded independently"
+  },
+  "visual_grid": "jitter_visual_grid.jpg",
+  "notes": [
+    "Control and jitter use the same context cache and interpolation path.",
+    "Direct 10%-padding Validation and upload crop geometry is not changed."
+  ]
+}

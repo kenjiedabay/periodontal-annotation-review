@@ -1,0 +1,54 @@
+{
+  "scope": "Validation only. Testing rows were not loaded.",
+  "status": "SYNTHETIC_DEMONSTRATION_ONLY",
+  "overall": {
+    "ridge": {
+      "n": 157,
+      "mae_pixels": 27.4628,
+      "rmse_pixels": 35.0061,
+      "mean_signed_error_pixels": -2.5787
+    },
+    "cnn": {
+      "n": 157,
+      "mae_pixels": 25.557,
+      "rmse_pixels": 33.0166,
+      "mean_signed_error_pixels": -9.2625
+    }
+  },
+  "by_synthetic_transition": {
+    "mild -> moderate": {
+      "ridge": {
+        "n": 98,
+        "mae_pixels": 22.7895,
+        "rmse_pixels": 27.4307,
+        "mean_signed_error_pixels": 6.0349
+      },
+      "cnn": {
+        "n": 98,
+        "mae_pixels": 19.9432,
+        "rmse_pixels": 24.6642,
+        "mean_signed_error_pixels": 2.6462
+      }
+    },
+    "moderate -> severe": {
+      "ridge": {
+        "n": 59,
+        "mae_pixels": 35.2253,
+        "rmse_pixels": 44.8449,
+        "mean_signed_error_pixels": -16.886
+      },
+      "cnn": {
+        "n": 59,
+        "mae_pixels": 34.8817,
+        "rmse_pixels": 43.4779,
+        "mean_signed_error_pixels": -29.0431
+      }
+    }
+  },
+  "head_to_head": {
+    "cnn_lower_absolute_error_pairs": 85,
+    "ridge_lower_absolute_error_pairs": 72,
+    "ties": 0
+  },
+  "interpretation": "Both models recover generated edits in synthetic pairs only; no clinical claim is supported."
+}

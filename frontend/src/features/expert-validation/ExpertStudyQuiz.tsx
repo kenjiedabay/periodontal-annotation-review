@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'react';
 import ExpertStudyEditor, { Radiograph } from './ExpertStudyEditor';
 import { purposeName, historicalNotice } from './ExpertStudyOverview';
-import { blankAssessment, post, validationRequest, validationAuth, VALIDATION_API, type Assessment, type Case, type Study } from './expertValidation';
+import { blankAssessment, post, validationRequest, validationAuth, VALIDATION_API, type Assessment, type Case, type Prediction, type Study } from './expertValidation';
 import '../../components/DatasetValidationQueue.css';
 import './ExpertStudyQuiz.css';
 
@@ -28,7 +28,7 @@ export default function ExpertStudyQuiz({ token, expertName, studies, onExit }: 
   const [caseId, setCaseId] = useState(''); const [assessment, setAssessment] = useState<Assessment>(blankAssessment);
   const [image, setImage] = useState(''); const [error, setError] = useState(''); const [message, setMessage] = useState('');
   const [busy, setBusy] = useState(false); const [loading, setLoading] = useState(true); const [reason, setReason] = useState('');
-  const [savedState, setSavedState] = useState('');
+  const [savedState, setSavedState] = useState(''); const [prediction, setPrediction] = useState<Prediction | null>(null);
   const [audit, setAudit] = useState<AnnotationAudit | null>(null);
   const [filter, setFilter] = useState<'all' | 'pending' | 'submitted'>('all');
   const key = (g: Group) => g.study.study_id + ':' + g.category;
@@ -47,7 +47,7 @@ export default function ExpertStudyQuiz({ token, expertName, studies, onExit }: 
   function open(row: Case) {
     const value = { ...blankAssessment(), ...(row.own_latest?.assessment || {}), quiz_answers: row.own_latest?.assessment.quiz_answers || {} };
     value.teeth = value.teeth.map(tooth => ({ ...tooth, annotation_provenance: !tooth.annotation_provenance || tooth.annotation_provenance === 'not_recorded' ? 'expert_created' : tooth.annotation_provenance, surfaces: tooth.surfaces.map(surface => ({ ...surface, annotation_provenance: !surface.annotation_provenance || surface.annotation_provenance === 'not_recorded' ? 'expert_created' : surface.annotation_provenance, rbl_percent: surface.rbl_percent ?? null, finding: surface.finding === 'uncertain' ? 'indeterminate' : surface.finding })) }));
-    setCaseId(row.case_id); setAssessment(value); setSavedState(JSON.stringify(value)); setReason(''); setError(''); setMessage('');
+    setCaseId(row.case_id); setAssessment(value); setSavedState(JSON.stringify(value)); setPrediction(null); setReason(''); setError(''); setMessage('');
   }
   function openSafely(row: Case) {
     if (JSON.stringify(assessment) !== savedState && !window.confirm('Open another image? Unsaved answers and annotation edits will be discarded.')) return;
@@ -83,8 +83,15 @@ export default function ExpertStudyQuiz({ token, expertName, studies, onExit }: 
       const rows = group.rows.map(r => r.case_id === caseId ? { ...r, own_latest: accepted, own_history: [...r.own_history, accepted] } : r);
       setGroups(prev => prev.map(g => key(g) === selected ? { ...g, rows } : g)); setAssessment(accepted.assessment);
       setSavedState(JSON.stringify(accepted.assessment));
-      setMessage(decision === 'draft' ? 'Draft saved.' : 'Review submitted.');
-      if (decision === 'submitted') { const next = rows.find(r => !done(r)); if (next) open(next); else setCaseId(''); }
+      if (decision === 'submitted') {
+        try {
+          const released = await request<Prediction>(`/studies/${group.study.study_id}/cases/${caseId}/predictions?preview=true`, { method: 'POST' });
+          setPrediction(released);
+          setMessage('Independent diagnosis submitted and locked. Model output is shown below as a separate comparison.');
+        } catch (e) {
+          setMessage(`Independent diagnosis submitted and locked. Model output is unavailable: ${e instanceof Error ? e.message : String(e)}`);
+        }
+      } else setMessage('Draft saved.');
     } catch (e) { setError(`Submission was not confirmed. Your answers are retained. ${e instanceof Error ? e.message : String(e)}`); }
     finally { setBusy(false); }
   }
@@ -127,7 +134,7 @@ export default function ExpertStudyQuiz({ token, expertName, studies, onExit }: 
       {audit && <section className="ev-annotation-audit"><div className="ev-question-heading"><div><span className="ev-step-pill">DATASET AUDIT</span><h2>My expert-label coverage</h2></div><button onClick={() => setAudit(null)}>Close</button></div><p>Descriptive counts only. They do not establish adequate class representation.</p><div className="ev-audit-grid"><AuditCard title="Images" data={audit.images} /><AuditCard title="Localized radiographic bone loss" data={audit.localized_radiographic_bone_loss} /><AuditCard title="Bone-loss pattern" data={audit.bone_loss_pattern} /><AuditCard title="Derived RBL" data={audit.derived_rbl} /><AuditCard title="Image-level MGI" data={audit.mgi_image_level} /><AuditCard title="Image-level BRAR" data={audit.brar_image_level} /></div><ul>{audit.limitations.map(item => <li key={item}>{item}</li>)}</ul></section>}</>}
     {group && <>{!current && <><section className="dv-summary"><div><strong>{submitted} / {group.rows.length}</strong><span>images with submitted reviews</span><progress value={submitted} max={group.rows.length || 1} /></div><div><strong>{names[group.category]}</strong><span>{group.study.title}</span></div><button onClick={() => { setSelected(''); setFilter('all'); }}>Choose another dataset</button></section>
       <div className="dv-toolbar"><label>Show<select aria-label="Show" value={filter} onChange={event => setFilter(event.target.value as typeof filter)}><option value="all">All images</option><option value="pending">Pending / in progress</option><option value="submitted">Submitted</option></select></label><button className="dv-primary" disabled={!nextPending} onClick={() => nextPending && open(nextPending)}>Resume next pending image</button></div>
-      <p className="dv-note">Personal completion remains separate from other experts, adjudication, and final model evaluation.</p>
+      <p className="dv-note">Personal completion remains separate from other experts, adjudication, and final model evaluation. After independent submissions are locked, the researcher releases the frozen model output for comparison.</p>
       <div className="dv-cases">{visible.map((row, index) => <button key={row.case_id} onClick={() => open(row)}><span className="dv-case-number">{index + 1}</span><div><strong>{row.case_id}</strong><small>{names[group.category]} | {row.status.replace(/_/g, ' ')}</small></div><span className={`dv-badge ${done(row) ? 'approved' : 'draft'}`}>{done(row) ? 'Submitted' : row.own_latest ? 'In progress' : 'Not started'}</span></button>)}</div>{!visible.length && <p>No images match this filter.</p>}
       {submitted === group.rows.length && <section className="dv-summary"><div><strong>Category complete</strong><span>{expertName} | {group.rows.length} assigned | {submitted} reviewed | {group.rows.length - submitted} remaining</span></div><div><strong>{correctionCount}</strong><span>requiring correction</span></div><div><strong>{awaitingAdjudication}</strong><span>awaiting adjudication</span></div></section>}</>}
       {current && <><div className="dv-toolbar ev-case-bar"><button disabled={busy} onClick={() => { if (JSON.stringify(assessment) !== savedState && !window.confirm('Return to queue? Unsaved answers and annotation edits will be discarded.')) return; setCaseId(''); setImage(''); setError(''); }}>← Queue</button><div><strong>Case {group.rows.indexOf(current) + 1} of {group.rows.length}</strong><small>{names[group.category]} validation</small></div><div className="ev-case-progress"><progress value={group.rows.indexOf(current) + 1} max={group.rows.length} /><span role="status">{JSON.stringify(assessment) === savedState ? 'All changes saved' : 'Unsaved changes'}</span></div><button disabled={busy || !image || current.review_locked} onClick={() => save('draft')}>Save progress</button></div>
@@ -137,6 +144,7 @@ export default function ExpertStudyQuiz({ token, expertName, studies, onExit }: 
       <section className={`ev-quiz-case ev-dataset-${group.category}`}><div className="ev-blind-note">Independent review: model predictions, source labels, and other experts are hidden.</div>
         {group.category === 'brar' && <p><strong>Age used for BRAR calculation:</strong> {current.age_years} years. Published BRAR measurements and grade remain hidden.</p>}
         {!image ? <p role="status">Waiting for image.</p> : group.category === 'gingivitis_mgi' ? <Radiograph key={caseId} image={image} width={current.width} height={current.height} value={assessment} severity={[]} label="Intraoral gingival photograph" /> : <ExpertStudyEditor key={caseId} image={image} width={current.width} height={current.height} value={assessment} onChange={setAssessment} severity={group.study.protocol.severity_categories} dataset={group.category} hasPriorReview={current.own_history.length > 0} />}
+        {prediction && <section className="ev-model-reveal" aria-label="Model output"><div className="ev-blind-note">MODEL OUTPUT — revealed after your diagnosis was submitted</div><h2>Frozen model result</h2><p>Review this output separately. It does not change your submitted diagnosis.</p><Radiograph image={image} width={current.width} height={current.height} value={blankAssessment()} severity={[]} model={prediction.output.segmentation.instances.map(i => ({ ...i, landmarks: prediction.output.landmarks?.instances.find(k => k.instance_id === i.instance_id)?.landmarks }))} label="Frozen model output" /></section>}
         <section className="ev-quiz-questions"><div className="ev-question-heading"><div><span className="ev-step-pill">STEP 2</span><h2>Validation checklist</h2></div><strong>{assessment.assessability === 'not_assessable' ? 'Marked not assessable' : `${answeredCount} of ${requiredKeys.length} answered`}</strong></div>
           <fieldset className="ev-quiz-question"><legend>1. Is this image suitable for the required {group.category === 'perio_kpt' ? 'periodontal landmarks' : group.category === 'gingivitis_mgi' ? 'visible gingival assessment' : 'tooth assessment'}?</legend>{[['assessable', 'Assessable'], ['partially_assessable', 'Partially assessable'], ['not_assessable', 'Not assessable']].map(([value, text]) => <label key={value}><input type="radio" name="assessability" checked={assessment.assessability === value} onChange={() => setAssessability(value as Assessment['assessability'])} />{text}</label>)}</fieldset>
           {assessment.assessability !== 'assessable' && <label>Reason<textarea value={assessment.uncertainty_reasons.filter(value => value !== 'Not yet assessed').join('\n')} onChange={event => setAssessment(current => ({ ...current, uncertainty_reasons: event.target.value.split('\n').filter(Boolean) }))} /></label>}
@@ -174,7 +182,7 @@ export default function ExpertStudyQuiz({ token, expertName, studies, onExit }: 
           {group.category !== 'gingivitis_mgi' && assessment.assessability !== 'not_assessable' && <label className="ev-check"><input type="checkbox" checked={assessment.cej_rule_confirmed} onChange={event => setAssessment(current => ({ ...current, cej_rule_confirmed: event.target.checked }))} />I did not use restoration or crown margins as CEJ.</label>}
         </section>
         {current.own_history.some(r => r.decision === 'submitted') && <label>Reason for revision<input value={reason} onChange={e => setReason(e.target.value)} /></label>}
-        {current.review_locked && <p className="ev-notice">This independent review is locked after comparison release. Corrections require adjudication.</p>}{submissionIssue && <p className="ev-notice" role="status">Before submitting: {submissionIssue}</p>}<div className="ev-form-actions ev-mobile-actions"><button disabled={busy || group.rows.indexOf(current) === 0} onClick={() => openSafely(group.rows[group.rows.indexOf(current) - 1])}>← Previous</button><button disabled={busy || !image || current.review_locked} onClick={() => save('draft')}>Save draft</button><button className="ev-primary" disabled={busy || !image || current.review_locked || Boolean(submissionIssue)} onClick={() => save('submitted')}>{busy ? 'Saving…' : 'Submit & next →'}</button></div>
+        {current.review_locked || prediction ? <p className="ev-notice">This independent review is locked after submission/reveal. Corrections require adjudication.</p> : null}{submissionIssue && <p className="ev-notice" role="status">Before submitting: {submissionIssue}</p>}<div className="ev-form-actions ev-mobile-actions"><button disabled={busy || group.rows.indexOf(current) === 0} onClick={() => openSafely(group.rows[group.rows.indexOf(current) - 1])}>← Previous</button><button disabled={busy || !image || current.review_locked || !!prediction} onClick={() => save('draft')}>Save draft</button>{prediction && <button disabled={busy} onClick={() => { const next = group.rows.find(r => !done(r)); if (next) open(next); else setCaseId(''); }}>Continue to next →</button>}<button className="ev-primary" disabled={busy || !image || current.review_locked || !!prediction || Boolean(submissionIssue)} onClick={() => save('submitted')}>{busy ? 'Saving…' : 'Submit diagnosis'}</button></div>
         <details><summary>My saved versions ({current.own_history.length})</summary>{current.own_history.map(r => <p key={r.record_id}>Version {r.version}: {r.decision} | {r.created_at}</p>)}</details>
       </section></>}
     </>}

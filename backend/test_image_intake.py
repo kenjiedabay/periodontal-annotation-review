@@ -38,7 +38,7 @@ def test_validation_endpoint_rejects_unrelated_image():
         files={"file": ("unrelated.jpg", encoded.tobytes(), "image/jpeg")},
     )
     assert response.status_code == 422
-    assert "periapical or panoramic radiograph" in response.json()["detail"]
+    assert "intraoral photograph" in response.json()["detail"]
 
 
 def test_plausible_looking_image_requires_dental_model_evidence(monkeypatch):
@@ -56,18 +56,14 @@ def test_plausible_looking_image_requires_dental_model_evidence(monkeypatch):
     assert response.status_code == 422
 
 
-def test_two_stage_intraoral_intake_uses_region_not_combined_confidence(monkeypatch):
+def test_two_stage_intraoral_intake_accepts_a_screened_photo_without_a_detected_region(monkeypatch):
     class TwoStageEvidence:
         @staticmethod
         def predict(_image_id, _image):
             return {
                 "model_status": "available",
-                "confidence_threshold": 0.7,
-                "detections": [{
-                    "region_confidence": 0.723,
-                    "grade_confidence": 0.305,
-                    "confidence": 0.220,
-                }],
+                "confidence_threshold": 0.8,
+                "detections": [],
             }
 
     monkeypatch.setattr(main, "gingivitis_service", TwoStageEvidence())

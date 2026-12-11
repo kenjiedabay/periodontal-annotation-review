@@ -1,0 +1,7 @@
+pair_id,baseline_id,sev_from,sev_to,target_simulated_abs_delta_px,predicted_simulated_abs_delta_px,record_provenance,evaluation_status,transition,delta_bin,crop_center_x_64,crop_center_y_64,absolute_error_pixels,baseline_file,followup_file
+101,1026,moderate,severe,193.8,123.7945,SYNTHETIC_PSEUDO_LONGITUDINAL,SYNTHETIC_DEMONSTRATION_ONLY,moderate -> severe,large_>=150,12,28,70.0055,baseline/Validation_1026.png,followup/0101_t1.png
+906,1026,moderate,severe,204.3,136.6925,SYNTHETIC_PSEUDO_LONGITUDINAL,SYNTHETIC_DEMONSTRATION_ONLY,moderate -> severe,large_>=150,12,28,67.6075,baseline/Validation_1026.png,followup/0906_t1.png
+386,550,mild,moderate,142.4,208.5062,SYNTHETIC_PSEUDO_LONGITUDINAL,SYNTHETIC_DEMONSTRATION_ONLY,mild -> moderate,medium_100_149,4,20,66.1062,baseline/Validation_550.png,followup/0386_t1.png
+840,895,mild,moderate,71.0,135.3690,SYNTHETIC_PSEUDO_LONGITUDINAL,SYNTHETIC_DEMONSTRATION_ONLY,mild -> moderate,small_<100,12,4,64.3690,baseline/Validation_895.png,followup/0840_t1.png
+771,66,mild,moderate,69.5,129.6417,SYNTHETIC_PSEUDO_LONGITUDINAL,SYNTHETIC_DEMONSTRATION_ONLY,mild -> moderate,small_<100,36,36,60.1417,baseline/Validation_66.png,followup/0771_t1.png
+782,813,moderate,severe,194.3,135.1850,SYNTHETIC_PSEUDO_LONGITUDINAL,SYNTHETIC_DEMONSTRATION_ONLY,moderate -> severe,large_>=150,44,36,59.1150,baseline/Validation_813.png,followup/0782_t1.png

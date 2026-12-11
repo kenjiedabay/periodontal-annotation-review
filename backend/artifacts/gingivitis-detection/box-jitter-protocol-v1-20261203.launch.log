@@ -1,0 +1,1177 @@
+{"stage": "crop_cache", "split": "Training", "completed": 500, "total": 8484}
+{"stage": "crop_cache", "split": "Training", "completed": 1000, "total": 8484}
+{"stage": "crop_cache", "split": "Training", "completed": 1500, "total": 8484}
+{"stage": "crop_cache", "split": "Training", "completed": 2000, "total": 8484}
+{"stage": "crop_cache", "split": "Training", "completed": 2500, "total": 8484}
+{"stage": "crop_cache", "split": "Training", "completed": 3000, "total": 8484}
+{"stage": "crop_cache", "split": "Training", "completed": 3500, "total": 8484}
+{"stage": "crop_cache", "split": "Training", "completed": 4000, "total": 8484}
+{"stage": "crop_cache", "split": "Training", "completed": 4500, "total": 8484}
+{"stage": "crop_cache", "split": "Training", "completed": 5000, "total": 8484}
+{"stage": "crop_cache", "split": "Training", "completed": 5500, "total": 8484}
+{"stage": "crop_cache", "split": "Training", "completed": 6000, "total": 8484}
+{"stage": "crop_cache", "split": "Training", "completed": 6500, "total": 8484}
+{"stage": "crop_cache", "split": "Training", "completed": 7000, "total": 8484}
+{"stage": "crop_cache", "split": "Training", "completed": 7500, "total": 8484}
+{"stage": "crop_cache", "split": "Training", "completed": 8000, "total": 8484}
+{"stage": "crop_cache", "split": "Validation", "completed": 500, "total": 2160}
+{"stage": "crop_cache", "split": "Validation", "completed": 1000, "total": 2160}
+{"stage": "crop_cache", "split": "Validation", "completed": 1500, "total": 2160}
+{"stage": "crop_cache", "split": "Validation", "completed": 2000, "total": 2160}
+{"stage": "classifier", "epoch": 0, "warm_start": true, "accuracy": 0.44907407407407407, "macro_f1": 0.36140721124938263, "grade_mae": 0.6550925925925926}
+{"stage": "classifier", "epoch": 1, "train_loss": 0.41312003469624314, "accuracy": 0.42824074074074076, "macro_f1": 0.3473902147035507, "grade_mae": 0.7106481481481481}
+{"stage": "classifier", "epoch": 2, "train_loss": 0.3820615190795137, "accuracy": 0.3587962962962963, "macro_f1": 0.29194576071286604, "grade_mae": 0.7620370370370371}
+{"stage": "classifier", "epoch": 3, "train_loss": 0.34332605172124064, "accuracy": 0.35, "macro_f1": 0.3079572320282621, "grade_mae": 0.7958333333333333}
+{"stage": "classifier", "epoch": 4, "train_loss": 0.2954774679661695, "accuracy": 0.36435185185185187, "macro_f1": 0.30825654530453495, "grade_mae": 0.825925925925926}
+{"stage": "classifier", "epoch": 5, "train_loss": 0.26032210242445186, "accuracy": 0.4222222222222222, "macro_f1": 0.3482486745061763, "grade_mae": 0.6925925925925925}
+{
+  "best_detector": {
+    "epoch": 2,
+    "threshold": 0.8,
+    "region_recall": 0.9819444444444444
+  },
+  "best_classifier": {
+    "epoch": 0,
+    "metrics": {
+      "accuracy": 0.44907407407407407,
+      "macro_f1": 0.36140721124938263,
+      "mean_absolute_grade_error": 0.6550925925925926,
+      "per_class": {
+        "MGI0": {
+          "precision": 0.3333333333333333,
+          "recall": 0.034482758620689655,
+          "f1": 0.0625,
+          "support": 29
+        },
+        "MGI1": {
+          "precision": 0.2916666666666667,
+          "recall": 0.3684210526315789,
+          "f1": 0.32558139534883723,
+          "support": 304
+        },
+        "MGI2": {
+          "precision": 0.4567901234567901,
+          "recall": 0.5285714285714286,
+          "f1": 0.4900662251655629,
+          "support": 770
+        },
+        "MGI3": {
+          "precision": 0.4773371104815864,
+          "recall": 0.45113788487282463,
+          "f1": 0.4638678596008259,
+          "support": 747
+        },
+        "MGI4": {
+          "precision": 0.6420454545454546,
+          "recall": 0.36451612903225805,
+          "f1": 0.46502057613168724,
+          "support": 310
+        }
+      },
+      "confusion_matrix_rows_truth": [
+        [
+          1,
+          17,
+          11,
+          0,
+          0
+        ],
+        [
+          1,
+          112,
+          116,
+          73,
+          2
+        ],
+        [
+          1,
+          191,
+          407,
+          154,
+          17
+        ],
+        [
+          0,
+          59,
+          307,
+          337,
+          44
+        ],
+        [
+          0,
+          5,
+          50,
+          142,
+          113
+        ]
+      ]
+    }
+  },
+  "connected_macro_f1": 0.33984210847513163,
+  "legacy": {
+    "macro_f1": 0.27024997403326223,
+    "region_recall": 0.8078703703703703,
+    "threshold": 0.45
+  },
+  "promotion_gate": {
+    "region_recall_improved": true,
+    "macro_f1_improved": true,
+    "promote_to_frontend": true
+  },
+  "thermal": {
+    "max_temperature_c": 70,
+    "max_vram_mib": 2047,
+    "events": []
+  },
+  "runtime_seconds": 740.4984675999731
+}
+{"stage": "classifier", "epoch": 0, "warm_start": true, "accuracy": 0.44907407407407407, "macro_f1": 0.36140721124938263, "grade_mae": 0.6550925925925926}
+{"stage": "classifier", "epoch": 1, "train_loss": 0.49490316501220516, "accuracy": 0.39537037037037037, "macro_f1": 0.28495804485497234, "grade_mae": 0.7189814814814814}
+{"stage": "classifier", "epoch": 2, "train_loss": 0.4727072574885776, "accuracy": 0.20416666666666666, "macro_f1": 0.16214730150113071, "grade_mae": 1.1078703703703703}
+{"stage": "classifier", "epoch": 3, "train_loss": 0.4532113868862447, "accuracy": 0.2662037037037037, "macro_f1": 0.22335137083155332, "grade_mae": 0.9300925925925926}
+{"stage": "classifier", "epoch": 4, "train_loss": 0.4374700070213239, "accuracy": 0.38657407407407407, "macro_f1": 0.30714204777722537, "grade_mae": 0.7476851851851852}
+{"stage": "classifier", "epoch": 5, "train_loss": 0.4257239034564257, "accuracy": 0.40879629629629627, "macro_f1": 0.32893606493983835, "grade_mae": 0.6888888888888889}
+{
+  "best_detector": {
+    "epoch": 2,
+    "threshold": 0.8,
+    "region_recall": 0.9819444444444444
+  },
+  "best_classifier": {
+    "epoch": 0,
+    "metrics": {
+      "accuracy": 0.44907407407407407,
+      "macro_f1": 0.36140721124938263,
+      "mean_absolute_grade_error": 0.6550925925925926,
+      "per_class": {
+        "MGI0": {
+          "precision": 0.3333333333333333,
+          "recall": 0.034482758620689655,
+          "f1": 0.0625,
+          "support": 29
+        },
+        "MGI1": {
+          "precision": 0.2916666666666667,
+          "recall": 0.3684210526315789,
+          "f1": 0.32558139534883723,
+          "support": 304
+        },
+        "MGI2": {
+          "precision": 0.4567901234567901,
+          "recall": 0.5285714285714286,
+          "f1": 0.4900662251655629,
+          "support": 770
+        },
+        "MGI3": {
+          "precision": 0.4773371104815864,
+          "recall": 0.45113788487282463,
+          "f1": 0.4638678596008259,
+          "support": 747
+        },
+        "MGI4": {
+          "precision": 0.6420454545454546,
+          "recall": 0.36451612903225805,
+          "f1": 0.46502057613168724,
+          "support": 310
+        }
+      },
+      "confusion_matrix_rows_truth": [
+        [
+          1,
+          17,
+          11,
+          0,
+          0
+        ],
+        [
+          1,
+          112,
+          116,
+          73,
+          2
+        ],
+        [
+          1,
+          191,
+          407,
+          154,
+          17
+        ],
+        [
+          0,
+          59,
+          307,
+          337,
+          44
+        ],
+        [
+          0,
+          5,
+          50,
+          142,
+          113
+        ]
+      ]
+    }
+  },
+  "connected_macro_f1": 0.33984210847513163,
+  "legacy": {
+    "macro_f1": 0.27024997403326223,
+    "region_recall": 0.8078703703703703,
+    "threshold": 0.45
+  },
+  "promotion_gate": {
+    "region_recall_improved": true,
+    "macro_f1_improved": true,
+    "promote_to_frontend": true
+  },
+  "thermal": {
+    "max_temperature_c": 73,
+    "max_vram_mib": 2165,
+    "events": [
+      {
+        "event": "thermal_pause",
+        "temperature_c": 73,
+        "time": 1796274295.951296
+      },
+      {
+        "event": "thermal_resume",
+        "temperature_c": 65,
+        "time": 1796274298.0048535
+      },
+      {
+        "event": "thermal_pause",
+        "temperature_c": 72,
+        "time": 1796274320.7252107
+      },
+      {
+        "event": "thermal_resume",
+        "temperature_c": 64,
+        "time": 1796274324.82847
+      },
+      {
+        "event": "thermal_pause",
+        "temperature_c": 72,
+        "time": 1796274353.7058628
+      },
+      {
+        "event": "thermal_resume",
+        "temperature_c": 63,
+        "time": 1796274357.808261
+      },
+      {
+        "event": "thermal_pause",
+        "temperature_c": 72,
+        "time": 1796274399.0955732
+      },
+      {
+        "event": "thermal_resume",
+        "temperature_c": 65,
+        "time": 1796274401.149937
+      }
+    ]
+  },
+  "runtime_seconds": 468.55537299998105
+}
+{"stage": "classifier", "epoch": 0, "warm_start": true, "accuracy": 0.44907407407407407, "macro_f1": 0.36140721124938263, "grade_mae": 0.6550925925925926}
+{"stage": "classifier", "epoch": 1, "train_loss": 0.43208108702060644, "accuracy": 0.42268518518518516, "macro_f1": 0.3178858654344129, "grade_mae": 0.6560185185185186}
+{"stage": "classifier", "epoch": 2, "train_loss": 0.3794921018926886, "accuracy": 0.3375, "macro_f1": 0.27097934942008306, "grade_mae": 0.8208333333333333}
+{"stage": "classifier", "epoch": 3, "train_loss": 0.34275414498624607, "accuracy": 0.3814814814814815, "macro_f1": 0.3324740634107908, "grade_mae": 0.7638888888888888}
+{"stage": "classifier", "epoch": 4, "train_loss": 0.29231247022439305, "accuracy": 0.37592592592592594, "macro_f1": 0.3092522508898611, "grade_mae": 0.7643518518518518}
+{"stage": "classifier", "epoch": 5, "train_loss": 0.2541293559101342, "accuracy": 0.3337962962962963, "macro_f1": 0.2676848727312116, "grade_mae": 0.8518518518518519}
+{
+  "best_detector": {
+    "epoch": 2,
+    "threshold": 0.8,
+    "region_recall": 0.9819444444444444
+  },
+  "best_classifier": {
+    "epoch": 0,
+    "metrics": {
+      "accuracy": 0.44907407407407407,
+      "macro_f1": 0.36140721124938263,
+      "mean_absolute_grade_error": 0.6550925925925926,
+      "per_class": {
+        "MGI0": {
+          "precision": 0.3333333333333333,
+          "recall": 0.034482758620689655,
+          "f1": 0.0625,
+          "support": 29
+        },
+        "MGI1": {
+          "precision": 0.2916666666666667,
+          "recall": 0.3684210526315789,
+          "f1": 0.32558139534883723,
+          "support": 304
+        },
+        "MGI2": {
+          "precision": 0.4567901234567901,
+          "recall": 0.5285714285714286,
+          "f1": 0.4900662251655629,
+          "support": 770
+        },
+        "MGI3": {
+          "precision": 0.4773371104815864,
+          "recall": 0.45113788487282463,
+          "f1": 0.4638678596008259,
+          "support": 747
+        },
+        "MGI4": {
+          "precision": 0.6420454545454546,
+          "recall": 0.36451612903225805,
+          "f1": 0.46502057613168724,
+          "support": 310
+        }
+      },
+      "confusion_matrix_rows_truth": [
+        [
+          1,
+          17,
+          11,
+          0,
+          0
+        ],
+        [
+          1,
+          112,
+          116,
+          73,
+          2
+        ],
+        [
+          1,
+          191,
+          407,
+          154,
+          17
+        ],
+        [
+          0,
+          59,
+          307,
+          337,
+          44
+        ],
+        [
+          0,
+          5,
+          50,
+          142,
+          113
+        ]
+      ]
+    }
+  },
+  "connected_macro_f1": 0.33984210847513163,
+  "legacy": {
+    "macro_f1": 0.27024997403326223,
+    "region_recall": 0.8078703703703703,
+    "threshold": 0.45
+  },
+  "promotion_gate": {
+    "region_recall_improved": true,
+    "macro_f1_improved": true,
+    "promote_to_frontend": true
+  },
+  "thermal": {
+    "max_temperature_c": 74,
+    "max_vram_mib": 2053,
+    "events": [
+      {
+        "event": "thermal_pause",
+        "temperature_c": 72,
+        "time": 1796274687.5527215
+      },
+      {
+        "event": "thermal_resume",
+        "temperature_c": 64,
+        "time": 1796274691.6820443
+      },
+      {
+        "event": "thermal_pause",
+        "temperature_c": 74,
+        "time": 1796274734.983068
+      },
+      {
+        "event": "thermal_resume",
+        "temperature_c": 65,
+        "time": 1796274739.1062355
+      },
+      {
+        "event": "thermal_pause",
+        "temperature_c": 72,
+        "time": 1796274749.440704
+      },
+      {
+        "event": "thermal_resume",
+        "temperature_c": 65,
+        "time": 1796274753.5792391
+      },
+      {
+        "event": "thermal_pause",
+        "temperature_c": 72,
+        "time": 1796274761.8362172
+      },
+      {
+        "event": "thermal_resume",
+        "temperature_c": 64,
+        "time": 1796274765.9692113
+      },
+      {
+        "event": "thermal_pause",
+        "temperature_c": 72,
+        "time": 1796274784.5216877
+      },
+      {
+        "event": "thermal_resume",
+        "temperature_c": 64,
+        "time": 1796274788.6507926
+      },
+      {
+        "event": "thermal_pause",
+        "temperature_c": 73,
+        "time": 1796274803.0778615
+      },
+      {
+        "event": "thermal_resume",
+        "temperature_c": 65,
+        "time": 1796274807.2034805
+      },
+      {
+        "event": "thermal_pause",
+        "temperature_c": 74,
+        "time": 1796274823.6615486
+      },
+      {
+        "event": "thermal_resume",
+        "temperature_c": 64,
+        "time": 1796274829.8436022
+      },
+      {
+        "event": "thermal_pause",
+        "temperature_c": 73,
+        "time": 1796274842.2436595
+      },
+      {
+        "event": "thermal_resume",
+        "temperature_c": 64,
+        "time": 1796274846.3694623
+      },
+      {
+        "event": "thermal_pause",
+        "temperature_c": 72,
+        "time": 1796274864.8952105
+      },
+      {
+        "event": "thermal_resume",
+        "temperature_c": 64,
+        "time": 1796274869.029857
+      },
+      {
+        "event": "thermal_pause",
+        "temperature_c": 72,
+        "time": 1796274883.444966
+      },
+      {
+        "event": "thermal_resume",
+        "temperature_c": 65,
+        "time": 1796274885.48791
+      },
+      {
+        "event": "thermal_pause",
+        "temperature_c": 73,
+        "time": 1796274901.952471
+      },
+      {
+        "event": "thermal_resume",
+        "temperature_c": 64,
+        "time": 1796274906.0835836
+      }
+    ]
+  },
+  "runtime_seconds": 476.6200875000213
+}
+{"stage": "classifier", "epoch": 0, "warm_start": true, "accuracy": 0.44907407407407407, "macro_f1": 0.36140721124938263, "grade_mae": 0.6550925925925926}
+{"stage": "classifier", "epoch": 1, "train_loss": 0.49522660501483695, "accuracy": 0.3527777777777778, "macro_f1": 0.2515618710017055, "grade_mae": 0.7398148148148148}
+{"stage": "classifier", "epoch": 2, "train_loss": 0.47026299422855883, "accuracy": 0.20694444444444443, "macro_f1": 0.16667598370416384, "grade_mae": 1.1}
+{"stage": "classifier", "epoch": 3, "train_loss": 0.4485594441381102, "accuracy": 0.30972222222222223, "macro_f1": 0.2451514305156926, "grade_mae": 0.8842592592592593}
+{"stage": "classifier", "epoch": 4, "train_loss": 0.4310895258143348, "accuracy": 0.3296296296296296, "macro_f1": 0.28314481773723366, "grade_mae": 0.8291666666666667}
+{"stage": "classifier", "epoch": 5, "train_loss": 0.43277207398594214, "accuracy": 0.27824074074074073, "macro_f1": 0.23547372772135552, "grade_mae": 0.9287037037037037}
+{
+  "best_detector": {
+    "epoch": 2,
+    "threshold": 0.8,
+    "region_recall": 0.9819444444444444
+  },
+  "best_classifier": {
+    "epoch": 0,
+    "metrics": {
+      "accuracy": 0.44907407407407407,
+      "macro_f1": 0.36140721124938263,
+      "mean_absolute_grade_error": 0.6550925925925926,
+      "per_class": {
+        "MGI0": {
+          "precision": 0.3333333333333333,
+          "recall": 0.034482758620689655,
+          "f1": 0.0625,
+          "support": 29
+        },
+        "MGI1": {
+          "precision": 0.2916666666666667,
+          "recall": 0.3684210526315789,
+          "f1": 0.32558139534883723,
+          "support": 304
+        },
+        "MGI2": {
+          "precision": 0.4567901234567901,
+          "recall": 0.5285714285714286,
+          "f1": 0.4900662251655629,
+          "support": 770
+        },
+        "MGI3": {
+          "precision": 0.4773371104815864,
+          "recall": 0.45113788487282463,
+          "f1": 0.4638678596008259,
+          "support": 747
+        },
+        "MGI4": {
+          "precision": 0.6420454545454546,
+          "recall": 0.36451612903225805,
+          "f1": 0.46502057613168724,
+          "support": 310
+        }
+      },
+      "confusion_matrix_rows_truth": [
+        [
+          1,
+          17,
+          11,
+          0,
+          0
+        ],
+        [
+          1,
+          112,
+          116,
+          73,
+          2
+        ],
+        [
+          1,
+          191,
+          407,
+          154,
+          17
+        ],
+        [
+          0,
+          59,
+          307,
+          337,
+          44
+        ],
+        [
+          0,
+          5,
+          50,
+          142,
+          113
+        ]
+      ]
+    }
+  },
+  "connected_macro_f1": 0.33984210847513163,
+  "legacy": {
+    "macro_f1": 0.27024997403326223,
+    "region_recall": 0.8078703703703703,
+    "threshold": 0.45
+  },
+  "promotion_gate": {
+    "region_recall_improved": true,
+    "macro_f1_improved": true,
+    "promote_to_frontend": true
+  },
+  "thermal": {
+    "max_temperature_c": 74,
+    "max_vram_mib": 1606,
+    "events": [
+      {
+        "event": "thermal_pause",
+        "temperature_c": 74,
+        "time": 1796275162.3472266
+      },
+      {
+        "event": "thermal_resume",
+        "temperature_c": 65,
+        "time": 1796275166.4565358
+      },
+      {
+        "event": "thermal_pause",
+        "temperature_c": 73,
+        "time": 1796275219.9045646
+      },
+      {
+        "event": "thermal_resume",
+        "temperature_c": 64,
+        "time": 1796275224.0112336
+      },
+      {
+        "event": "thermal_pause",
+        "temperature_c": 72,
+        "time": 1796275226.0670667
+      },
+      {
+        "event": "thermal_resume",
+        "temperature_c": 64,
+        "time": 1796275230.1861737
+      },
+      {
+        "event": "thermal_pause",
+        "temperature_c": 73,
+        "time": 1796275254.8499224
+      },
+      {
+        "event": "thermal_resume",
+        "temperature_c": 64,
+        "time": 1796275258.9584618
+      },
+      {
+        "event": "thermal_pause",
+        "temperature_c": 72,
+        "time": 1796275263.1004
+      },
+      {
+        "event": "thermal_resume",
+        "temperature_c": 64,
+        "time": 1796275267.2068577
+      },
+      {
+        "event": "thermal_pause",
+        "temperature_c": 72,
+        "time": 1796275298.089989
+      },
+      {
+        "event": "thermal_resume",
+        "temperature_c": 65,
+        "time": 1796275302.208706
+      },
+      {
+        "event": "thermal_pause",
+        "temperature_c": 72,
+        "time": 1796275310.4587548
+      },
+      {
+        "event": "thermal_resume",
+        "temperature_c": 65,
+        "time": 1796275312.5213501
+      },
+      {
+        "event": "thermal_pause",
+        "temperature_c": 72,
+        "time": 1796275320.7586842
+      },
+      {
+        "event": "thermal_resume",
+        "temperature_c": 65,
+        "time": 1796275324.860423
+      },
+      {
+        "event": "thermal_pause",
+        "temperature_c": 72,
+        "time": 1796275341.3207302
+      },
+      {
+        "event": "thermal_resume",
+        "temperature_c": 65,
+        "time": 1796275345.4587846
+      },
+      {
+        "event": "thermal_pause",
+        "temperature_c": 73,
+        "time": 1796275357.801409
+      },
+      {
+        "event": "thermal_resume",
+        "temperature_c": 65,
+        "time": 1796275361.9203281
+      },
+      {
+        "event": "thermal_pause",
+        "temperature_c": 72,
+        "time": 1796275378.4166949
+      },
+      {
+        "event": "thermal_resume",
+        "temperature_c": 64,
+        "time": 1796275382.5461972
+      },
+      {
+        "event": "thermal_pause",
+        "temperature_c": 73,
+        "time": 1796275390.780148
+      },
+      {
+        "event": "thermal_resume",
+        "temperature_c": 64,
+        "time": 1796275394.8967602
+      }
+    ]
+  },
+  "runtime_seconds": 461.4484771999996
+}
+{"stage": "classifier", "epoch": 0, "warm_start": true, "accuracy": 0.44907407407407407, "macro_f1": 0.36140721124938263, "grade_mae": 0.6550925925925926}
+{"stage": "classifier", "epoch": 1, "train_loss": 0.4279544445529945, "accuracy": 0.40879629629629627, "macro_f1": 0.35291692138073805, "grade_mae": 0.7078703703703704}
+{"stage": "classifier", "epoch": 2, "train_loss": 0.3895995673318367, "accuracy": 0.40925925925925927, "macro_f1": 0.3535917328888557, "grade_mae": 0.7180555555555556}
+{"stage": "classifier", "epoch": 3, "train_loss": 0.3377108447632547, "accuracy": 0.40694444444444444, "macro_f1": 0.33647742595576285, "grade_mae": 0.7143518518518519}
+{"stage": "classifier", "epoch": 4, "train_loss": 0.2951787968644988, "accuracy": 0.4361111111111111, "macro_f1": 0.34285748971244623, "grade_mae": 0.662962962962963}
+{"stage": "classifier", "epoch": 5, "train_loss": 0.25111582763001966, "accuracy": 0.42916666666666664, "macro_f1": 0.34899118308581584, "grade_mae": 0.6824074074074075}
+{
+  "best_detector": {
+    "epoch": 2,
+    "threshold": 0.8,
+    "region_recall": 0.9819444444444444
+  },
+  "best_classifier": {
+    "epoch": 0,
+    "metrics": {
+      "accuracy": 0.44907407407407407,
+      "macro_f1": 0.36140721124938263,
+      "mean_absolute_grade_error": 0.6550925925925926,
+      "per_class": {
+        "MGI0": {
+          "precision": 0.3333333333333333,
+          "recall": 0.034482758620689655,
+          "f1": 0.0625,
+          "support": 29
+        },
+        "MGI1": {
+          "precision": 0.2916666666666667,
+          "recall": 0.3684210526315789,
+          "f1": 0.32558139534883723,
+          "support": 304
+        },
+        "MGI2": {
+          "precision": 0.4567901234567901,
+          "recall": 0.5285714285714286,
+          "f1": 0.4900662251655629,
+          "support": 770
+        },
+        "MGI3": {
+          "precision": 0.4773371104815864,
+          "recall": 0.45113788487282463,
+          "f1": 0.4638678596008259,
+          "support": 747
+        },
+        "MGI4": {
+          "precision": 0.6420454545454546,
+          "recall": 0.36451612903225805,
+          "f1": 0.46502057613168724,
+          "support": 310
+        }
+      },
+      "confusion_matrix_rows_truth": [
+        [
+          1,
+          17,
+          11,
+          0,
+          0
+        ],
+        [
+          1,
+          112,
+          116,
+          73,
+          2
+        ],
+        [
+          1,
+          191,
+          407,
+          154,
+          17
+        ],
+        [
+          0,
+          59,
+          307,
+          337,
+          44
+        ],
+        [
+          0,
+          5,
+          50,
+          142,
+          113
+        ]
+      ]
+    }
+  },
+  "connected_macro_f1": 0.33984210847513163,
+  "legacy": {
+    "macro_f1": 0.27024997403326223,
+    "region_recall": 0.8078703703703703,
+    "threshold": 0.45
+  },
+  "promotion_gate": {
+    "region_recall_improved": true,
+    "macro_f1_improved": true,
+    "promote_to_frontend": true
+  },
+  "thermal": {
+    "max_temperature_c": 73,
+    "max_vram_mib": 1446,
+    "events": [
+      {
+        "event": "thermal_pause",
+        "temperature_c": 72,
+        "time": 1796275534.8366876
+      },
+      {
+        "event": "thermal_resume",
+        "temperature_c": 63,
+        "time": 1796275538.9499438
+      },
+      {
+        "event": "thermal_pause",
+        "temperature_c": 72,
+        "time": 1796275588.3039272
+      },
+      {
+        "event": "thermal_resume",
+        "temperature_c": 63,
+        "time": 1796275592.4215589
+      },
+      {
+        "event": "thermal_pause",
+        "temperature_c": 72,
+        "time": 1796275641.8161817
+      },
+      {
+        "event": "thermal_resume",
+        "temperature_c": 65,
+        "time": 1796275643.8690438
+      },
+      {
+        "event": "thermal_pause",
+        "temperature_c": 72,
+        "time": 1796275705.5715742
+      },
+      {
+        "event": "thermal_resume",
+        "temperature_c": 65,
+        "time": 1796275707.6210978
+      },
+      {
+        "event": "thermal_pause",
+        "temperature_c": 72,
+        "time": 1796275711.7330713
+      },
+      {
+        "event": "thermal_resume",
+        "temperature_c": 65,
+        "time": 1796275713.7850227
+      },
+      {
+        "event": "thermal_pause",
+        "temperature_c": 72,
+        "time": 1796275724.076462
+      },
+      {
+        "event": "thermal_resume",
+        "temperature_c": 65,
+        "time": 1796275726.1422446
+      },
+      {
+        "event": "thermal_pause",
+        "temperature_c": 72,
+        "time": 1796275730.279925
+      },
+      {
+        "event": "thermal_resume",
+        "temperature_c": 64,
+        "time": 1796275734.3936357
+      },
+      {
+        "event": "thermal_pause",
+        "temperature_c": 72,
+        "time": 1796275744.6918395
+      },
+      {
+        "event": "thermal_resume",
+        "temperature_c": 64,
+        "time": 1796275746.751964
+      },
+      {
+        "event": "thermal_pause",
+        "temperature_c": 73,
+        "time": 1796275761.1474988
+      },
+      {
+        "event": "thermal_resume",
+        "temperature_c": 64,
+        "time": 1796275765.258499
+      },
+      {
+        "event": "thermal_pause",
+        "temperature_c": 73,
+        "time": 1796275787.89216
+      },
+      {
+        "event": "thermal_resume",
+        "temperature_c": 65,
+        "time": 1796275792.0113404
+      },
+      {
+        "event": "thermal_pause",
+        "temperature_c": 72,
+        "time": 1796275814.618082
+      },
+      {
+        "event": "thermal_resume",
+        "temperature_c": 64,
+        "time": 1796275818.7381282
+      },
+      {
+        "event": "thermal_pause",
+        "temperature_c": 72,
+        "time": 1796275833.174031
+      },
+      {
+        "event": "thermal_resume",
+        "temperature_c": 63,
+        "time": 1796275837.2981966
+      }
+    ]
+  },
+  "runtime_seconds": 444.91356509999605
+}
+{"stage": "classifier", "epoch": 0, "warm_start": true, "accuracy": 0.44907407407407407, "macro_f1": 0.36140721124938263, "grade_mae": 0.6550925925925926}
+{"stage": "classifier", "epoch": 1, "train_loss": 0.4936807149154767, "accuracy": 0.41203703703703703, "macro_f1": 0.32078812955509106, "grade_mae": 0.6842592592592592}
+{"stage": "classifier", "epoch": 2, "train_loss": 0.47203439872592634, "accuracy": 0.3263888888888889, "macro_f1": 0.2904364728767682, "grade_mae": 0.8361111111111111}
+{"stage": "classifier", "epoch": 3, "train_loss": 0.45343136882826884, "accuracy": 0.42824074074074076, "macro_f1": 0.30878892877022796, "grade_mae": 0.6597222222222222}
+{"stage": "classifier", "epoch": 4, "train_loss": 0.433537835006211, "accuracy": 0.3560185185185185, "macro_f1": 0.27877554419139194, "grade_mae": 0.774537037037037}
+{"stage": "classifier", "epoch": 5, "train_loss": 0.420923153755804, "accuracy": 0.36157407407407405, "macro_f1": 0.3276064012838734, "grade_mae": 0.7606481481481482}
+{
+  "best_detector": {
+    "epoch": 2,
+    "threshold": 0.8,
+    "region_recall": 0.9819444444444444
+  },
+  "best_classifier": {
+    "epoch": 0,
+    "metrics": {
+      "accuracy": 0.44907407407407407,
+      "macro_f1": 0.36140721124938263,
+      "mean_absolute_grade_error": 0.6550925925925926,
+      "per_class": {
+        "MGI0": {
+          "precision": 0.3333333333333333,
+          "recall": 0.034482758620689655,
+          "f1": 0.0625,
+          "support": 29
+        },
+        "MGI1": {
+          "precision": 0.2916666666666667,
+          "recall": 0.3684210526315789,
+          "f1": 0.32558139534883723,
+          "support": 304
+        },
+        "MGI2": {
+          "precision": 0.4567901234567901,
+          "recall": 0.5285714285714286,
+          "f1": 0.4900662251655629,
+          "support": 770
+        },
+        "MGI3": {
+          "precision": 0.4773371104815864,
+          "recall": 0.45113788487282463,
+          "f1": 0.4638678596008259,
+          "support": 747
+        },
+        "MGI4": {
+          "precision": 0.6420454545454546,
+          "recall": 0.36451612903225805,
+          "f1": 0.46502057613168724,
+          "support": 310
+        }
+      },
+      "confusion_matrix_rows_truth": [
+        [
+          1,
+          17,
+          11,
+          0,
+          0
+        ],
+        [
+          1,
+          112,
+          116,
+          73,
+          2
+        ],
+        [
+          1,
+          191,
+          407,
+          154,
+          17
+        ],
+        [
+          0,
+          59,
+          307,
+          337,
+          44
+        ],
+        [
+          0,
+          5,
+          50,
+          142,
+          113
+        ]
+      ]
+    }
+  },
+  "connected_macro_f1": 0.33984210847513163,
+  "legacy": {
+    "macro_f1": 0.27024997403326223,
+    "region_recall": 0.8078703703703703,
+    "threshold": 0.45
+  },
+  "promotion_gate": {
+    "region_recall_improved": true,
+    "macro_f1_improved": true,
+    "promote_to_frontend": true
+  },
+  "thermal": {
+    "max_temperature_c": 74,
+    "max_vram_mib": 1446,
+    "events": [
+      {
+        "event": "thermal_pause",
+        "temperature_c": 72,
+        "time": 1796276007.0914927
+      },
+      {
+        "event": "thermal_resume",
+        "temperature_c": 63,
+        "time": 1796276011.2142875
+      },
+      {
+        "event": "thermal_pause",
+        "temperature_c": 72,
+        "time": 1796276060.5851057
+      },
+      {
+        "event": "thermal_resume",
+        "temperature_c": 63,
+        "time": 1796276064.7029839
+      },
+      {
+        "event": "thermal_pause",
+        "temperature_c": 74,
+        "time": 1796276112.1422815
+      },
+      {
+        "event": "thermal_resume",
+        "temperature_c": 65,
+        "time": 1796276116.2656248
+      },
+      {
+        "event": "thermal_pause",
+        "temperature_c": 74,
+        "time": 1796276159.5044723
+      },
+      {
+        "event": "thermal_resume",
+        "temperature_c": 65,
+        "time": 1796276163.5995562
+      },
+      {
+        "event": "thermal_pause",
+        "temperature_c": 72,
+        "time": 1796276175.9381263
+      },
+      {
+        "event": "thermal_resume",
+        "temperature_c": 64,
+        "time": 1796276180.072424
+      },
+      {
+        "event": "thermal_pause",
+        "temperature_c": 72,
+        "time": 1796276186.2362933
+      },
+      {
+        "event": "thermal_resume",
+        "temperature_c": 64,
+        "time": 1796276190.3513055
+      },
+      {
+        "event": "thermal_pause",
+        "temperature_c": 73,
+        "time": 1796276202.6900942
+      },
+      {
+        "event": "thermal_resume",
+        "temperature_c": 65,
+        "time": 1796276206.8197782
+      },
+      {
+        "event": "thermal_pause",
+        "temperature_c": 72,
+        "time": 1796276212.9865606
+      },
+      {
+        "event": "thermal_resume",
+        "temperature_c": 63,
+        "time": 1796276217.1108162
+      },
+      {
+        "event": "thermal_pause",
+        "temperature_c": 73,
+        "time": 1796276258.3012555
+      },
+      {
+        "event": "thermal_resume",
+        "temperature_c": 65,
+        "time": 1796276262.4227128
+      },
+      {
+        "event": "thermal_pause",
+        "temperature_c": 72,
+        "time": 1796276283.0248837
+      },
+      {
+        "event": "thermal_resume",
+        "temperature_c": 64,
+        "time": 1796276287.1572945
+      },
+      {
+        "event": "thermal_pause",
+        "temperature_c": 72,
+        "time": 1796276301.5754554
+      },
+      {
+        "event": "thermal_resume",
+        "temperature_c": 64,
+        "time": 1796276305.7032917
+      },
+      {
+        "event": "thermal_pause",
+        "temperature_c": 72,
+        "time": 1796276324.2247877
+      },
+      {
+        "event": "thermal_resume",
+        "temperature_c": 65,
+        "time": 1796276328.3397799
+      }
+    ]
+  },
+  "runtime_seconds": 458.5631443000166
+}

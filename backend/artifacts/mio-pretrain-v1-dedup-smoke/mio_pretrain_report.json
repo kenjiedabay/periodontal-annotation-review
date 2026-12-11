@@ -1,0 +1,51 @@
+{
+  "research_only": true,
+  "task": "MIO three-class whole-image encoder pretraining",
+  "labels": [
+    "gingivitis",
+    "periodontitis",
+    "healthy"
+  ],
+  "label_limit": "Folder labels are not MGI grades or region annotations.",
+  "dataset": "C:\\Users\\ADMIN\\Downloads\\periodontal-annotation-review\\MIO Dataset",
+  "seed": 42,
+  "validation_fraction": 0.2,
+  "records": 697,
+  "duplicate_audit": {
+    "source_files": 765,
+    "exact_duplicate_hashes": 53,
+    "cross_label_duplicate_hashes": 5,
+    "same_label_duplicate_copies_excluded": 55,
+    "cross_label_files_excluded": 13,
+    "retained_unique_files": 697,
+    "policy": "retain one deterministic path per same-label hash; exclude every cross-label duplicate hash"
+  },
+  "training_permitted_for_mgi_grades": false,
+  "best_validation_macro_f1": 0.7727272727272728,
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 0.6740195035934449,
+      "accuracy": 0.762589928057554,
+      "macro_f1": 0.7727272727272728,
+      "confusion_matrix_rows_truth": [
+        [
+          39,
+          3,
+          19
+        ],
+        [
+          0,
+          38,
+          0
+        ],
+        [
+          10,
+          1,
+          29
+        ]
+      ]
+    }
+  ],
+  "test_split_used": false
+}

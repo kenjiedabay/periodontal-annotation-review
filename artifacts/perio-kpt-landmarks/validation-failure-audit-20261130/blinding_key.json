@@ -1,0 +1,284 @@
+{
+  "KPT-VAL-001": {
+    "record_id": "Image193:object-4",
+    "selection_reason": "high_landmark_error",
+    "mean_error_px": 73.63864555358887,
+    "collapse": {
+      "cej_mesial_distal": {
+        "eligible": true,
+        "target_distance_px": 75.76110076904297,
+        "predicted_distance_px": 0.0,
+        "collapsed": true
+      },
+      "bone_mesial_distal": {
+        "eligible": true,
+        "target_distance_px": 70.8985366821289,
+        "predicted_distance_px": 0.0,
+        "collapsed": true
+      },
+      "root_endpoint_mesial_distal": {
+        "eligible": false
+      }
+    }
+  },
+  "KPT-VAL-002": {
+    "record_id": "Image199:object-1",
+    "selection_reason": "high_landmark_error",
+    "mean_error_px": 56.23706941604614,
+    "collapse": {
+      "cej_mesial_distal": {
+        "eligible": true,
+        "target_distance_px": 60.21793746948242,
+        "predicted_distance_px": 0.0,
+        "collapsed": true
+      },
+      "bone_mesial_distal": {
+        "eligible": true,
+        "target_distance_px": 60.988285064697266,
+        "predicted_distance_px": 0.0,
+        "collapsed": true
+      },
+      "root_endpoint_mesial_distal": {
+        "eligible": false
+      }
+    }
+  },
+  "KPT-VAL-003": {
+    "record_id": "Image106:object-3",
+    "selection_reason": "paired_landmark_collapse",
+    "mean_error_px": 70.26446702745226,
+    "collapse": {
+      "cej_mesial_distal": {
+        "eligible": true,
+        "target_distance_px": 102.92364501953125,
+        "predicted_distance_px": 0.0,
+        "collapsed": true
+      },
+      "bone_mesial_distal": {
+        "eligible": true,
+        "target_distance_px": 101.56454467773438,
+        "predicted_distance_px": 0.0,
+        "collapsed": true
+      },
+      "root_endpoint_mesial_distal": {
+        "eligible": true,
+        "target_distance_px": 46.80824661254883,
+        "predicted_distance_px": 1.4142135381698608,
+        "collapsed": true
+      }
+    }
+  },
+  "KPT-VAL-004": {
+    "record_id": "Image58:object-2",
+    "selection_reason": "paired_landmark_collapse",
+    "mean_error_px": 58.87440502643585,
+    "collapse": {
+      "cej_mesial_distal": {
+        "eligible": true,
+        "target_distance_px": 90.40630340576172,
+        "predicted_distance_px": 0.0,
+        "collapsed": true
+      },
+      "bone_mesial_distal": {
+        "eligible": true,
+        "target_distance_px": 101.10694885253906,
+        "predicted_distance_px": 1.0,
+        "collapsed": true
+      },
+      "root_endpoint_mesial_distal": {
+        "eligible": true,
+        "target_distance_px": 46.795555114746094,
+        "predicted_distance_px": 1.0,
+        "collapsed": true
+      }
+    }
+  },
+  "KPT-VAL-005": {
+    "record_id": "Image193:object-3",
+    "selection_reason": "high_landmark_error",
+    "mean_error_px": 69.5137442111969,
+    "collapse": {
+      "cej_mesial_distal": {
+        "eligible": true,
+        "target_distance_px": 83.2286605834961,
+        "predicted_distance_px": 0.0,
+        "collapsed": true
+      },
+      "bone_mesial_distal": {
+        "eligible": true,
+        "target_distance_px": 78.24280548095703,
+        "predicted_distance_px": 0.0,
+        "collapsed": true
+      },
+      "root_endpoint_mesial_distal": {
+        "eligible": false
+      }
+    }
+  },
+  "KPT-VAL-006": {
+    "record_id": "Image81:object-1",
+    "selection_reason": "paired_landmark_collapse",
+    "mean_error_px": 80.11087520917256,
+    "collapse": {
+      "cej_mesial_distal": {
+        "eligible": true,
+        "target_distance_px": 121.59384155273438,
+        "predicted_distance_px": 1.0,
+        "collapsed": true
+      },
+      "bone_mesial_distal": {
+        "eligible": true,
+        "target_distance_px": 123.87353515625,
+        "predicted_distance_px": 1.0,
+        "collapsed": true
+      },
+      "root_endpoint_mesial_distal": {
+        "eligible": true,
+        "target_distance_px": 52.13548278808594,
+        "predicted_distance_px": 0.0,
+        "collapsed": true
+      }
+    }
+  },
+  "KPT-VAL-007": {
+    "record_id": "Image194:object-3",
+    "selection_reason": "paired_landmark_collapse",
+    "mean_error_px": 66.3917922616005,
+    "collapse": {
+      "cej_mesial_distal": {
+        "eligible": true,
+        "target_distance_px": 71.6132583618164,
+        "predicted_distance_px": 1.0,
+        "collapsed": true
+      },
+      "bone_mesial_distal": {
+        "eligible": true,
+        "target_distance_px": 69.28617095947266,
+        "predicted_distance_px": 0.0,
+        "collapsed": true
+      },
+      "root_endpoint_mesial_distal": {
+        "eligible": true,
+        "target_distance_px": 42.91505432128906,
+        "predicted_distance_px": 1.4142135381698608,
+        "collapsed": true
+      }
+    }
+  },
+  "KPT-VAL-008": {
+    "record_id": "Image94:object-1",
+    "selection_reason": "typical_validation_case",
+    "mean_error_px": 31.29362454679277,
+    "collapse": {
+      "cej_mesial_distal": {
+        "eligible": true,
+        "target_distance_px": 92.97357940673828,
+        "predicted_distance_px": 0.0,
+        "collapsed": true
+      },
+      "bone_mesial_distal": {
+        "eligible": true,
+        "target_distance_px": 94.83561706542969,
+        "predicted_distance_px": 1.0,
+        "collapsed": true
+      },
+      "root_endpoint_mesial_distal": {
+        "eligible": true,
+        "target_distance_px": 80.43126678466797,
+        "predicted_distance_px": 0.0,
+        "collapsed": true
+      }
+    }
+  },
+  "KPT-VAL-009": {
+    "record_id": "Image104:object-2",
+    "selection_reason": "typical_validation_case",
+    "mean_error_px": 31.24919273853302,
+    "collapse": {
+      "cej_mesial_distal": {
+        "eligible": true,
+        "target_distance_px": 54.588199615478516,
+        "predicted_distance_px": 0.0,
+        "collapsed": true
+      },
+      "bone_mesial_distal": {
+        "eligible": true,
+        "target_distance_px": 47.7551155090332,
+        "predicted_distance_px": 0.0,
+        "collapsed": true
+      },
+      "root_endpoint_mesial_distal": {
+        "eligible": false
+      }
+    }
+  },
+  "KPT-VAL-010": {
+    "record_id": "Image183:object-2",
+    "selection_reason": "high_landmark_error",
+    "mean_error_px": 57.699325597286226,
+    "collapse": {
+      "cej_mesial_distal": {
+        "eligible": true,
+        "target_distance_px": 45.254119873046875,
+        "predicted_distance_px": 0.0,
+        "collapsed": true
+      },
+      "bone_mesial_distal": {
+        "eligible": true,
+        "target_distance_px": 44.62070083618164,
+        "predicted_distance_px": 45.0111083984375,
+        "collapsed": false
+      },
+      "root_endpoint_mesial_distal": {
+        "eligible": false
+      }
+    }
+  },
+  "KPT-VAL-011": {
+    "record_id": "Image120:object-3",
+    "selection_reason": "typical_validation_case",
+    "mean_error_px": 31.097711992263793,
+    "collapse": {
+      "cej_mesial_distal": {
+        "eligible": true,
+        "target_distance_px": 47.794498443603516,
+        "predicted_distance_px": 0.0,
+        "collapsed": true
+      },
+      "bone_mesial_distal": {
+        "eligible": true,
+        "target_distance_px": 49.19240188598633,
+        "predicted_distance_px": 0.0,
+        "collapsed": true
+      },
+      "root_endpoint_mesial_distal": {
+        "eligible": false
+      }
+    }
+  },
+  "KPT-VAL-012": {
+    "record_id": "Image104:object-1",
+    "selection_reason": "typical_validation_case",
+    "mean_error_px": 31.09867082701789,
+    "collapse": {
+      "cej_mesial_distal": {
+        "eligible": true,
+        "target_distance_px": 88.07196807861328,
+        "predicted_distance_px": 0.0,
+        "collapsed": true
+      },
+      "bone_mesial_distal": {
+        "eligible": true,
+        "target_distance_px": 91.51898193359375,
+        "predicted_distance_px": 0.0,
+        "collapsed": true
+      },
+      "root_endpoint_mesial_distal": {
+        "eligible": true,
+        "target_distance_px": 66.13468933105469,
+        "predicted_distance_px": 1.0,
+        "collapsed": true
+      }
+    }
+  }
+}

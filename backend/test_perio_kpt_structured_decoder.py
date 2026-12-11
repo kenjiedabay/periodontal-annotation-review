@@ -1,7 +1,9 @@
 import json
 from pathlib import Path
 import numpy as np,torch
-from app.perio_kpt_landmarks.structured_decoder import decode_structured
+from app.perio_kpt_landmarks.structured_decoder import (COVERAGE_CANDIDATES_V2,
+                                                         StructuredDecoderConfig,
+                                                         decode_structured)
 
 ROOT=Path(__file__).resolve().parents[1]
 
@@ -22,3 +24,24 @@ def test_experiment_report_rejects_decoder_promotion():
     assert report['scope'].startswith('inference only')
     assert not report['decision']['v1_epoch12']['accept']
     assert not report['decision']['v21_tiny']['accept']
+
+
+def test_coverage_candidates_are_explicit_and_preserve_separation():
+    probability=torch.zeros((1,11,32,32));valid=torch.ones((1,32,32))
+    for channel,y,x in ((0,5,8),(1,10,8),(2,25,8),(3,5,24),(4,10,24),(5,25,24),(6,25,16)):
+        probability[0,channel,y,x]=.9
+    for config in COVERAGE_CANDIDATES_V2.values():
+        result=decode_structured(probability,valid,torch.tensor([1]),config=config)[0]
+        assert result['config']==config.as_dict()
+        assert result['status'] in {'acceptable','uncertain'}
+        assert np.linalg.norm(result['points'][0]-result['points'][3]) >= config.minimum_pair_separation_px
+
+
+def test_invalid_decoder_config_is_rejected():
+    probability=torch.zeros((1,11,8,8));valid=torch.ones((1,8,8))
+    try:
+        decode_structured(probability,valid,torch.tensor([1]),config=StructuredDecoderConfig(top_k=0))
+    except ValueError as error:
+        assert 'positive' in str(error)
+    else:
+        raise AssertionError('invalid decoder configuration was accepted')

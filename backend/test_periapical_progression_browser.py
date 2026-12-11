@@ -411,7 +411,13 @@ def test_regeneration_is_coronal_capped_and_independent_of_both_untreated_modes(
     pw.expect(regions(page)).to_have_count(1)
     untreated=page.locator('.pl-untreated-timeline polygon').evaluate_all('(es)=>es.map(e=>e.getAttribute("points"))')
     page.locator('.pl-advanced-scenario > summary').click()
-    severity=page.locator('[data-severity-target] polygon').evaluate_all('(es)=>es.map(e=>e.getAttribute("points"))')
+
+    severity_polygons = page.locator('[data-severity-target] polygon')
+    pw.expect(severity_polygons).to_have_count(4, timeout=15000)
+
+    severity = severity_polygons.evaluate_all(
+        '(es)=>es.map(e=>e.getAttribute("points"))'
+    )
     assert page.locator('[data-recovery-level]').count()==0
     page.locator('.pl-regenerative-scenario > summary').click()
     regen=page.get_by_role('region',name='Advanced hypothetical regeneration demonstration')
@@ -457,8 +463,10 @@ def test_progression_does_not_replace_original_disease_severity_or_structural_ou
     pw.expect(regions(page)).to_have_count(1)
     def field(title):
         return page.locator('.co-row').filter(has=page.get_by_role('heading',name=title,exact=True))
-    pw.expect(field('Disease Status')).to_contain_text('Not established')
-    pw.expect(field('Severity Level')).to_contain_text('Not assessable')
+    pw.expect(field('Disease Status')).to_contain_text('Not assessable')
+    pw.expect(field('Grading of Periodontitis')).to_contain_text(
+    'the RBL/age criterion cannot be calculated'
+)
     pw.expect(field('Affected Regions')).to_contain_text('Not assessable')
     original=field('Structural Analysis Results')
     pw.expect(original.get_by_label('Choose tooth for structural landmark review',exact=True)).to_have_count(1)

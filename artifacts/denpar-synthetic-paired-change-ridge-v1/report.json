@@ -1,0 +1,51 @@
+{
+  "model_version": "denpar-synthetic-paired-change-ridge-v1",
+  "model_status": "SYNTHETIC_DEMONSTRATION_ONLY",
+  "created_utc": "2026-12-05T12:07:02.121953+00:00",
+  "source_dataset_status": "SYNTHETIC_PSEUDO_LONGITUDINAL_NOT_CLINICALLY_VALIDATED",
+  "source_pairs_csv_sha256": "46f3c5fa33fb0b30e1c68cd7e05de6bc0d9de6f25118f70255c15ed5f7a96b42",
+  "task": "paired baseline/follow-up image regression of generated bone-level drop",
+  "target": "simulated abs_delta_px",
+  "input": "one baseline image and its synthetic follow-up image",
+  "feature_method": "64x64 grayscale difference statistics and 8x8 spatial pooled absolute-difference map",
+  "model": {
+    "type": "Ridge",
+    "alpha": 10.0
+  },
+  "partitioning": {
+    "training": {
+      "pairs": 636,
+      "unique_baselines": 515
+    },
+    "validation": {
+      "pairs": 157,
+      "unique_baselines": 123
+    },
+    "testing": {
+      "pairs": 202,
+      "unique_baselines": 164,
+      "used": false
+    },
+    "grouping_key": "baseline_id"
+  },
+  "metrics": {
+    "ridge_model": {
+      "mae_pixels": 27.4628,
+      "rmse_pixels": 35.0061
+    },
+    "training_mean_baseline": {
+      "mae_pixels": 29.6219,
+      "rmse_pixels": 38.1629
+    }
+  },
+  "interpretation": "Metrics quantify recovery of procedural synthetic edits only, not real periodontal progression.",
+  "prohibited_uses": [
+    "clinical progression prediction",
+    "untreated disease forecasting",
+    "treatment-response prediction",
+    "clinical validation",
+    "diagnosis",
+    "prognosis",
+    "treatment recommendation"
+  ]
+}

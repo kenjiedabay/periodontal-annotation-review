@@ -1,0 +1,5 @@
+path: C:/Users/ADMIN/Downloads/periodontal-annotation-review/artifacts/gingivitis-detection/candidate-yolo-region-v2/derived_yolo_dataset
+train: images/train
+val: images/val
+names:
+  0: gingiva_region

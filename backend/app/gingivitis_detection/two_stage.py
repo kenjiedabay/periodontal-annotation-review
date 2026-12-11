@@ -77,13 +77,29 @@ class MGIRegionCropDataset(Dataset):
 
     def __init__(self, root: Path, split: str, size: int = 224,
                  padding: float = 0.10, augment: bool = False,
-                 cache_path: Path | None = None):
+                 cache_path: Path | None = None, context_padding: float | None = None,
+                 context_size: int = 224, box_jitter: bool = False,
+                 jitter_center_fraction: float = 0.10, jitter_scale_fraction: float = 0.10,
+                 jitter_seed: int | None = None):
         if split not in CAPTIONS:
             raise ValueError(f"Unknown split: {split}")
         if augment and split != "Training":
             raise ValueError("Augmentation is allowed only for Training")
         self.root, self.split = Path(root), split
         self.size, self.padding, self.augment = size, padding, augment
+        self.context_padding = padding if context_padding is None else context_padding
+        if self.context_padding < self.padding:
+            raise ValueError("context_padding must be at least padding")
+        if box_jitter and not augment:
+            raise ValueError("box_jitter is allowed only for Training augmentation")
+        self.context_sampling = self.context_padding > self.padding
+        self.context_size = context_size if self.context_sampling else size
+        self.box_jitter = box_jitter
+        self.jitter_center_fraction = jitter_center_fraction
+        self.jitter_scale_fraction = jitter_scale_fraction
+        if not 0 <= jitter_center_fraction <= 0.20 or not 0 <= jitter_scale_fraction <= 0.20:
+            raise ValueError("jitter fractions must be between 0 and 0.20")
+        self._jitter_generator = torch.Generator().manual_seed(jitter_seed) if jitter_seed is not None else None
         image_dir, label_dir = self.root / split / "Images", self.root / split / "Labels"
         self.records: list[RegionRecord] = []
         for image_path in sorted(image_dir.glob("*.jpg")):
@@ -107,6 +123,7 @@ class MGIRegionCropDataset(Dataset):
         self.cache_path = Path(cache_path) if cache_path is not None else None
         self._cache = None
         self._cache_boxes: list[tuple[int, int, int, int]] | None = None
+        self._cache_base_boxes: list[tuple[int, int, int, int]] | None = None
         if self.cache_path is not None and self.cache_path.exists():
             self._open_cache()
 
@@ -114,10 +131,11 @@ class MGIRegionCropDataset(Dataset):
         return len(self.records)
 
     def _crop_geometry(self, record: RegionRecord, image_width: int,
-                       image_height: int) -> tuple[int, int, int, int]:
+                       image_height: int, padding: float | None = None) -> tuple[int, int, int, int]:
         cx, cy, width, height = record.normalized_box
-        half_width = width * image_width * (0.5 + self.padding)
-        half_height = height * image_height * (0.5 + self.padding)
+        crop_padding = self.padding if padding is None else padding
+        half_width = width * image_width * (0.5 + crop_padding)
+        half_height = height * image_height * (0.5 + crop_padding)
         center_x, center_y = cx * image_width, cy * image_height
         left, top = max(0, round(center_x-half_width)), max(0, round(center_y-half_height))
         right = min(image_width, round(center_x+half_width))
@@ -143,9 +161,10 @@ class MGIRegionCropDataset(Dataset):
         temporary = self.cache_path.with_suffix(self.cache_path.suffix + ".partial")
         mapped = np.lib.format.open_memmap(
             temporary, mode="w+", dtype=np.uint8,
-            shape=(len(self.records), 3, self.size, self.size),
+            shape=(len(self.records), 3, self.context_size, self.context_size),
         )
         boxes: list[tuple[int, int, int, int]] = []
+        base_boxes: list[tuple[int, int, int, int]] = []
         current_path: Path | None = None
         current_image: Image.Image | None = None
         try:
@@ -157,12 +176,14 @@ class MGIRegionCropDataset(Dataset):
                         current_image = opened.convert("RGB")
                     current_path = record.image_path
                 assert current_image is not None
-                box = self._crop_geometry(record, *current_image.size)
+                box = self._crop_geometry(record, *current_image.size, padding=self.context_padding)
+                base_box = self._crop_geometry(record, *current_image.size, padding=self.padding)
                 crop = current_image.crop(box).resize(
-                    (self.size, self.size), Image.Resampling.BILINEAR
+                    (self.context_size, self.context_size), Image.Resampling.BILINEAR
                 )
                 mapped[index] = np.asarray(crop, dtype=np.uint8).transpose(2, 0, 1)
                 boxes.append(box)
+                base_boxes.append(base_box)
                 if progress_every and (index + 1) % progress_every == 0:
                     print(json.dumps({"stage": "crop_cache", "split": self.split,
                                       "completed": index + 1, "total": len(self.records)}),
@@ -175,11 +196,13 @@ class MGIRegionCropDataset(Dataset):
         temporary.replace(self.cache_path)
         metadata = {
             "format": "uint8_chw_npy_v1", "split": self.split,
-            "size": self.size, "padding": self.padding, "count": len(self.records),
+            "size": self.size, "padding": self.padding, "context_padding": self.context_padding,
+            "context_size": self.context_size, "context_sampling": self.context_sampling,
+            "count": len(self.records),
             "records": [
                 {"source_id": record.source_id, "region_index": record.region_index,
-                 "grade": record.grade, "crop_xyxy": list(box)}
-                for record, box in zip(self.records, boxes)
+                 "grade": record.grade, "crop_xyxy": list(box), "base_crop_xyxy": list(base_box)}
+                for record, box, base_box in zip(self.records, boxes, base_boxes)
             ],
         }
         self.cache_metadata_path.write_text(json.dumps(metadata), encoding="utf-8")
@@ -187,10 +210,13 @@ class MGIRegionCropDataset(Dataset):
 
     def _open_cache(self) -> None:
         metadata = json.loads(self.cache_metadata_path.read_text(encoding="utf-8"))
-        expected = (len(self.records), 3, self.size, self.size)
+        expected = (len(self.records), 3, self.context_size, self.context_size)
         if (metadata.get("count") != len(self.records)
                 or metadata.get("size") != self.size
-                or float(metadata.get("padding")) != self.padding):
+                or float(metadata.get("padding")) != self.padding
+                or float(metadata.get("context_padding", metadata.get("padding"))) != self.context_padding
+                or int(metadata.get("context_size", metadata.get("size"))) != self.context_size
+                or bool(metadata.get("context_sampling", False)) != self.context_sampling):
             raise ValueError(f"Incompatible crop cache metadata: {self.cache_path}")
         cached = np.load(self.cache_path, mmap_mode="r")
         if cached.shape != expected or cached.dtype != np.uint8:
@@ -200,23 +226,65 @@ class MGIRegionCropDataset(Dataset):
         expected_keys = [(item.source_id, item.region_index, item.grade) for item in self.records]
         if keys != expected_keys:
             raise ValueError("Crop cache record order does not match source annotations")
+        if self.context_sampling and any("base_crop_xyxy" not in item for item in metadata["records"]):
+            raise ValueError("Context cache lacks deterministic base-crop geometry")
         self._cache = cached
         self._cache_boxes = [tuple(item["crop_xyxy"]) for item in metadata["records"]]
+        self._cache_base_boxes = [tuple(item.get("base_crop_xyxy", item["crop_xyxy"])) for item in metadata["records"]]
+
+    def _context_subcrop(self, tensor: torch.Tensor, context_box: tuple[int, int, int, int],
+                         base_box: tuple[int, int, int, int], return_geometry: bool = False):
+        """Sample the actual deterministic base crop inside a cached context crop."""
+        _, height, width = tensor.shape
+        context_left, context_top, context_right, context_bottom = context_box
+        base_left, base_top, base_right, base_bottom = base_box
+        context_width, context_height = context_right-context_left, context_bottom-context_top
+        if context_width <= 0 or context_height <= 0:
+            raise ValueError("Invalid cached context geometry")
+        left = (base_left-context_left) / context_width * width
+        right = (base_right-context_left) / context_width * width
+        top = (base_top-context_top) / context_height * height
+        bottom = (base_bottom-context_top) / context_height * height
+        center_x, center_y = (left+right)/2, (top+bottom)/2
+        base_width, base_height = right-left, bottom-top
+        crop_width, crop_height = base_width, base_height
+        if self.box_jitter:
+            kwargs = {"generator": self._jitter_generator} if self._jitter_generator is not None else {}
+            center_x += (float(torch.rand((), **kwargs)) * 2 - 1) * self.jitter_center_fraction * base_width
+            center_y += (float(torch.rand((), **kwargs)) * 2 - 1) * self.jitter_center_fraction * base_height
+            scale = 1 + (float(torch.rand((), **kwargs)) * 2 - 1) * self.jitter_scale_fraction
+            crop_width, crop_height = base_width*scale, base_height*scale
+        # Clamp the jittered subcrop to the real cached context: never add zero padding.
+        left = min(max(center_x-crop_width/2, 0.0), max(0.0, width-crop_width))
+        top = min(max(center_y-crop_height/2, 0.0), max(0.0, height-crop_height))
+        right, bottom = left+crop_width, top+crop_height
+        left, right = round(left), round(right)
+        top, bottom = round(top), round(bottom)
+        if right <= left or bottom <= top:
+            raise ValueError("Invalid context subcrop")
+        result = F.interpolate(tensor[:, top:bottom, left:right].unsqueeze(0), (self.size, self.size),
+                               mode="bilinear", align_corners=False)[0]
+        return (result, (left, top, right, bottom)) if return_geometry else result
 
     def __getitem__(self, index: int):
         record = self.records[index]
         if self._cache is not None:
             assert self._cache_boxes is not None
+            assert self._cache_base_boxes is not None
             tensor = torch.from_numpy(np.asarray(self._cache[index]).copy()).float().div_(255.0)
             left, top, right, bottom = self._cache_boxes[index]
+            base_box = self._cache_base_boxes[index]
         else:
             with Image.open(record.image_path) as opened:
                 image = opened.convert("RGB")
-            left, top, right, bottom = self._crop_geometry(record, *image.size)
+            left, top, right, bottom = self._crop_geometry(record, *image.size, padding=self.context_padding)
             crop = image.crop((left, top, right, bottom)).resize(
-                (self.size, self.size), Image.Resampling.BILINEAR
+                (self.context_size, self.context_size), Image.Resampling.BILINEAR
             )
             tensor = pil_to_tensor(crop).float().div_(255.0)
+            base_box = self._crop_geometry(record, *image.size, padding=self.padding)
+        if self.context_sampling:
+            tensor = self._context_subcrop(tensor, (left, top, right, bottom), base_box)
         if self.augment:
             if float(torch.rand(())) < 0.5:
                 tensor = TF.hflip(tensor)

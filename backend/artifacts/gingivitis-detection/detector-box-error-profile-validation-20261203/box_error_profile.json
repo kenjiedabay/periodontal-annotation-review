@@ -1,0 +1,45 @@
+{
+  "status": "completed",
+  "evaluation_split": "Validation",
+  "test_split_used": false,
+  "source_labels_modified": false,
+  "manifest_sha256": "eca26af6d4857a13cb7fa22ea09cbab0aae72be57f58419b6a14ce1eb2d5f0e8",
+  "detector_checkpoint": "C:\\Users\\ADMIN\\Downloads\\periodontal-annotation-review\\backend\\artifacts\\gingivitis-detection\\candidate-region-recall-retrain-rerun\\detector_best.pt",
+  "detector_sha256": "23622a1c8f7ef9be93da1589980d7155e8fdc7bb32ad9906853206682963bccd",
+  "matching": {
+    "minimum_iou": 0.5,
+    "method": "descending_iou_one_to_one"
+  },
+  "region_threshold": 0.8,
+  "matched_regions": 2121,
+  "absolute_center_shift_relative_to_annotation_size": {
+    "x": {
+      "0.05": 0.0022862944992640246,
+      "0.25": 0.011146262960467909,
+      "0.5": 0.024628629391441354,
+      "0.75": 0.04426818419497885,
+      "0.9": 0.06953286622007684,
+      "0.95": 0.08927023644079157
+    },
+    "y": {
+      "0.05": 0.005307687912594196,
+      "0.25": 0.025799142376632257,
+      "0.5": 0.05037683547962593,
+      "0.75": 0.0864408682056946,
+      "0.9": 0.12643281119145722,
+      "0.95": 0.15300733030972524
+    }
+  },
+  "maximum_absolute_width_or_height_scale_error": {
+    "0.05": 0.026816487312316895,
+    "0.25": 0.06296730041503906,
+    "0.5": 0.10206496715545654,
+    "0.75": 0.15810805559158325,
+    "0.9": 0.22823566198349,
+    "0.95": 0.28335583209991455
+  },
+  "notes": [
+    "Use a fixed, predeclared magnitude chosen from this report before retraining.",
+    "Metrics describe localization differences, not clinical labels or diagnostic performance."
+  ]
+}

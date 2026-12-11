@@ -1,11 +1,13 @@
 import {useMemo, type ReactNode} from 'react';
-import type {GingivitisPreviewResponse, UnifiedModelReviewResponse} from '../types';
+import type {GingivitisPreviewResponse, MioPreviewResponse, UnifiedModelReviewResponse} from '../types';
 import {Caveats, Explain, OrdinalScale, Stat} from './result/ResultKit';
 import {MGI_STEPS, RBL_BANDS} from './result/Summaries';
 import ModelOutputModule from './ModelOutputModule';
 import {usePeriapicalProgression} from './PeriapicalProgression';
 import {brarFields, gingivitisFields, periapicalFields} from './clinicalOutputFields';
+import SyntheticProgressionPanel from './SyntheticProgressionPanel';
 import './result/pipeline.css';
+
 
 type StageState = 'live' | 'gated' | 'info';
 
@@ -164,12 +166,9 @@ export default function PipelineReport({review, imageName, imageSrc, imageFile, 
       <OrdinalScale label="Research bone-loss bands" steps={RBL_BANDS} active={bandIndex >= 0 ? bandIndex : null} />
     </Stage>
 
-    <Stage number="4" title="Progression estimation module" state="gated">
-      <div className="pl-grid">
-        <div className="pl-card off"><h4>Pattern learning</h4><span>Not enabled</span></div>
-        <div className="pl-card off"><h4>Estimated progression</h4><span>Not enabled</span></div>
-      </div>
-      <Explain kind="warn" title="Why this stage is not produced"><p>{GATE_REASON}</p><p>An overlay or scenario image would imply a prediction the models cannot support.</p></Explain>
+    <Stage number="4" title="Projected synthetic scenario — left untreated" state="info">
+      <SyntheticProgressionPanel candidateRbl={overall.overall_rbl_percent} imageFile={imageFile} />
+      <Explain kind="warn" title="Clinical progression remains unavailable"><p>{GATE_REASON}</p><p>The panel is an illustrative synthetic scenario driven by the selected assumption, not a progression prediction from this image.</p></Explain>
     </Stage>
 
     <Stage number="5" title="Estimated outcomes" state="gated">
@@ -191,22 +190,44 @@ export default function PipelineReport({review, imageName, imageSrc, imageFile, 
     </Stage>
 
     <Stage number="7" title="Clinical output" state="live">
-      <ModelOutputModule heading="Clinical output" model={review.localized_rbl?.model_status === 'available' ? 'LocalizedUNetV2 / Perio-KPT RBL' : 'Perio-KPT RBL'} tone={overall.highest_surface || progression.projected.length ? 'caution' : 'unavailable'} fields={outputFields} />
+<ModelOutputModule
+  heading="Clinical output"
+  model={
+    review.localized_rbl?.model_status === 'available'
+      ? 'LocalizedUNetV2 / Perio-KPT RBL'
+      : 'Perio-KPT RBL'
+  }
+  tone={
+    overall.highest_surface || progression.projected.length
+      ? 'caution'
+      : 'unavailable'
+  }
+  fields={outputFields}
+/>
+
+{clinicalOutputOnly && (
+  <SyntheticProgressionPanel
+    candidateRbl={overall.overall_rbl_percent}
+    imageFile={imageFile}
+  />
+)}
       <Explain kind="warn" title="Clinical review required"><p>{overall.recommendation || 'Clinical periodontal examination is required.'} This report does not establish a diagnosis, clinical stage, prognosis, or treatment plan.</p></Explain>
       <Caveats items={result.limitations} />
     </Stage>
   </section>;
 }
 
-export function GingivitisPipelineReport({result, imageName, imageSrc, onBack, clinicalOutputOnly = false, gradcamUrl, gradcamRegion}: {
+export function GingivitisPipelineReport({result, mio, imageName, imageSrc, imageFile, onBack, clinicalOutputOnly = false, mioHeatmapUrl, mioHeatmapLabel}: {
   result: GingivitisPreviewResponse;
+  mio?: MioPreviewResponse | null;
   imageName: string;
   imageSrc: string;
+  imageFile?: File;
   onBack?: () => void;
   clinicalOutputOnly?: boolean;
   /** Optional Grad-CAM overlay for the selected region, shown in clinical-output evidence. */
-  gradcamUrl?: string;
-  gradcamRegion?: number;
+  mioHeatmapUrl?: string;
+  mioHeatmapLabel?: string;
 }) {
   if (result.model_status !== 'available') return <div className="save-error" role="alert">Gingivitis model output unavailable. {result.model_error}</div>;
   const detections = result.detections;
@@ -224,7 +245,9 @@ export function GingivitisPipelineReport({result, imageName, imageSrc, onBack, c
     return counts;
   }, {});
   const isTwoStage = result.model_variant?.startsWith('two_stage') ?? false;
-  const outputFields = gingivitisFields(result, imageSrc, gradcamUrl, gradcamRegion);
+  const isYoloRegion = result.model_variant?.startsWith('yolo') ?? false;
+  const usesCropClassifier = isTwoStage || isYoloRegion;
+  const outputFields = gingivitisFields(result, imageSrc, mioHeatmapUrl, mioHeatmapLabel, mio, imageFile);
   const exportReport = () => downloadJson(`${result.image_id}-pipeline-report.json`, {
     image: imageName,
     modality: 'intraoral_photograph',
@@ -246,6 +269,7 @@ export function GingivitisPipelineReport({result, imageName, imageSrc, onBack, c
       grade_threshold: result.grade_confidence_threshold ?? null,
       fallback_reason: result.fallback_reason ?? null,
     },
+    auxiliary_mio_whole_image_screen: mio?.model_status === 'available' ? mio.prediction ?? null : null,
     limitations: result.limitations ?? [],
     recommendation: result.recommendation,
   });
@@ -268,34 +292,31 @@ export function GingivitisPipelineReport({result, imageName, imageSrc, onBack, c
         <li><span>RGB conversion</span><i>APPLIED</i></li>
         <li><span>Downscale to ≤1024 px</span><i>APPLIED</i></li>
         <li><span>Scale pixels to 0–1</span><i>APPLIED</i></li>
-        <li><span>Detector resize (512–768)</span><i>APPLIED</i></li>
-        <li className={isTwoStage ? '' : 'no'}><span>Region crop, 10% margin → 160×160</span><i>{isTwoStage ? 'APPLIED' : 'NOT APPLIED'}</i></li>
+        <li><span>{isYoloRegion ? 'YOLO detector resize (640 px)' : 'Detector resize (512–768)'}</span><i>APPLIED</i></li>
+        <li className={usesCropClassifier ? '' : 'no'}><span>Region crop, 10% margin → 160×160</span><i>{usesCropClassifier ? 'APPLIED' : 'NOT APPLIED'}</i></li>
         <li className="no"><span>Manual contrast adjustment</span><i>NOT APPLIED</i></li>
         <li className="no"><span>Noise reduction</span><i>NOT APPLIED</i></li>
       </ul>
-      <p className="rk-meta">{isTwoStage ? 'The detector uses its internal resize and normalization; the classifier receives 0–1 region crops.' : 'The legacy fallback jointly detects and grades regions, so the separate crop-classifier step was not run.'}</p>
+      <p className="rk-meta">{usesCropClassifier ? `${isYoloRegion ? 'YOLO proposes the region boxes; ' : ''}the MGI classifier receives 0–1 region crops.` : 'The legacy fallback jointly detects and grades regions, so the separate crop-classifier step was not run.'}</p>
     </Stage>
 
     <Stage number="3" title="AI model: analysis module" state="live">
       <div className="pl-grid">
         <div className="pl-card"><h4>3.1 Visible-region screen</h4><b>{detections.length ? 'Gingival regions detected' : 'No region detected'}</b><span>{detections.length ? 'This screens visible image features; it is not a diagnosis.' : 'This does not rule out inflammation. Image quality and detector sensitivity still apply.'}</span></div>
-        <div className="pl-card"><h4>3.2 Localization</h4><b>{detections.length} region{detections.length === 1 ? '' : 's'}</b><span>Region threshold {result.confidence_threshold.toFixed(2)}.</span>
+        <div className="pl-card"><h4>3.2 Localization</h4><b>{isYoloRegion ? 'YOLO: ' : ''}{detections.length} region{detections.length === 1 ? '' : 's'}</b><span>Region threshold {result.confidence_threshold.toFixed(2)}.</span>
           <svg className="pl-thumb" viewBox={`0 0 ${result.width} ${result.height}`} role="img" aria-label="Detected gingival regions">
             <image href={imageSrc} width={result.width} height={result.height} />
             {detections.map(detection => <rect key={detection.detection_id} x={detection.bbox[0]} y={detection.bbox[1]} width={detection.bbox[2] - detection.bbox[0]} height={detection.bbox[3] - detection.bbox[1]} fill="none" stroke={detection.grade_status === 'uncertain' ? '#a7b0bd' : MGI_COLORS[detection.class_id ?? detection.candidate_class_id ?? 0]} strokeWidth={Math.max(2, result.width / 300)} />)}
           </svg>
         </div>
-        <div className="pl-card"><h4>3.3 Region grading evidence</h4><b>{graded} graded · {withheld} withheld</b><span>{meanRegionConfidence !== null ? `Mean region confidence ${(meanRegionConfidence * 100).toFixed(0)}%. ` : ''}Grad-CAM remains available in the findings view for a selected two-stage region.</span></div>
+        <div className="pl-card"><h4>3.3 Region grading evidence</h4><b>{graded} graded · {withheld} withheld</b><span>{meanRegionConfidence !== null ? `Mean region confidence ${(meanRegionConfidence * 100).toFixed(0)}%. ` : ''}The Results view uses whole-image MIO attention, separate from MGI region grading.</span></div>
         <div className="pl-card"><h4>3.4 Highest accepted MGI</h4><b>{highest ? highest.replace('MGI', 'MGI ') : 'No accepted grade'}</b><span>{Object.entries(distribution).sort().map(([key, value]) => `${key}: ${value}`).join(' · ') || 'No region reached the grade-confidence threshold.'}</span></div>
       </div>
       <OrdinalScale label="Modified Gingival Index" steps={MGI_STEPS} active={highestIndex} />
       <p className="rk-meta">Connected validation recall for MGI 0 was zero, so a missing MGI 0 does not mean healthy gums.</p>
+      <div className="pl-card mio-auxiliary"><h4>Auxiliary MIO whole-image screen</h4>{mio?.model_status === 'available' && mio.prediction ? <><b>{mio.prediction.label} · {(mio.prediction.confidence * 100).toFixed(1)}%</b><span>Separate three-class folder-label research model. This is not an MGI grade, region finding, or diagnosis.</span></> : <><b>Unavailable</b><span>Separate MIO research output was not loaded; MGI regional output is unchanged.</span></>}</div>
     </Stage>
 
-    <Stage number="4" title="Progression estimation module" state="gated">
-      <div className="pl-grid"><div className="pl-card off"><h4>Pattern learning</h4><span>Not enabled</span></div><div className="pl-card off"><h4>Estimated progression</h4><span>Not enabled</span></div></div>
-      <Explain kind="warn" title="Why this stage is not produced"><p>{GINGIVITIS_GATE_REASON}</p></Explain>
-    </Stage>
     <Stage number="5" title="Estimated outcomes" state="gated">
       <div className="pl-grid"><div className="pl-card off"><h4>5.1 If left untreated</h4><span>Not available</span></div><div className="pl-card off"><h4>5.2 If treated / controlled</h4><span>Not available</span></div><div className="pl-card off"><h4>5.3 Comparison</h4><span>Not available</span></div></div>
       <p className="rk-meta">No treatment recommendation or counterfactual outcome is inferred from this photograph.</p>
