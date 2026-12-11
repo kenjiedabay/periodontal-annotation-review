@@ -4,6 +4,7 @@ import type {ClinicalOutputField} from './ModelOutputModule';
 import {Bars, BoneLossDiagram, CompareSlider, DataNeeds, Figures, Gauge, ImageFigure, Key, NoFigure, Radiograph, ToothStrip, padBox, type Box} from './clinicalFigures';
 import {MGI_STEPS, RBL_BANDS} from './result/Summaries';
 import type {BrarResult} from './PipelineReport';
+import {LocalizedLandmarkReview, ProgressionPanelFigure, type PeriapicalProgression} from './PeriapicalProgression';
 import {GingivitisSyntheticScenarioImage} from './GingivitisEducationScenariosPanel';
 
 const percent = (v?: number | null) => v === null || v === undefined ? '—' : `${v.toFixed(1)}%`;
@@ -78,7 +79,7 @@ const outcomeNeeds = <DataNeeds title="Cannot be drawn yet" items={[
 
 /* Periapical (Perio-KPT RBL) */
 
-export function periapicalFields(review: UnifiedModelReviewResponse, src: string): ClinicalOutputField[] {
+export function periapicalFields(review: UnifiedModelReviewResponse, src: string, progression?: PeriapicalProgression, imageFile?: File): ClinicalOutputField[] {
   const r = review.connected_perio_kpt, a = review.full_image_anatomy, o = r.overall_rbl, teeth = r.instances;
   const W = r.width, H = r.height;
   const boneUrl = a?.model_status === 'available' ? a.bone_overlay_url : undefined;
@@ -135,8 +136,18 @@ export function periapicalFields(review: UnifiedModelReviewResponse, src: string
         <Bars items={surfaceBars} caption="Highest surface estimates" />
       </Figures>,
     },
-    {label: 'Estimated Progression (Untreated)', status: 'not-produced', headline: 'Not available', value: 'NOT AVAILABLE — no validated longitudinal outcome evidence.', figure: progressionNeeds('radiograph', 'Baseline radiograph')},
-    {label: 'Estimated Outcome (Treated/Controlled)', status: 'not-produced', headline: 'Not available', value: 'NOT AVAILABLE — no treatment-response model or outcome evidence.', figure: outcomeNeeds},
+    {label: 'Progression Landmark Review', status: progression?.batch ? 'simulation' : 'not-produced',
+      headline: 'Separate measurements for experimental scenarios',
+      value: 'LocalizedUNetV2 measurements and reviewer corrections initialize progression illustrations only. Original disease, severity and structural-analysis outputs above remain unchanged.',
+      figure: progression ? <LocalizedLandmarkReview progression={progression} imageFile={imageFile}/> : progressionNeeds('radiograph', 'Baseline radiograph')},
+    {label: 'Estimated Periodontal Progression Without Treatment', layout: 'full-width', status: progression?.projected.length ? 'simulation' : 'not-produced',
+      headline: progression?.projected.length ? 'Compare the same radiograph at 12, 24, 36 and 60 months using the existing untreated progression calculation.' : 'Not assessable',
+      value: 'Experimental geometric progression illustration over the original uploaded radiograph. Continuous green image-guided baseline contours and full interproximal red polygons display automatically for geometrically valid proposals. Unconfirmed contours and overlays are experimental and unverified; reviewer confirmation is optional. The red region sweeps the complete baseline curve toward the simulated future bone level and excludes detected tooth pixels. Weak boundaries remain unavailable; no generic anatomy or invented continuation is shown. Existing rates, timeframe and clinical assessment outputs are preserved.',
+      figure: progression ? <ProgressionPanelFigure progression={progression} scenario="untreated"/> : progressionNeeds('radiograph', 'Baseline radiograph')},
+    {label: 'Estimated Periodontal Progression With Treatment', layout: 'full-width', status: progression?.projected.length ? 'simulation' : 'not-produced',
+      headline: progression?.projected.length ? 'Compare assumed stabilization at 12, 24, 36 and 60 months. Optional regeneration levels are a separate hypothetical demonstration.' : 'Not assessable',
+      value: 'Experimental assumed stabilization, not guaranteed treatment success or bone regeneration. Under the configured zero-loss treated rate only the current green bone-level contours are shown. Any configured nonzero treated loss uses the same geometric region computation. Physical root length is an explicitly identified assumption unless calibrated; pixel root length is not millimeters. Clinical treatment-outcome prediction remains unvalidated.',
+      figure: progression ? <ProgressionPanelFigure progression={progression} scenario="treated"/> : outcomeNeeds},
     {
       label: 'Comparisons and Recommendations', status: 'withheld', headline: 'Research review recommendations',
       value: [

@@ -82,6 +82,7 @@ export interface FullImageAnatomyResponse {
 export interface UnifiedModelReviewResponse {
   image_id:string; task:'unified_research_annotation_review';
   connected_perio_kpt:PerioKptPreviewResponse; full_image_anatomy:FullImageAnatomyResponse;
+  localized_rbl?: import('./lib/rblScenarios').LocalizedBatch;
   separation:{datasets_merged:false;checkpoints_modified:false;expert_annotations_are_model_outputs:false};
   disclaimer:string;
 }

@@ -1,0 +1,27 @@
+{
+    "model": "LocalizedUNetV2",
+    "image_size": 256,
+    "best_epoch": 15,
+    "landmarks": {
+        "CEJ": {
+            "threshold": 0.4,
+            "min_distance": 16
+        },
+        "Apex": {
+            "threshold": 0.6,
+            "min_distance": 12
+        },
+        "Crest": {
+            "threshold": 0.4,
+            "min_distance": 12
+        }
+    },
+    "association": {
+        "version": "V2",
+        "lateral_limit": 0.08,
+        "confidence_weight": 0.75,
+        "surface_reward": 0.5
+    },
+    "evaluation_tolerance": 10,
+    "rbl_method": "projected_distance_ratio"
+}

@@ -1,0 +1,10 @@
+{
+    "model_type": "literature_based_scenario",
+    "version": "1.0",
+    "untreated_annual_mm": 0.08142857142857142,
+    "treated_annual_mm": 0.0,
+    "assumed_root_length_mm": 13,
+    "source_pmid": "11073331",
+    "clinical_validation": false,
+    "experimental_only": true
+}

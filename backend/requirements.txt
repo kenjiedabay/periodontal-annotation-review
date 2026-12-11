@@ -13,5 +13,7 @@ httpx>=0.28,<1
 matplotlib>=3.8
 # Statistical diagnostics and the repository test suite.
 scipy>=1.11
+# Exact peak decoder used by the supplied Kaggle LocalizedUNetV2 notebook.
+scikit-image>=0.24
 scikit-learn>=1.3
 pytest>=8.0

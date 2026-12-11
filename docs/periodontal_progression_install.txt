@@ -1,0 +1,91 @@
+PERIODONTAL PROGRESSION SOURCE INTEGRATION
+
+This contribution adds frozen LocalizedUNetV2 measurements and experimental
+treated/untreated illustrations. It does not replace the existing disease,
+severity, tooth-segmentation or Perio-KPT structural-analysis outputs.
+The original Structural Analysis Results remain available. A separate
+Progression Landmark Review provides scenario-only corrections and crop review.
+Those measurements must not be substituted for native clinical classifications.
+
+Views
+- Untreated: simultaneous 12, 24, 36 and 60 month cards using existing rates.
+- Advanced untreated: hypothetical 40/60/80/95% RBL targets, without years.
+- Treated: simultaneous stabilization cards at the same four timeframes.
+- Advanced regenerative: hypothetical 25/50/75/100% of recoverable distance,
+  without years. Blue polygons stop at an illustrative 2 mm CEJ-to-crest target.
+- Green contours stay fixed; red/blue polygons exclude all predicted tooth
+  pixels. Missing image/landmark/mask evidence withholds affected regions.
+- Proposals and simulations remain experimental and unverified unless optionally
+  reviewer-confirmed. Reviewer declarations do not establish clinical validity.
+
+Assets are not committed
+Install the previously generated periodontal_progression_assets.zip separately.
+Extract it to a new staging folder, not blindly over an existing models folder.
+Read its README_INSTALL.txt and run:
+  python INSTALL_ASSETS.py --project-root <this-project-root> --check
+  python INSTALL_ASSETS.py --project-root <this-project-root> --install
+The installer only installs the new RBL checkpoint and refuses overwrites.
+
+Required new asset, relative to the project root:
+  models/localized_unet_v2/best_localized_unet.pth
+  SHA-256: 25ee9c31b5c8934e2cfdaadb4fddfad60f783ebdff2eb5e636c8effcb4859345
+Reuse the repository owner's existing shared models:
+  models/tooth_instance_maskrcnn_baseline/full_run/best_checkpoint.pt
+  artifacts/perio-kpt-landmarks/gate2/pilot_fold0_30epoch_resumable_v1/best.pt
+The first supplies automatic tooth detection/masks. The second retains original
+connected structural analysis. Neither is in the asset ZIP or this contribution.
+
+Frozen source configuration
+  backend/app/localized_rbl_config.json
+  Exact bytes: 601, LF line endings
+  SHA-256: a3b1b0450eb7c15ac4f3b60f150668ed12af4efd576fc6d873c19b42557fa845
+A targeted .gitattributes rule preserves LF on checkout, including Windows with
+core.autocrlf=true. Do not format this file or bypass its immutable hash check.
+backend/app/rbl_scenarios/progression_config.json supplies the existing rates and
+13 mm illustrative root assumption (8–25 mm operational bounds). These source
+configurations travel with the code. No patient calibration data is required.
+
+Environment and launch
+Use a fresh environment; do not transfer venv, node_modules, caches or images.
+  python -m venv backend/.venv
+  backend/.venv/Scripts/python -m pip install -r backend/requirements.txt
+Use the platform-appropriate venv interpreter on Linux/macOS instead.
+The LocalizedUNetV2 decoder requires scikit-image. Use a compatible installed
+torch/torchvision pair. Inference code does not download pretrained backbones.
+The frontend tests use Node's --experimental-strip-types; Node 22.14 was tested.
+  cd backend
+  .venv/Scripts/python -m uvicorn main:app --host 127.0.0.1 --port 8000
+In another terminal:
+  cd frontend
+  npm ci
+  npm run build
+  npm run dev
+Open http://localhost:5173/?pilot=upload-testing and use an authorized radiograph.
+The client defaults to http://127.0.0.1:8000. If origins differ, configure
+VITE_API_URL for the backend and rebuild. Review storage is generated at runtime
+and must be writable. Do not copy previous private images or review histories.
+
+Verification, from backend/ with its venv interpreter
+  python -c "from app.localized_rbl import service; service.load(); print(service.device)"
+  python -m pytest test_localized_rbl.py test_rbl_scenarios.py test_rbl_overlays.py test_rbl_contour_proposals.py test_progression_integration.py -q
+From frontend/:
+  npm run test:annotation
+  npm run build
+Optional browser tests require Playwright and Microsoft Edge (msedge channel):
+  python -m pytest test_periapical_progression_browser.py -q
+
+Existing optional absences on the author machine
+- artifacts/perio-kpt-landmarks/gate4/rbl_regression_pilot_fold0_v1/best.pt
+- models/bone_line_resnet18_unet_384_v3_pilot_retry3/best.pt
+- models/denpar_cej_apex_heatmap_balanced_256/best.pt
+These serve separate direct-RBL / full-image anatomy hints. Current image-guided
+proposals use the uploaded image, LocalizedUNetV2 landmarks and tooth masks.
+Missing native clinical assessments remain unavailable instead of being
+reclassified from the localized measurements.
+
+Limitations
+Illustrative assumed root length and healthy target are unmeasured and require
+dental expert review. There is no validated year-specific regeneration model.
+Predicted masks cannot protect undetected anatomy. Requiring a complete corridor
+to the target can withhold partially supported gaps. No datasets, training code,
+checkpoints, private radiographs or credentials are included in this source PR.

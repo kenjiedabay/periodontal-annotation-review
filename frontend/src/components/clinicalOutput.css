@@ -8,6 +8,7 @@
 /* image first, text second */
 .co-row{display:grid;grid-template-columns:minmax(0,8fr) minmax(0,4fr);gap:24px;padding:22px 22px 22px 19px;border-bottom:1px solid var(--line);border-left:3px solid var(--teal)}
 .co-row:last-child{border-bottom:0}
+.co-row.co-row-full-width{grid-template-columns:minmax(0,1fr)}.co-row-full-width>.co-text{grid-row:1}
 .co-withheld{border-left-color:var(--amber)}
 .co-not-produced{border-left-color:var(--slate)}
 .co-figure{min-width:0}

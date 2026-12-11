@@ -239,6 +239,7 @@ class ConnectedPerioService:
             "rbl_model_status": "available" if self.rbl_model is not None else "unavailable",
             "rbl_model_version": "perio_kpt_direct_rbl_fold0_epoch5_experimental",
             "width": detection["width"], "height": detection["height"], "instances": [],
+            "tooth_protection_mask_urls": [item["mask_url"] for item in detection["instances"] if item.get("mask_url")],
             "overall_rbl": {"status": "not_assessable", "overall_rbl_percent": None,
                             "category": None, "best_guess_category": None,
                             "included_surface_count": 0, "possible_surface_count": 0,

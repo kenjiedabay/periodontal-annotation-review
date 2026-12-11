@@ -1,0 +1,2 @@
+# Byte-pinned LocalizedUNetV2 decoder configuration: preserve its verified hash.
+/backend/app/localized_rbl_config.json text eol=lf

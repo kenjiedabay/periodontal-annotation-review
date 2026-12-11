@@ -3,9 +3,11 @@ import type {GingivitisPreviewResponse, MioPreviewResponse, UnifiedModelReviewRe
 import {Caveats, Explain, OrdinalScale, Stat} from './result/ResultKit';
 import {MGI_STEPS, RBL_BANDS} from './result/Summaries';
 import ModelOutputModule from './ModelOutputModule';
+import {usePeriapicalProgression} from './PeriapicalProgression';
 import {brarFields, gingivitisFields, periapicalFields} from './clinicalOutputFields';
 import SyntheticProgressionPanel from './SyntheticProgressionPanel';
 import './result/pipeline.css';
+
 
 type StageState = 'live' | 'gated' | 'info';
 
@@ -68,7 +70,8 @@ export default function PipelineReport({review, imageName, imageSrc, imageFile, 
     ? RBL_BANDS.findIndex(band => overall.best_guess_category?.startsWith(band.key))
     : -1;
   const interval = overall.uncertainty_interval_percent;
-  const outputFields = useMemo(() => periapicalFields(review, imageSrc), [review, imageSrc]);
+  const progression = usePeriapicalProgression(review, imageSrc);
+  const outputFields = periapicalFields(review, imageSrc, progression, imageFile);
 
   function exportJson() {
     const payload = {
@@ -87,6 +90,9 @@ export default function PipelineReport({review, imageName, imageSrc, imageFile, 
       },
       progression: {status: 'not_available', reason: GATE_REASON},
       estimated_outcomes: {status: 'not_available', reason: GATE_REASON},
+      localized_measurements: review.localized_rbl ?? null,
+      experimental_scenarios: progression.result,
+      experimental_radiograph_visualization: progression.visualization,
       model_versions: {
         detector: result.detector_version,
         landmarks: result.landmark_model_version,
@@ -184,8 +190,27 @@ export default function PipelineReport({review, imageName, imageSrc, imageFile, 
     </Stage>
 
     <Stage number="7" title="Clinical output" state="live">
-      <ModelOutputModule heading="Clinical output" model="Perio-KPT RBL" tone={overall.highest_surface ? 'caution' : 'unavailable'} fields={outputFields} />
-      {clinicalOutputOnly && <SyntheticProgressionPanel candidateRbl={overall.overall_rbl_percent} imageFile={imageFile} />}
+<ModelOutputModule
+  heading="Clinical output"
+  model={
+    review.localized_rbl?.model_status === 'available'
+      ? 'LocalizedUNetV2 / Perio-KPT RBL'
+      : 'Perio-KPT RBL'
+  }
+  tone={
+    overall.highest_surface || progression.projected.length
+      ? 'caution'
+      : 'unavailable'
+  }
+  fields={outputFields}
+/>
+
+{clinicalOutputOnly && (
+  <SyntheticProgressionPanel
+    candidateRbl={overall.overall_rbl_percent}
+    imageFile={imageFile}
+  />
+)}
       <Explain kind="warn" title="Clinical review required"><p>{overall.recommendation || 'Clinical periodontal examination is required.'} This report does not establish a diagnosis, clinical stage, prognosis, or treatment plan.</p></Explain>
       <Caveats items={result.limitations} />
     </Stage>
