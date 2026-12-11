@@ -38,7 +38,7 @@ def test_validation_endpoint_rejects_unrelated_image():
         files={"file": ("unrelated.jpg", encoded.tobytes(), "image/jpeg")},
     )
     assert response.status_code == 422
-    assert "periapical radiograph or an intraoral photograph" in response.json()["detail"]
+    assert "periapical or panoramic radiograph" in response.json()["detail"]
 
 
 def test_plausible_looking_image_requires_dental_model_evidence(monkeypatch):

@@ -17,13 +17,13 @@ function landmark(value:Instance['measurements']['mesial']|undefined){if(!value)
 export default function PerioKptPreviewPanel({imageId,imageFile,imageSrc,onBack}:{imageId:string;imageFile:File;imageSrc:string;onBack?:()=>void}){
  const[review,setReview]=useState<UnifiedModelReviewResponse|null>(null),[error,setError]=useState(''),[selected,setSelected]=useState(0),[showBoneLine,setShowBoneLine]=useState(true),[showLandmarks,setShowLandmarks]=useState(true);
  const[clinicalMeasurements,setClinicalMeasurements]=useState<Record<number,{pd:string;cal:string}>>({});
- useEffect(()=>{const controller=new AbortController();setClinicalMeasurements({});getUnifiedModelReview(imageId,imageFile,controller.signal).then(value=>{if(!controller.signal.aborted)setReview(value)}).catch(reason=>{if(!controller.signal.aborted)setError(reason instanceof Error?reason.message:String(reason))});return()=>controller.abort()},[imageId,imageFile]);
+ useEffect(()=>{const controller=new AbortController();setReview(null);setError('');setClinicalMeasurements({});getUnifiedModelReview(imageId,imageFile,controller.signal).then(value=>{if(!controller.signal.aborted)setReview(value)}).catch(reason=>{if(!controller.signal.aborted)setError(reason instanceof Error?reason.message:String(reason))});return()=>controller.abort()},[imageId,imageFile]);
  const result=review?.connected_perio_kpt,anatomy=review?.full_image_anatomy,tooth=result?.instances[selected];
  const acceptable=useMemo(()=>tooth?.landmarks.filter(point=>point.confidence_status==='acceptable').length||0,[tooth]);
  if(error)return <div className="save-error" role="alert">{error}</div>;
  if(!result)return <div role="status">Running Mask R-CNN and Perio-KPT inference…</div>;
- if(result.model_status==='unavailable')return <div className="save-error">Preview unavailable. {result.model_error}</div>;
- if(review)return <PipelineReport review={review} imageName={imageFile.name} imageSrc={imageSrc} onBack={onBack} clinicalOutputOnly/>;
+ if(result.model_status==='unavailable'&&!review?.localized_rbl)return <div className="save-error">Preview unavailable. {result.model_error}</div>;
+ if(review)return <PipelineReport key={imageId} review={review} imageName={imageFile.name} imageSrc={imageSrc} imageFile={imageFile} onBack={onBack} clinicalOutputOnly/>;
  const guess=tooth?.radiographic_periodontal_guess,overall=result.overall_rbl;
  const assessable=result.instances.filter(item=>item.radiographic_periodontal_guess?.category);
  const highest=assessable.reduce<Instance|undefined>((current,item)=>(item.radiographic_periodontal_guess.highest_rbl_percent??-1)>(current?.radiographic_periodontal_guess.highest_rbl_percent??-1)?item:current,undefined);

@@ -53,3 +53,10 @@ The end-to-end environment, data, training, evaluation, and reproducibility work
 ## Research readiness audit
 
 Run `python scripts/project/research_readiness_audit.py` to regenerate the evidence inventory in `artifacts/research-readiness-audit/`. The audit distinguishes held-out experiments and qualitative artifacts from blocked tasks. In particular, it keeps progression forecasting unavailable until a verified longitudinal pair manifest, prespecified target, and held-out evaluation are present.
+
+## Experimental periodontal progression
+
+The periapical report includes treated and untreated timeline illustrations and
+separate hypothetical severity/regeneration demonstrations. Native disease,
+severity and structural-analysis outputs remain unchanged. Install the source
+and separate asset ZIP as described in [the integration guide](docs/periodontal_progression_install.txt).

@@ -4,12 +4,14 @@ The in-memory store is deliberate for a thesis demonstration. Replace it with a
 validated database and model service when moving beyond the prototype.
 """
 from datetime import datetime, timezone
+import io
 import os
 from pathlib import Path
 from typing import Any
 
 import cv2
 import numpy as np
+from PIL import Image
 from fastapi import FastAPI, File, HTTPException, UploadFile, status
 from fastapi.responses import FileResponse
 from fastapi.middleware.cors import CORSMiddleware
@@ -35,12 +37,20 @@ from app.dataset_validation import router as dataset_validation_router
 from app.expert_correction import router as expert_correction_router
 from app.expert_validation import router as expert_validation_router
 from app.synthetic_progression import router as synthetic_progression_router
+from app.rbl_scenarios.api import router as rbl_scenario_router
+from app.rbl_scenarios.overlays import router as rbl_overlay_router
+from app.rbl_scenarios.contour_proposals import propose_contours, router as rbl_contour_router
+from app.localized_rbl import router as localized_rbl_router, service as localized_rbl_service
 
 app = FastAPI(title="PerioLab Research API", version="0.1.0")
 app.include_router(dataset_validation_router)
 app.include_router(expert_correction_router)
 app.include_router(expert_validation_router)
 app.include_router(synthetic_progression_router)
+app.include_router(rbl_scenario_router)
+app.include_router(rbl_overlay_router)
+app.include_router(rbl_contour_router)
+app.include_router(localized_rbl_router)
 app.include_router(spatial_annotation_router)
 app.include_router(review_foundation_router)
 app.include_router(association_review_router)
@@ -140,11 +150,20 @@ def unified_model_review(image_id: str, file: UploadFile = File(...)) -> dict[st
     original = cv2.imdecode(np.frombuffer(data, np.uint8), cv2.IMREAD_UNCHANGED)
     if original is None:
         raise HTTPException(status_code=422, detail='Unsupported image')
+    connected = connected_perio_service.predict(image_id, original)
+    detection = {"model_status": connected.get("detector_status", "unavailable"), "instances": connected.get("instances", []),
+                 "tooth_protection_mask_urls": connected.get("tooth_protection_mask_urls", [])}
+    if detection["model_status"] == "available" and not detection["instances"]:
+        detection = tooth_service.predict(image_id, original)
+    localized = localized_rbl_service.predict_detected(image_id, Image.open(io.BytesIO(data)), detection)
+    anatomy = anatomy_service.predict(image_id, original)
+    localized['contour_review'] = propose_contours(original, localized, anatomy)
     return {
         'image_id': image_id,
         'task': 'unified_research_annotation_review',
-        'connected_perio_kpt': connected_perio_service.predict(image_id, original),
-        'full_image_anatomy': anatomy_service.predict(image_id, original),
+        'connected_perio_kpt': connected,
+        'localized_rbl': localized,
+        'full_image_anatomy': anatomy,
         'separation': {
             'datasets_merged': False,
             'checkpoints_modified': False,

@@ -6,7 +6,7 @@
   "scripts": {
     "dev": "vite",
     "build": "tsc -b && vite build",
-    "test:annotation": "node --test src/components/annotation/model.test.mjs src/components/pilotGeometry.test.mjs src/components/surfaceVerification.test.mjs src/components/pilotUx.test.mjs src/components/stage2cUx.test.mjs src/components/clinicalOutputFields.test.mjs src/components/clinicalFigures.test.mjs",
+    "test:annotation": "node --experimental-strip-types --test src/components/annotation/model.test.mjs src/components/pilotGeometry.test.mjs src/components/surfaceVerification.test.mjs src/components/pilotUx.test.mjs src/components/stage2cUx.test.mjs src/components/clinicalOutputFields.test.mjs src/components/clinicalFigures.test.mjs src/lib/rblScenarioModel.test.mjs src/lib/rblPolygons.test.mjs src/lib/rblInterproximal.test.mjs",
     "preview": "vite preview"
   },
   "dependencies": {
